@@ -1,0 +1,57 @@
+/// Food products and their category.
+table DimProduct
+	lineageTag: de470c98-09bc-535e-868c-a177612c8f67
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: 60c00592-bc82-593d-ada8-c43db1d46a0a
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductName
+		dataType: string
+		lineageTag: a04820b3-7caa-53fd-9ed4-cf5ae21ecbb0
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductCategory
+		dataType: string
+		lineageTag: ba4a04f6-e675-5c48-87a5-3fb909849a0e
+		summarizeBy: none
+		sourceColumn: ProductCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column CaloriesPer100g
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e5ca1a0-4337-5a0d-ad8f-95ec17200ad5
+		summarizeBy: sum
+		sourceColumn: CaloriesPer100g
+
+		annotation SummarizationSetBy = Automatic
+
+	column CalorieCategory
+		dataType: string
+		lineageTag: f6d42e0b-e895-5c6c-96f3-3de6da7d94b4
+		summarizeBy: none
+		sourceColumn: CalorieCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimProduct = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimProduct.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"ProductID", Int64.Type}, {"ProductName", type text}, {"ProductCategory", type text}, {"CaloriesPer100g", Int64.Type}, {"CalorieCategory", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

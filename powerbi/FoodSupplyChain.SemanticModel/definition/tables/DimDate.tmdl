@@ -1,0 +1,98 @@
+/// Calendar. Production uses ProductionDate, transfers use TransferDate (and ProductionDate as an inactive role).
+table DimDate
+	lineageTag: 608ef10e-ca7b-5dcf-aa8c-c06caf13a6b9
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		dataCategory: Date
+		lineageTag: fee21101-8cf1-5f4f-a1f8-661904b17ce9
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d9ce330e-72fd-531d-a08a-7b3e9e926021
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: 1f4699f5-5dd5-58cf-ac1e-901258e13754
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthNumber
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1a65efa2-046c-534f-abc2-90daab5866ed
+		summarizeBy: none
+		sourceColumn: MonthNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 29509397-7dc7-5e6d-b4bf-d5063b0f53a4
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearMonth
+		dataType: string
+		lineageTag: 2d8c7c4b-6d6d-54be-815b-9815539531a2
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearQuarter
+		dataType: string
+		lineageTag: 03f7956d-c081-5a1b-950e-1f9af41147fe
+		summarizeBy: none
+		sourceColumn: YearQuarter
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy Calendar
+		lineageTag: 68b060dd-622d-5b46-9262-ca426622a70b
+
+		level Year
+			lineageTag: d9491d1b-38bb-5d49-af80-fbb3ac3e6a60
+			column: Year
+
+		level Quarter
+			lineageTag: c9091da0-5fec-5225-8841-90642099b20f
+			column: Quarter
+
+		level Month
+			lineageTag: 4c7c38c0-e0c6-580a-ba89-0b938646e936
+			column: Month
+
+		level Date
+			lineageTag: 69128609-f4ab-531e-a11c-2952f5b64a1e
+			column: Date
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimDate.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"MonthNumber", Int64.Type}, {"Month", type text}, {"YearMonth", type text}, {"YearQuarter", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
