@@ -1,0 +1,32 @@
+relationship aef80c4f-a7fa-5ee5-a1a6-d83ee9807572
+	fromColumn: FactProduction.ProductionDate
+	toColumn: DimDate.Date
+
+relationship 4beb2654-605c-546c-8c48-f91d4c2c0109
+	fromColumn: FactProduction.ProductID
+	toColumn: DimProduct.ProductID
+
+relationship 5cc0f82b-9ab2-54c4-a8db-7e9d8a51da8e
+	fromColumn: FactProduction.ProducerID
+	toColumn: DimProducer.ProducerID
+
+relationship a4d489c6-b865-533e-a339-10a24a56f785
+	fromColumn: FactTransfer.TransferDate
+	toColumn: DimDate.Date
+
+relationship 360295bb-f470-5198-8125-82c64b0a6019
+	isActive: false
+	fromColumn: FactTransfer.ProductionDate
+	toColumn: DimDate.Date
+
+relationship 3f88aa75-0bd6-51aa-97ee-5ae9a83e5f53
+	fromColumn: FactTransfer.ProductID
+	toColumn: DimProduct.ProductID
+
+relationship e65d555e-8314-537d-855d-260f53ccfcbe
+	fromColumn: FactTransfer.SenderID
+	toColumn: DimProducer.ProducerID
+
+relationship ef7b0afd-7233-5446-88bc-3716a646a004
+	fromColumn: FactTransfer.ReceiverID
+	toColumn: DimReceiver.ReceiverID

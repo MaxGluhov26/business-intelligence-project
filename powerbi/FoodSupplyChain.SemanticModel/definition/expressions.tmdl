@@ -1,0 +1,5 @@
+/// Folder that holds the warehouse CSV files (data/warehouse in the repository).
+expression DataFolder = "C:\Projects\business-intelligence-project\data\warehouse" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: ce280308-cfa1-5440-b6d3-b947f97b1c1a
+
+	annotation PBI_ResultType = Text

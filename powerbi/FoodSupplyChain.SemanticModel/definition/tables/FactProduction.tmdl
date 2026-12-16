@@ -1,0 +1,247 @@
+/// One row per batch produced. Run cost, hours and energy are allocated to batches by quantity.
+table FactProduction
+	lineageTag: b194f0f2-61f2-5533-9a3e-8de0a767b0ac
+
+	/// Kilograms produced.
+	measure 'Produced Qty (kg)' = SUM ( FactProduction[QuantityKg] )
+		formatString: #,0
+		displayFolder: Production
+		lineageTag: c28748ad-9858-56ae-9336-c47cfb7ff949
+
+	/// Metric tons produced.
+	measure 'Produced (t)' = DIVIDE ( [Produced Qty (kg)], 1000 )
+		formatString: #,0.0
+		displayFolder: Production
+		lineageTag: 6ce4b5df-ebf1-5cd1-ad8f-2b44b30efce2
+
+	measure Batches = COUNTROWS ( FactProduction )
+		formatString: #,0
+		displayFolder: Production
+		lineageTag: 70b6fe06-251f-558d-bf1b-520f19376614
+
+	measure 'Production Cost (ILS)' = SUM ( FactProduction[ProductionCostILS] )
+		formatString: #,0
+		displayFolder: Production
+		lineageTag: e8f4eda3-124d-5d43-8ecf-0216e6d3b5db
+
+	measure 'Production Cost per kg' = DIVIDE ( [Production Cost (ILS)], [Produced Qty (kg)] )
+		formatString: #,0.00
+		displayFolder: Production
+		lineageTag: bce9a3b6-fc33-548b-80fe-8f660ad25077
+
+	/// KPI: output per machine-hour.
+	measure 'Productivity (kg per machine-hour)' = DIVIDE ( [Produced Qty (kg)], SUM ( FactProduction[MachineHours] ) )
+		formatString: #,0.0
+		displayFolder: KPIs
+		lineageTag: 0fa630db-8976-5241-9a5c-5b467b5a8946
+
+	/// Months of the selected period that fall inside the production data window.
+	measure 'Months in Period' =
+			VAR FirstDay = CALCULATE ( MIN ( FactProduction[ProductionDate] ), REMOVEFILTERS () )
+			VAR LastDay = CALCULATE ( MAX ( FactProduction[ProductionDate] ), REMOVEFILTERS () )
+			RETURN
+			    CALCULATE (
+			        DISTINCTCOUNT ( DimDate[YearMonth] ),
+			        KEEPFILTERS ( DATESBETWEEN ( DimDate[Date], FirstDay, LastDay ) )
+			    )
+		formatString: 0
+		displayFolder: Capacity
+		lineageTag: 6a246d57-8698-5ebd-90f3-7df22ae9570b
+
+	/// Annual capacity of the producers in context, pro-rated to the months selected.
+	measure 'Available Capacity (kg)' =
+			VAR Months = [Months in Period]
+			VAR Producers =
+			    CALCULATETABLE (
+			        SUMMARIZE ( FactProduction, DimProducer[ProducerID], DimProducer[CapacityKgPerYear] ),
+			        REMOVEFILTERS ( DimDate )
+			    )
+			RETURN
+			    SUMX ( Producers, DimProducer[CapacityKgPerYear] ) * Months / 12
+		formatString: #,0
+		displayFolder: Capacity
+		lineageTag: ae1119a8-40a5-5c11-8172-d4e305abc10d
+
+	measure 'Available Capacity (t)' = DIVIDE ( [Available Capacity (kg)], 1000 )
+		formatString: #,0.0
+		displayFolder: Capacity
+		lineageTag: e27a206b-a9b9-5453-b14a-5f58c93e38ca
+
+	/// KPI: kg produced / capacity available in the period. Producers without a reported capacity are left out.
+	measure 'Capacity Utilization' =
+			DIVIDE (
+			    CALCULATE ( [Produced Qty (kg)], NOT ISBLANK ( DimProducer[CapacityKgPerYear] ) ),
+			    [Available Capacity (kg)]
+			)
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: efce1d88-cd12-5de1-a285-6b43791c56ab
+
+	/// Planning target for capacity utilization.
+	measure 'Utilization Target' = 0.85
+		formatString: 0%
+		displayFolder: KPIs
+		lineageTag: 14807578-5cd8-5810-a7d1-7a5986e3b2b4
+
+	/// Production in the cell relative to the row's average quarter (100% = normal). Drives the OLAP heat map.
+	measure 'Production Index' =
+			VAR RowAverage =
+			    AVERAGEX ( ALLSELECTED ( DimDate[Year], DimDate[Quarter] ), [Produced Qty (kg)] )
+			RETURN
+			    DIVIDE ( [Produced Qty (kg)], RowAverage )
+		formatString: 0%
+		displayFolder: Production
+		lineageTag: 77ef3060-da51-56b7-b40a-7583bf9151a6
+
+	column BatchID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 55aaf78d-3c17-5525-b289-5430950d2c99
+		summarizeBy: none
+		sourceColumn: BatchID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductionID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fc875b32-8aec-5107-864c-5df68de074f5
+		summarizeBy: none
+		sourceColumn: ProductionID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProducerID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: d36a6433-edd6-512e-b104-71fb86d9ff09
+		summarizeBy: none
+		sourceColumn: ProducerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 586c83be-4831-5f1a-aebf-c6de8734b3d5
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductionDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: d93b8fb4-9984-5113-996c-bbc7944304f7
+		summarizeBy: none
+		sourceColumn: ProductionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column ExpirationDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: 0cb9ad78-5a20-5041-b408-4ed94579db5d
+		summarizeBy: none
+		sourceColumn: ExpirationDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShelfLifeDays
+		dataType: int64
+		formatString: 0
+		lineageTag: c0effe55-a1ee-52c9-8bc3-978e0620c971
+		summarizeBy: sum
+		sourceColumn: ShelfLifeDays
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuantityKg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2f7e560c-1c10-59e7-a311-1a816f63f7c2
+		summarizeBy: sum
+		sourceColumn: QuantityKg
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPriceILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ec176a7f-9200-59f9-89ac-4791ebaac702
+		summarizeBy: sum
+		sourceColumn: UnitPriceILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column BatchValueILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 87f56493-db9f-5431-a246-d8c05b44f6c5
+		summarizeBy: sum
+		sourceColumn: BatchValueILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductionCostILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7b6ace50-28db-5753-b3af-a2240ed39f8e
+		summarizeBy: sum
+		sourceColumn: ProductionCostILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductionHours
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b5aa6245-14f9-5e52-b7b4-d98511154457
+		summarizeBy: sum
+		sourceColumn: ProductionHours
+
+		annotation SummarizationSetBy = Automatic
+
+	column EnergyKWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8cb74e34-2da6-5803-96eb-ff4658903f7f
+		summarizeBy: sum
+		sourceColumn: EnergyKWh
+
+		annotation SummarizationSetBy = Automatic
+
+	column Machines
+		dataType: int64
+		formatString: 0
+		lineageTag: 67c91444-2393-5cee-822b-cf47084ec1d9
+		summarizeBy: sum
+		sourceColumn: Machines
+
+		annotation SummarizationSetBy = Automatic
+
+	column MachineHours
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dd81f3af-0521-5061-9df8-901e7e8e788b
+		summarizeBy: sum
+		sourceColumn: MachineHours
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactProduction = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactProduction.csv"), [Delimiter = ",", Columns = 15, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"BatchID", Int64.Type}, {"ProductionID", Int64.Type}, {"ProducerID", Int64.Type}, {"ProductID", Int64.Type}, {"ProductionDate", type date}, {"ExpirationDate", type date}, {"ShelfLifeDays", Int64.Type}, {"QuantityKg", type number}, {"UnitPriceILS", type number}, {"BatchValueILS", type number}, {"ProductionCostILS", type number}, {"ProductionHours", type number}, {"EnergyKWh", type number}, {"Machines", Int64.Type}, {"MachineHours", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

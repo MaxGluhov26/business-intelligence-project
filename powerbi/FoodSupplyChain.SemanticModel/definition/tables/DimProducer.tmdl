@@ -1,0 +1,129 @@
+/// Producers. Also the sender of every transfer. Capacity is annual, in metric tons (blank = not reported).
+table DimProducer
+	lineageTag: 53d326c3-bc44-5716-8e53-007c876d9701
+
+	column ProducerID
+		dataType: int64
+		formatString: 0
+		lineageTag: a9e35828-a937-5c11-87ad-6c09b71e1799
+		summarizeBy: none
+		sourceColumn: ProducerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProducerName
+		dataType: string
+		lineageTag: f60bab4b-0a62-5e93-a9e1-2a282209f0dc
+		summarizeBy: none
+		sourceColumn: ProducerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProducerType
+		dataType: string
+		lineageTag: 36e9430e-a8ff-58ea-8f59-5260c8784845
+		summarizeBy: none
+		sourceColumn: ProducerType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		dataCategory: Country
+		lineageTag: ea8bd89f-9e61-5bff-82ff-0a2f74687407
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column District
+		dataType: string
+		dataCategory: StateOrProvince
+		lineageTag: 0168d24d-bfb9-5cf2-abc4-d3b134208e21
+		summarizeBy: none
+		sourceColumn: District
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		dataCategory: City
+		lineageTag: 3a693aa3-9c73-54bb-acb1-493b3485a3c1
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origin
+		dataType: string
+		lineageTag: 71ff946c-a95d-576a-aa8b-4b2a9e4015ef
+		summarizeBy: none
+		sourceColumn: Origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column CapacityTonsPerYear
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0551ae65-53ee-5a4b-8408-e653d9fd1770
+		summarizeBy: sum
+		sourceColumn: CapacityTonsPerYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column CapacityKgPerYear
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 261f76ed-63b0-5876-bfe4-f210e4b5249c
+		summarizeBy: sum
+		sourceColumn: CapacityKgPerYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProducerSize
+		dataType: string
+		lineageTag: 5af826df-a1ba-527b-a2e2-53cc1fba9dd2
+		summarizeBy: none
+		sourceColumn: ProducerSize
+
+		annotation SummarizationSetBy = Automatic
+
+	column EstablishedDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e3421646-9754-5e71-b4af-5fd3ff878642
+		summarizeBy: none
+		sourceColumn: EstablishedDate
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy Geography
+		lineageTag: 32f544d5-f84d-5ac3-aa05-9202e2fb4322
+
+		level Country
+			lineageTag: ea7c4d75-320e-5e18-a153-36e5f814bed1
+			column: Country
+
+		level District
+			lineageTag: ca336afc-f6ac-5d6e-81b1-ab069573dd8c
+			column: District
+
+		level City
+			lineageTag: e7a4838c-8656-5bd7-ade1-9b0e7863b216
+			column: City
+
+		level Producer
+			lineageTag: 8803c3b1-48c1-5e85-826a-334bde180809
+			column: ProducerName
+
+	partition DimProducer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimProducer.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"ProducerID", Int64.Type}, {"ProducerName", type text}, {"ProducerType", type text}, {"Country", type text}, {"District", type text}, {"City", type text}, {"Origin", type text}, {"CapacityTonsPerYear", type number}, {"CapacityKgPerYear", type number}, {"ProducerSize", type text}, {"EstablishedDate", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

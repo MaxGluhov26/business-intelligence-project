@@ -1,0 +1,100 @@
+/// Receivers of transfers: consumers (households and organisations) and waste facilities.
+table DimReceiver
+	lineageTag: 1e95d29a-b2d9-5df5-99a9-527b7b93d9c2
+
+	column ReceiverID
+		dataType: int64
+		formatString: 0
+		lineageTag: ade242b7-5fd8-55ff-a05f-e7c3ebcae9f0
+		summarizeBy: none
+		sourceColumn: ReceiverID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReceiverName
+		dataType: string
+		lineageTag: 82bb824d-a796-5220-9bda-5dfef460821d
+		summarizeBy: none
+		sourceColumn: ReceiverName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReceiverType
+		dataType: string
+		lineageTag: f9ebd55e-8e5d-5faf-8383-b2b352fc2e4c
+		summarizeBy: none
+		sourceColumn: ReceiverType
+
+		annotation SummarizationSetBy = Automatic
+
+	column ConsumerSegment
+		dataType: string
+		lineageTag: d7f5599f-6fa7-5e97-8e80-ead1e5d356ee
+		summarizeBy: none
+		sourceColumn: ConsumerSegment
+
+		annotation SummarizationSetBy = Automatic
+
+	column HouseholdSize
+		dataType: int64
+		formatString: 0
+		lineageTag: 4440a739-c4e8-58f6-ab49-9bfb738fcc95
+		summarizeBy: sum
+		sourceColumn: HouseholdSize
+
+		annotation SummarizationSetBy = Automatic
+
+	column WasteType
+		dataType: string
+		lineageTag: a1fd278e-fd1c-557c-9233-661d57813e0c
+		summarizeBy: none
+		sourceColumn: WasteType
+
+		annotation SummarizationSetBy = Automatic
+
+	column DisposalMethod
+		dataType: string
+		lineageTag: 9ddc3da0-27d6-5e63-a3bd-e01da1fc73bd
+		summarizeBy: none
+		sourceColumn: DisposalMethod
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		dataCategory: Country
+		lineageTag: b873f8df-a943-5aad-a659-a3ba9ea37f40
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column District
+		dataType: string
+		dataCategory: StateOrProvince
+		lineageTag: 0c8c7606-6af4-5e25-ab2f-0093b57d860d
+		summarizeBy: none
+		sourceColumn: District
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		dataCategory: City
+		lineageTag: 4adb1d25-ed8a-5c3d-9002-6be243c30ed1
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimReceiver = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\DimReceiver.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"ReceiverID", Int64.Type}, {"ReceiverName", type text}, {"ReceiverType", type text}, {"ConsumerSegment", type text}, {"HouseholdSize", Int64.Type}, {"WasteType", type text}, {"DisposalMethod", type text}, {"Country", type text}, {"District", type text}, {"City", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

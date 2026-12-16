@@ -1,0 +1,331 @@
+/// One row per transferred item (a quantity from one batch in one shipment). Shipment transport cost is split evenly over its items.
+table FactTransfer
+	lineageTag: 13ba0151-94bd-5aa1-af68-bb57e5ce5fa0
+
+	/// Delivered kg, excluding waste disposal.
+	measure 'Supplied Qty (kg)' = CALCULATE ( SUM ( FactTransfer[QuantityKg] ), FactTransfer[TransferStatus] = "Delivered", FactTransfer[TransferType] <> "Waste Disposal" )
+		formatString: #,0
+		displayFolder: Supply
+		lineageTag: 168017d5-f8d1-51f3-826b-9c8c556d9ce2
+
+	measure 'Supplied (t)' = DIVIDE ( [Supplied Qty (kg)], 1000 )
+		formatString: #,0.0
+		displayFolder: Supply
+		lineageTag: bda67231-873f-5862-9e33-ed830123f224
+
+	measure 'Imported Qty (kg)' = CALCULATE ( [Supplied Qty (kg)], FactTransfer[IsImport] = TRUE () )
+		formatString: #,0
+		displayFolder: Supply
+		lineageTag: 0acab82a-5421-5a48-9458-601e5aee033e
+
+	measure 'Imported (t)' = DIVIDE ( [Imported Qty (kg)], 1000 )
+		formatString: #,0.0
+		displayFolder: Supply
+		lineageTag: 485ecd5e-2f69-5b7b-b1b5-0953a7257905
+
+	measure 'Domestic (t)' = DIVIDE ( CALCULATE ( [Supplied Qty (kg)], FactTransfer[IsImport] = FALSE () ), 1000 )
+		formatString: #,0.0
+		displayFolder: Supply
+		lineageTag: 8513eebe-cc21-54fd-81aa-30459d3f3603
+
+	/// KPI: share of delivered food that came from producers outside Israel.
+	measure 'Import Dependency' = DIVIDE ( [Imported Qty (kg)], [Supplied Qty (kg)] )
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: 662a87d5-9add-5e05-a33a-3c7d616dbbaf
+
+	/// Planning limit for import dependency.
+	measure 'Import Dependency Limit' = 0.4
+		formatString: 0%
+		displayFolder: KPIs
+		lineageTag: c137a837-67b0-590c-9e44-20a47fe50855
+
+	/// Share of imports that comes from the single largest source country.
+	measure 'Top Source Country Share' =
+			DIVIDE (
+			    MAXX ( VALUES ( DimProducer[Country] ), [Imported Qty (kg)] ),
+			    [Imported Qty (kg)]
+			)
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: 32076da4-effc-5ddc-b5fc-878ecb2cdfd8
+
+	measure Shipments = CALCULATE ( DISTINCTCOUNT ( FactTransfer[TransferID] ), FactTransfer[TransferStatus] = "Delivered", FactTransfer[TransferType] <> "Waste Disposal" )
+		formatString: #,0
+		displayFolder: Supply
+		lineageTag: a38fa800-988a-5f85-a59a-c0a81e0fa315
+
+	/// All delivered transfers, waste disposal included.
+	measure 'Transport Cost (ILS)' = CALCULATE ( SUM ( FactTransfer[TransportCostILS] ), FactTransfer[TransferStatus] = "Delivered" )
+		formatString: #,0
+		displayFolder: Logistics
+		lineageTag: 2a1495bf-e327-578e-8460-429d541d8bbf
+
+	/// KPI: transport cost as a share of the value of the food moved.
+	measure 'Transport Cost Ratio' =
+			CALCULATE (
+			    DIVIDE ( SUM ( FactTransfer[TransportCostILS] ), SUM ( FactTransfer[TransferredValueILS] ) ),
+			    FactTransfer[TransferStatus] = "Delivered", FactTransfer[TransferType] <> "Waste Disposal"
+			)
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: e0c95cfc-449f-589d-84ea-ac9d4ce1b3ee
+
+	/// KPI: average share of the original shelf life left when the food was shipped.
+	measure 'Remaining Shelf-Life Ratio' = CALCULATE ( AVERAGE ( FactTransfer[RemainingShelfLifeRatio] ), FactTransfer[TransferStatus] = "Delivered", FactTransfer[TransferType] <> "Waste Disposal" )
+		formatString: 0.0%
+		displayFolder: KPIs
+		lineageTag: 3073117e-edaa-5684-a93b-2c5f7d4d6b89
+
+	/// Value of the food plus transport, per kg delivered (ILS).
+	measure 'Landed Cost per kg' =
+			CALCULATE (
+			    DIVIDE (
+			        SUM ( FactTransfer[TransferredValueILS] ) + SUM ( FactTransfer[TransportCostILS] ),
+			        SUM ( FactTransfer[QuantityKg] )
+			    ),
+			    FactTransfer[TransferStatus] = "Delivered", FactTransfer[TransferType] <> "Waste Disposal"
+			)
+		formatString: #,0.00
+		displayFolder: Logistics
+		lineageTag: 80f5bd3c-3e49-500b-86eb-1d1ce689202d
+
+	measure 'Landed Cost per kg - Domestic' = CALCULATE ( [Landed Cost per kg], FactTransfer[IsImport] = FALSE () )
+		formatString: #,0.00
+		displayFolder: Logistics
+		lineageTag: c858c795-d5b7-52ba-b6ea-3a40f269b9ed
+
+	measure 'Landed Cost per kg - Imported' = CALCULATE ( [Landed Cost per kg], FactTransfer[IsImport] = TRUE () )
+		formatString: #,0.00
+		displayFolder: Logistics
+		lineageTag: 0d9d389c-f78c-530c-9b37-97e7453304ae
+
+	measure 'Waste Qty (kg)' =
+			CALCULATE (
+			    SUM ( FactTransfer[QuantityKg] ),
+			    FactTransfer[TransferType] = "Waste Disposal",
+			    FactTransfer[TransferStatus] = "Delivered"
+			)
+		formatString: #,0
+		displayFolder: Waste
+		lineageTag: 1e587782-295f-52fa-8b4f-19cfe4064325
+
+	measure 'Waste (t)' = DIVIDE ( [Waste Qty (kg)], 1000 )
+		formatString: #,0.0
+		displayFolder: Waste
+		lineageTag: 7def1ed2-dfee-5912-a09f-518701fe0667
+
+	/// Kg sent to waste / kg produced, both dated by production date.
+	measure 'Waste Rate' =
+			DIVIDE (
+			    CALCULATE ( [Waste Qty (kg)], USERELATIONSHIP ( FactTransfer[ProductionDate], DimDate[Date] ) ),
+			    [Produced Qty (kg)]
+			)
+		formatString: 0.0%
+		displayFolder: Waste
+		lineageTag: e377d1f9-6a91-5933-8de6-3568c1b46a55
+
+	column ItemID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 4655b483-322c-51c5-88b1-63d89e8124d9
+		summarizeBy: none
+		sourceColumn: ItemID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransferID
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fb74c85-759e-50fe-a961-4a68714fc1e8
+		summarizeBy: none
+		sourceColumn: TransferID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BatchID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: addee5a3-4d42-5321-bd0f-6efbada5feba
+		summarizeBy: none
+		sourceColumn: BatchID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f1cbf8ee-c553-51c7-bba6-5b62aef2e470
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SenderID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f60efdde-4a26-5d53-8d6e-b4062b0ab6f2
+		summarizeBy: none
+		sourceColumn: SenderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReceiverID
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a59fd8b4-abf5-534a-b78b-90231f2f7d18
+		summarizeBy: none
+		sourceColumn: ReceiverID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransferDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: ae01b427-1063-56e1-bd9b-bc24f4ef9938
+		summarizeBy: none
+		sourceColumn: TransferDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductionDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		isHidden
+		lineageTag: 20793493-c6fc-547c-80d2-24b7b27c896e
+		summarizeBy: none
+		sourceColumn: ProductionDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransferType
+		dataType: string
+		lineageTag: d06c0a4e-2cb2-592e-a651-47cf14550d24
+		summarizeBy: none
+		sourceColumn: TransferType
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransportMode
+		dataType: string
+		lineageTag: a4518211-d9ef-5293-9237-b0347841fd03
+		summarizeBy: none
+		sourceColumn: TransportMode
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransferStatus
+		dataType: string
+		lineageTag: b0fb6779-ef95-5f7c-a2ed-b09d3794fe62
+		summarizeBy: none
+		sourceColumn: TransferStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsImport
+		dataType: boolean
+		lineageTag: 3a73914e-a292-541c-9e6d-61a2b7706054
+		summarizeBy: none
+		sourceColumn: IsImport
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuantityKg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dfa79c7d-eb10-56d6-8f7e-f9688264f09e
+		summarizeBy: sum
+		sourceColumn: QuantityKg
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiscountRate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3bf3ed77-08db-50f2-b11a-d51766c61309
+		summarizeBy: sum
+		sourceColumn: DiscountRate
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransportCostILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c1a5a086-9ffe-5f9f-9cf2-3d98a29a5861
+		summarizeBy: sum
+		sourceColumn: TransportCostILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransferredValueILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 07a8a49f-66fd-5314-8c8b-ead3b4d75bb1
+		summarizeBy: sum
+		sourceColumn: TransferredValueILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiscountedValueILS
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 87bf5a45-c5be-5436-b957-adc28ec05b50
+		summarizeBy: sum
+		sourceColumn: DiscountedValueILS
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShelfLifeDays
+		dataType: int64
+		formatString: 0
+		lineageTag: cefcbd54-c5fb-5e9e-bc93-af115597d796
+		summarizeBy: sum
+		sourceColumn: ShelfLifeDays
+
+		annotation SummarizationSetBy = Automatic
+
+	column RemainingShelfLifeDays
+		dataType: int64
+		formatString: 0
+		lineageTag: fa72e761-58b4-5756-ac67-fb04f8713290
+		summarizeBy: sum
+		sourceColumn: RemainingShelfLifeDays
+
+		annotation SummarizationSetBy = Automatic
+
+	column DaysFromProductionToTransfer
+		dataType: int64
+		formatString: 0
+		lineageTag: 2fcb156d-ec65-5ab3-acc9-d1442a9e6e73
+		summarizeBy: sum
+		sourceColumn: DaysFromProductionToTransfer
+
+		annotation SummarizationSetBy = Automatic
+
+	column RemainingShelfLifeRatio
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6d7e5788-f605-57e4-982e-17822414ea76
+		summarizeBy: sum
+		sourceColumn: RemainingShelfLifeRatio
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FactTransfer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\FactTransfer.csv"), [Delimiter = ",", Columns = 21, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Booleans = Table.TransformColumns(Promoted, {{"IsImport", each _ = "True", type logical}}),
+				    Typed = Table.TransformColumnTypes(Booleans, {{"ItemID", Int64.Type}, {"TransferID", Int64.Type}, {"BatchID", Int64.Type}, {"ProductID", Int64.Type}, {"SenderID", Int64.Type}, {"ReceiverID", Int64.Type}, {"TransferDate", type date}, {"ProductionDate", type date}, {"TransferType", type text}, {"TransportMode", type text}, {"TransferStatus", type text}, {"QuantityKg", type number}, {"DiscountRate", type number}, {"TransportCostILS", type number}, {"TransferredValueILS", type number}, {"DiscountedValueILS", type number}, {"ShelfLifeDays", Int64.Type}, {"RemainingShelfLifeDays", Int64.Type}, {"DaysFromProductionToTransfer", Int64.Type}, {"RemainingShelfLifeRatio", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
