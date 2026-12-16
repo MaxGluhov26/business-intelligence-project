@@ -1,0 +1,234 @@
+ProducerID,ProducerName,ProducerType,Country,District,City,Origin,CapacityTonsPerYear,CapacityKgPerYear,ProducerSize,EstablishedDate
+16,Asteron Dairy Foods,Dairy Manufacturer,Israel,Central,Rehovot,Domestic,244.0,244000.0,Large,2016-07-11
+17,Belvora Dairy Foods,Dairy Manufacturer,Brazil,Sao Paulo,Sao Paulo,Imported,87.0,87000.0,Large,1983-12-29
+18,Cendria Dairy Foods,Dairy Manufacturer,Chile,O'Higgins,Rancagua,Imported,89.0,89000.0,Large,1988-04-27
+19,Dovena Dairy Foods,Dairy Manufacturer,Denmark,Central Denmark Region,Aarhus,Imported,28.0,28000.0,Medium,1986-09-05
+20,Elvanta Dairy Foods,Dairy Manufacturer,France,Pays de la Loire,Laval,Imported,42.0,42000.0,Medium,1981-01-13
+21,Asteron Protein Foods,Meat Processor,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,15.0,15000.0,Medium,2012-02-23
+22,Belvora Protein Foods,Meat Processor,Israel,Northern,Beit She'an,Domestic,13.0,13000.0,Medium,1980-06-06
+23,Cendria Protein Foods,Meat Processor,Israel,Northern,Nahariya,Domestic,10.0,10000.0,Medium,2014-09-18
+24,Dovena Protein Foods,Meat Processor,Greece,Crete,Heraklion,Imported,9.0,9000.0,Medium,2014-11-16
+25,Elvanta Protein Foods,Meat Processor,Israel,Haifa,Kafr Qara,Domestic,19.0,19000.0,Medium,1992-12-18
+26,Asteron Food Ingredients,Food Ingredients Manufacturer,Israel,Haifa,Gan Shmuel,Domestic,15.0,15000.0,Medium,1987-10-15
+27,Belvora Food Ingredients,Food Ingredients Manufacturer,Italy,Lombardy,Bergamo,Imported,23.0,23000.0,Medium,1995-04-23
+28,Asteron Grain & Pulses,Grain & Legume Processor,Israel,Southern,Kiryat Gat,Domestic,118.0,118000.0,Large,1985-09-05
+29,Cendria Food Ingredients,Food Ingredients Manufacturer,Mexico,Jalisco,Guadalajara,Imported,32.0,32000.0,Medium,1981-01-15
+30,Asteron Foods,Food Manufacturer,Netherlands,Utrecht,Amersfoort,Imported,12.0,12000.0,Medium,2012-07-31
+31,Asteron Oils,Olive Oil Producer,Norway,Vestland,Bergen,Imported,8.0,8000.0,Medium,2015-09-18
+32,Asteron Fresh Produce,Vegetable Grower,Poland,Greater Poland,Rawicz,Imported,6.0,6000.0,Medium,1977-05-01
+33,Dovena Food Ingredients,Food Ingredients Manufacturer,Israel,Tel Aviv,Tel Aviv,Domestic,24.0,24000.0,Medium,1993-05-12
+34,Asteron Fruit Farms,Fruit Grower,Israel,Tel Aviv,Tel Aviv,Domestic,2.0,2000.0,Small,1996-03-06
+35,Asteron Produce Co.,Mixed Produce Grower,Singapore,Central Region,Singapore,Imported,10.0,10000.0,Medium,1992-09-10
+36,Belvora Fruit Farms,Fruit Grower,Israel,Northern,Yesod HaMa'ala,Domestic,4.0,4000.0,Small,2019-06-13
+37,Belvora Fresh Produce,Vegetable Grower,Spain,Andalusia,Almeria,Imported,3.0,3000.0,Small,1996-02-06
+38,Cendria Fruit Farms,Fruit Grower,Israel,Northern,Kiryat Shmona,Domestic,1.0,1000.0,Small,2003-08-17
+39,Asteron Agri Cooperative,Agricultural Cooperative,Switzerland,Zurich,Zurich,Imported,19.0,19000.0,Medium,1979-05-08
+40,Belvora Produce Co.,Mixed Produce Grower,Israel,Southern,Ein Yahav,Domestic,8.0,8000.0,Medium,2021-03-08
+41,Belvora Agri Cooperative,Agricultural Cooperative,Israel,Haifa,Gan Shmuel,Domestic,11.0,11000.0,Medium,1998-09-24
+42,Asteron Mushroom Farms,Mushroom Grower,United States,California,Westlake Village,Imported,2.0,2000.0,Small,2022-11-06
+43,Cendria Fresh Produce,Vegetable Grower,Israel,Northern,Sde Eliyahu,Domestic,6.0,6000.0,Medium,2020-01-05
+44,Dovena Fruit Farms,Fruit Grower,Israel,Southern,Lachish,Domestic,1.0,1000.0,Small,1978-09-07
+45,Belvora Oils,Olive Oil Producer,Brazil,Sao Paulo,Sao Paulo,Imported,1.0,1000.0,Small,2014-07-08
+46,Asteron Honey Co.,Honey Producer,Chile,O'Higgins,Rancagua,Imported,,,,1986-01-18
+47,Cendria Produce Co.,Mixed Produce Grower,Denmark,Central Denmark Region,Randers,Imported,8.0,8000.0,Medium,2020-06-05
+48,Dovena Produce Co.,Mixed Produce Grower,France,Pays de la Loire,Laval,Imported,7.0,7000.0,Medium,1991-09-16
+49,Elvanta Fruit Farms,Fruit Grower,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,3.0,3000.0,Small,1998-02-28
+50,Ferenza Fruit Farms,Fruit Grower,Israel,Central,Rehovot,Domestic,10.0,10000.0,Medium,2006-08-13
+51,Galvex Fruit Farms,Fruit Grower,Greece,Crete,Heraklion,Imported,5.0,5000.0,Medium,1982-08-13
+52,Elvanta Produce Co.,Mixed Produce Grower,Italy,Lombardy,San Pellegrino Terme,Imported,9.0,9000.0,Medium,1979-08-01
+53,Ferenza Produce Co.,Mixed Produce Grower,Mexico,Jalisco,Guadalajara,Imported,11.0,11000.0,Medium,1980-07-24
+54,Galvex Produce Co.,Mixed Produce Grower,Netherlands,Utrecht,Amersfoort,Imported,8.0,8000.0,Medium,2020-03-06
+55,Heliora Produce Co.,Mixed Produce Grower,Israel,Southern,Ein Yahav,Domestic,19.0,19000.0,Medium,2002-02-15
+56,Asteron Cheese Co.,Cheese Producer,Norway,Vestland,Bergen,Imported,,,,2005-08-02
+57,Belvora Cheese Co.,Cheese Producer,Poland,Greater Poland,Rawicz,Imported,,,,2015-07-01
+58,Cendria Cheese Co.,Cheese Producer,Singapore,Central Region,Singapore,Imported,1.0,1000.0,Small,2011-04-15
+59,Dovena Cheese Co.,Cheese Producer,Spain,Andalusia,Cordoba,Imported,1.0,1000.0,Small,1999-12-14
+60,Elvanta Cheese Co.,Cheese Producer,Israel,Haifa,Baqa al-Gharbiyye,Domestic,1.0,1000.0,Small,1978-05-02
+61,Ferenza Cheese Co.,Cheese Producer,Israel,Northern,Shomrat,Domestic,3.0,3000.0,Small,1996-08-24
+62,Galvex Cheese Co.,Cheese Producer,Switzerland,Zurich,Zurich,Imported,1.0,1000.0,Small,1984-04-07
+63,Heliora Cheese Co.,Cheese Producer,Israel,Haifa,Mu'awiya,Domestic,,,,1993-12-20
+64,Ivantis Cheese Co.,Cheese Producer,United States,Minnesota,Wayzata,Imported,1.0,1000.0,Small,1999-11-17
+65,Jorvena Cheese Co.,Cheese Producer,Brazil,Sao Paulo,Sao Paulo,Imported,2.0,2000.0,Small,1979-01-29
+66,Kavira Cheese Co.,Cheese Producer,Chile,O'Higgins,Rancagua,Imported,1.0,1000.0,Small,1983-02-28
+67,Lumera Cheese Co.,Cheese Producer,Denmark,Central Denmark Region,Aarhus,Imported,,,,2007-10-18
+68,Merovia Cheese Co.,Cheese Producer,France,Pays de la Loire,Laval,Imported,1.0,1000.0,Small,2021-05-30
+69,Nexora Cheese Co.,Cheese Producer,Israel,Tel Aviv,Ramat Hasharon,Domestic,1.0,1000.0,Small,2013-12-20
+70,Orvella Cheese Co.,Cheese Producer,Israel,Northern,Kfar Yehezkel,Domestic,1.0,1000.0,Small,1981-06-25
+71,Paventa Cheese Co.,Cheese Producer,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,1.0,1000.0,Small,2017-08-26
+72,Quorix Cheese Co.,Cheese Producer,Greece,Crete,Heraklion,Imported,1.0,1000.0,Small,1981-04-07
+73,Ravena Cheese Co.,Cheese Producer,Israel,Haifa,Jatt,Domestic,1.0,1000.0,Small,1983-10-13
+74,Selvora Cheese Co.,Cheese Producer,Israel,Jerusalem,Nahshon,Domestic,2.0,2000.0,Small,1989-04-21
+75,Tervia Cheese Co.,Cheese Producer,Israel,Southern,Ashdod,Domestic,,,,1993-04-14
+76,Ulmera Cheese Co.,Cheese Producer,Italy,Emilia-Romagna,Parma,Imported,1.0,1000.0,Small,1991-03-02
+77,Vireon Cheese Co.,Cheese Producer,Mexico,Jalisco,Guadalajara,Imported,,,,1990-02-25
+78,Wexora Cheese Co.,Cheese Producer,Israel,Northern,Ortal,Domestic,,,,2020-08-25
+79,Xandria Cheese Co.,Cheese Producer,Netherlands,Utrecht,Amersfoort,Imported,1.0,1000.0,Small,1992-08-09
+80,Yavera Cheese Co.,Cheese Producer,Israel,Haifa,Daliyat al-Karmel,Domestic,,,,1984-01-16
+81,Zenvia Cheese Co.,Cheese Producer,Norway,Vestland,Bergen,Imported,1.0,1000.0,Small,2013-05-22
+82,Ferenza Dairy Foods,Dairy Manufacturer,Poland,Greater Poland,Rawicz,Imported,28.0,28000.0,Medium,2002-12-01
+83,Avelon Cheese Co.,Cheese Producer,Singapore,Central Region,Singapore,Imported,2.0,2000.0,Small,1994-06-08
+84,Galvex Dairy Foods,Dairy Manufacturer,Spain,Andalusia,Almeria,Imported,32.0,32000.0,Medium,1978-08-01
+85,Brinova Cheese Co.,Cheese Producer,Israel,Northern,Safed,Domestic,,,,1986-10-11
+86,Corvanta Cheese Co.,Cheese Producer,Israel,Central,Givat Haim Ihud,Domestic,1.0,1000.0,Small,1994-05-13
+87,Heliora Dairy Foods,Dairy Manufacturer,Switzerland,Zurich,Zurich,Imported,31.0,31000.0,Medium,1980-12-24
+88,Delmira Cheese Co.,Cheese Producer,Israel,Northern,Gilon,Domestic,1.0,1000.0,Small,1995-02-10
+89,Ivantis Dairy Foods,Dairy Manufacturer,United States,Illinois,Chicago,Imported,19.0,19000.0,Medium,2005-04-06
+90,Jorvena Dairy Foods,Dairy Manufacturer,Israel,Northern,Amka,Domestic,23.0,23000.0,Medium,2021-07-23
+91,Evoris Cheese Co.,Cheese Producer,Brazil,Sao Paulo,Sao Paulo,Imported,,,,1993-12-10
+92,Fentara Cheese Co.,Cheese Producer,Chile,O'Higgins,Rancagua,Imported,1.0,1000.0,Small,1981-08-09
+93,Kavira Dairy Foods,Dairy Manufacturer,Israel,Southern,Bitzaron,Domestic,35.0,35000.0,Medium,1978-10-28
+94,Gravena Cheese Co.,Cheese Producer,Denmark,Central Denmark Region,Randers,Imported,1.0,1000.0,Small,2010-07-19
+95,Havora Cheese Co.,Cheese Producer,Israel,Central,Beit Herut,Domestic,1.0,1000.0,Small,2003-09-16
+96,Invera Cheese Co.,Cheese Producer,France,Pays de la Loire,Laval,Imported,1.0,1000.0,Small,2013-07-18
+97,Lumera Dairy Foods,Dairy Manufacturer,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,34.0,34000.0,Medium,2019-03-24
+98,Merovia Dairy Foods,Dairy Manufacturer,Greece,Crete,Heraklion,Imported,8.0,8000.0,Medium,2015-03-16
+99,Nexora Dairy Foods,Dairy Manufacturer,Israel,Central,Bniya,Domestic,74.0,74000.0,Large,2022-08-28
+100,Juvanta Cheese Co.,Cheese Producer,Italy,Emilia-Romagna,Bologna,Imported,2.0,2000.0,Small,1997-03-22
+101,Kelmora Cheese Co.,Cheese Producer,Mexico,Jalisco,Guadalajara,Imported,2.0,2000.0,Small,2016-06-30
+102,Lorvex Cheese Co.,Cheese Producer,Israel,Central,Kfar HaRoeh,Domestic,1.0,1000.0,Small,2004-01-14
+103,Mireva Cheese Co.,Cheese Producer,Netherlands,Utrecht,Amersfoort,Imported,,,,1985-01-31
+104,Novaris Cheese Co.,Cheese Producer,Israel,Haifa,Ofer,Domestic,1.0,1000.0,Small,2006-03-16
+105,Orvella Dairy Foods,Dairy Manufacturer,Norway,Vestland,Bergen,Imported,57.0,57000.0,Large,2019-02-08
+106,Asteron Poultry Farms,Poultry Farm,Poland,Greater Poland,Rawicz,Imported,2.0,2000.0,Small,1979-08-14
+107,Asteron Egg Farms,Egg Farm,Singapore,Central Region,Singapore,Imported,1.0,1000.0,Small,1992-05-02
+108,Belvora Poultry Farms,Poultry Farm,Spain,Andalusia,Cordoba,Imported,1.0,1000.0,Small,2005-10-11
+109,Cendria Agri Cooperative,Agricultural Cooperative,Switzerland,Zurich,Zurich,Imported,18.0,18000.0,Medium,1988-09-20
+110,Cendria Poultry Farms,Poultry Farm,United States,California,Westlake Village,Imported,2.0,2000.0,Small,1987-12-30
+111,Dovena Poultry Farms,Poultry Farm,Israel,Northern,Afek,Domestic,2.0,2000.0,Small,1991-01-22
+112,Elvanta Poultry Farms,Poultry Farm,Israel,Central,Kvutzat Yavne,Domestic,2.0,2000.0,Small,1981-10-08
+113,Ferenza Poultry Farms,Poultry Farm,Brazil,Sao Paulo,Sao Paulo,Imported,2.0,2000.0,Small,2002-03-23
+114,Galvex Poultry Farms,Poultry Farm,Chile,O'Higgins,Rancagua,Imported,1.0,1000.0,Small,2003-06-11
+115,Heliora Poultry Farms,Poultry Farm,Denmark,Central Denmark Region,Aarhus,Imported,2.0,2000.0,Small,2007-09-27
+116,Ivantis Poultry Farms,Poultry Farm,France,Pays de la Loire,Laval,Imported,3.0,3000.0,Small,1999-01-18
+117,Jorvena Poultry Farms,Poultry Farm,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,4.0,4000.0,Small,1984-06-04
+118,Kavira Poultry Farms,Poultry Farm,Israel,Haifa,Mei Ami,Domestic,1.0,1000.0,Small,2008-10-21
+119,Belvora Egg Farms,Egg Farm,Greece,Crete,Heraklion,Imported,3.0,3000.0,Small,2022-04-03
+120,Lumera Poultry Farms,Poultry Farm,Italy,Lombardy,Bergamo,Imported,4.0,4000.0,Small,1993-06-10
+121,Merovia Poultry Farms,Poultry Farm,Mexico,Jalisco,Guadalajara,Imported,4.0,4000.0,Small,1996-10-29
+122,Dovena Agri Cooperative,Agricultural Cooperative,Netherlands,Utrecht,Amersfoort,Imported,9.0,9000.0,Medium,1991-11-16
+123,Nexora Poultry Farms,Poultry Farm,Norway,Vestland,Bergen,Imported,2.0,2000.0,Small,2022-12-15
+124,Orvella Poultry Farms,Poultry Farm,Poland,Greater Poland,Rawicz,Imported,1.0,1000.0,Small,2010-03-21
+125,Paventa Poultry Farms,Poultry Farm,Singapore,Central Region,Singapore,Imported,6.0,6000.0,Medium,1985-01-08
+126,Quorix Poultry Farms,Poultry Farm,Spain,Andalusia,Almeria,Imported,4.0,4000.0,Small,2015-10-20
+127,Ravena Poultry Farms,Poultry Farm,Switzerland,Zurich,Zurich,Imported,3.0,3000.0,Small,1990-07-27
+128,Elvanta Agri Cooperative,Agricultural Cooperative,Israel,Northern,Ashdot Ya'akov,Domestic,18.0,18000.0,Medium,2009-12-10
+129,Selvora Poultry Farms,Poultry Farm,United States,Minnesota,Wayzata,Imported,2.0,2000.0,Small,2010-04-19
+130,Tervia Poultry Farms,Poultry Farm,Brazil,Sao Paulo,Sao Paulo,Imported,2.0,2000.0,Small,2006-12-22
+131,Ulmera Poultry Farms,Poultry Farm,Israel,Northern,Yasur,Domestic,2.0,2000.0,Small,2016-04-18
+132,Cendria Egg Farms,Egg Farm,Chile,O'Higgins,Rancagua,Imported,1.0,1000.0,Small,1978-04-06
+133,Vireon Poultry Farms,Poultry Farm,Denmark,Central Denmark Region,Randers,Imported,2.0,2000.0,Small,1994-12-01
+134,Wexora Poultry Farms,Poultry Farm,France,Pays de la Loire,Laval,Imported,2.0,2000.0,Small,1979-01-28
+135,Dovena Egg Farms,Egg Farm,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,1.0,1000.0,Small,2022-03-09
+136,Xandria Poultry Farms,Poultry Farm,Greece,Crete,Heraklion,Imported,1.0,1000.0,Small,1982-03-30
+137,Yavera Poultry Farms,Poultry Farm,Italy,Lombardy,San Pellegrino Terme,Imported,2.0,2000.0,Small,2016-03-11
+138,Zenvia Poultry Farms,Poultry Farm,Israel,Southern,Ami'oz,Domestic,1.0,1000.0,Small,2020-09-01
+139,Avelon Poultry Farms,Poultry Farm,Mexico,Jalisco,Guadalajara,Imported,3.0,3000.0,Small,1986-10-09
+140,Brinova Poultry Farms,Poultry Farm,Israel,Southern,Klachim,Domestic,4.0,4000.0,Small,1998-01-06
+141,Corvanta Poultry Farms,Poultry Farm,Israel,Tel Aviv,Tel Aviv,Domestic,1.0,1000.0,Small,1983-05-26
+142,Elvanta Egg Farms,Egg Farm,Netherlands,Utrecht,Amersfoort,Imported,,,,1997-03-05
+143,Delmira Poultry Farms,Poultry Farm,Norway,Vestland,Bergen,Imported,4.0,4000.0,Small,1983-05-21
+144,Evoris Poultry Farms,Poultry Farm,Poland,Greater Poland,Rawicz,Imported,3.0,3000.0,Small,2005-11-04
+145,Ferenza Egg Farms,Egg Farm,Singapore,Central Region,Singapore,Imported,1.0,1000.0,Small,2007-08-18
+146,Fentara Poultry Farms,Poultry Farm,Israel,Southern,Ein HaBesor,Domestic,1.0,1000.0,Small,1999-03-16
+147,Gravena Poultry Farms,Poultry Farm,Spain,Andalusia,Cordoba,Imported,2.0,2000.0,Small,2013-10-09
+148,Havora Poultry Farms,Poultry Farm,Switzerland,Zurich,Zurich,Imported,2.0,2000.0,Small,2001-08-23
+149,Galvex Egg Farms,Egg Farm,United States,Illinois,Chicago,Imported,1.0,1000.0,Small,1987-11-27
+150,Invera Poultry Farms,Poultry Farm,Brazil,Sao Paulo,Sao Paulo,Imported,,,,1986-09-20
+151,Ferenza Agri Cooperative,Agricultural Cooperative,Chile,O'Higgins,Rancagua,Imported,34.0,34000.0,Medium,1992-07-13
+152,Juvanta Poultry Farms,Poultry Farm,Denmark,Central Denmark Region,Aarhus,Imported,6.0,6000.0,Medium,2017-06-11
+153,Kelmora Poultry Farms,Poultry Farm,France,Pays de la Loire,Laval,Imported,8.0,8000.0,Medium,2014-08-24
+154,Galvex Agri Cooperative,Agricultural Cooperative,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,26.0,26000.0,Medium,2010-01-31
+155,Lorvex Poultry Farms,Poultry Farm,Greece,Crete,Heraklion,Imported,3.0,3000.0,Small,2006-08-03
+156,Mireva Poultry Farms,Poultry Farm,Israel,Northern,Dovrat,Domestic,1.0,1000.0,Small,1996-09-18
+157,Novaris Poultry Farms,Poultry Farm,Israel,Northern,Ein Harod Meuhad,Domestic,2.0,2000.0,Small,2015-02-17
+158,Orelia Poultry Farms,Poultry Farm,Italy,Emilia-Romagna,Parma,Imported,1.0,1000.0,Small,1999-10-27
+159,Pravena Poultry Farms,Poultry Farm,Israel,Northern,Kfar Hittim,Domestic,2.0,2000.0,Small,2020-05-22
+160,Quentra Poultry Farms,Poultry Farm,Israel,Southern,Neve Harif,Domestic,2.0,2000.0,Small,1978-07-23
+161,Renvora Poultry Farms,Poultry Farm,Mexico,Jalisco,Guadalajara,Imported,2.0,2000.0,Small,2009-07-13
+162,Heliora Agri Cooperative,Agricultural Cooperative,Netherlands,Utrecht,Amersfoort,Imported,20.0,20000.0,Medium,1977-09-25
+163,Heliora Egg Farms,Egg Farm,Israel,Northern,Kerem Ben Zimra,Domestic,2.0,2000.0,Small,1985-05-23
+164,Sorevia Poultry Farms,Poultry Farm,Norway,Vestland,Bergen,Imported,1.0,1000.0,Small,1989-10-01
+165,Talvex Poultry Farms,Poultry Farm,Poland,Greater Poland,Rawicz,Imported,6.0,6000.0,Medium,1979-02-20
+166,Ivantis Produce Co.,Mixed Produce Grower,Israel,Southern,Be'er Sheva,Domestic,3.0,3000.0,Small,1988-02-20
+167,Jorvena Produce Co.,Mixed Produce Grower,Singapore,Central Region,Singapore,Imported,4.0,4000.0,Small,1977-01-30
+168,Heliora Fruit Farms,Fruit Grower,Israel,Northern,Tiberias,Domestic,6.0,6000.0,Medium,2022-04-25
+169,Dovena Fresh Produce,Vegetable Grower,Spain,Andalusia,Almeria,Imported,2.0,2000.0,Small,1991-07-15
+170,Ivantis Agri Cooperative,Agricultural Cooperative,Switzerland,Zurich,Zurich,Imported,26.0,26000.0,Medium,1987-01-22
+171,Ivantis Fruit Farms,Fruit Grower,Israel,Haifa,Zikhron Ya'akov,Domestic,1.0,1000.0,Small,2022-12-21
+172,Elvanta Fresh Produce,Vegetable Grower,Israel,Southern,Hatzeva,Domestic,9.0,9000.0,Medium,2010-10-26
+173,Kavira Produce Co.,Mixed Produce Grower,Israel,Southern,Lachish,Domestic,13.0,13000.0,Medium,1985-04-30
+174,Ferenza Fresh Produce,Vegetable Grower,Israel,Northern,Afula,Domestic,9.0,9000.0,Medium,1999-01-21
+175,Jorvena Fruit Farms,Fruit Grower,United States,California,Westlake Village,Imported,2.0,2000.0,Small,2015-06-21
+176,Galvex Fresh Produce,Vegetable Grower,Brazil,Sao Paulo,Sao Paulo,Imported,6.0,6000.0,Medium,2014-06-24
+177,Kavira Fruit Farms,Fruit Grower,Israel,Northern,Safed,Domestic,2.0,2000.0,Small,1986-02-17
+178,Lumera Produce Co.,Mixed Produce Grower,Chile,O'Higgins,Rancagua,Imported,4.0,4000.0,Small,1980-01-09
+179,Lumera Fruit Farms,Fruit Grower,Israel,Southern,Mivtahim,Domestic,1.0,1000.0,Small,2012-11-04
+180,Merovia Fruit Farms,Fruit Grower,Denmark,Central Denmark Region,Randers,Imported,2.0,2000.0,Small,1977-10-04
+181,Merovia Produce Co.,Mixed Produce Grower,France,Pays de la Loire,Laval,Imported,2.0,2000.0,Small,2012-01-09
+182,Heliora Fresh Produce,Vegetable Grower,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,4.0,4000.0,Small,2005-03-14
+183,Ivantis Fresh Produce,Vegetable Grower,Israel,Central,Petah Tikva,Domestic,4.0,4000.0,Small,2000-08-15
+184,Nexora Fruit Farms,Fruit Grower,Israel,Northern,Katzrin,Domestic,,,,2006-03-22
+185,Jorvena Fresh Produce,Vegetable Grower,Israel,Southern,Zofar,Domestic,2.0,2000.0,Small,1994-04-22
+186,Paventa Dairy Foods,Dairy Manufacturer,Israel,Northern,Afula,Domestic,55.0,55000.0,Large,2006-03-22
+187,Orelia Cheese Co.,Cheese Producer,Greece,Crete,Heraklion,Imported,2.0,2000.0,Small,2007-10-31
+188,Quorix Dairy Foods,Dairy Manufacturer,Italy,Emilia-Romagna,Bologna,Imported,33.0,33000.0,Medium,1978-03-16
+189,Ravena Dairy Foods,Dairy Manufacturer,Israel,Southern,Be'er Sheva,Domestic,28.0,28000.0,Medium,1980-04-16
+190,Pravena Cheese Co.,Cheese Producer,Mexico,Jalisco,Guadalajara,Imported,,,,2000-12-09
+191,Quentra Cheese Co.,Cheese Producer,Netherlands,Utrecht,Amersfoort,Imported,1.0,1000.0,Small,1983-07-26
+192,Selvora Dairy Foods,Dairy Manufacturer,Norway,Vestland,Bergen,Imported,12.0,12000.0,Medium,2001-06-05
+193,Renvora Cheese Co.,Cheese Producer,Israel,Northern,Rosh Pina,Domestic,2.0,2000.0,Small,1994-06-18
+194,Tervia Dairy Foods,Dairy Manufacturer,Israel,Southern,Kiryat Gat,Domestic,4.0,4000.0,Small,1979-08-23
+195,Sorevia Cheese Co.,Cheese Producer,Poland,Greater Poland,Rawicz,Imported,1.0,1000.0,Small,2010-12-05
+196,Ivantis Egg Farms,Egg Farm,Singapore,Central Region,Singapore,Imported,1.0,1000.0,Small,1992-09-15
+197,Jorvena Egg Farms,Egg Farm,Spain,Andalusia,Cordoba,Imported,1.0,1000.0,Small,1992-01-23
+198,Urbena Poultry Farms,Poultry Farm,Switzerland,Zurich,Zurich,Imported,3.0,3000.0,Small,2019-03-25
+199,Valtora Poultry Farms,Poultry Farm,United States,Minnesota,Wayzata,Imported,2.0,2000.0,Small,2005-12-24
+200,Wenvera Poultry Farms,Poultry Farm,Brazil,Sao Paulo,Sao Paulo,Imported,3.0,3000.0,Small,2017-01-28
+201,Kavira Egg Farms,Egg Farm,Chile,O'Higgins,Rancagua,Imported,,,,2018-07-11
+202,Xevora Poultry Farms,Poultry Farm,Israel,Southern,Sderot,Domestic,2.0,2000.0,Small,1991-04-09
+203,Yorvex Poultry Farms,Poultry Farm,Denmark,Central Denmark Region,Aarhus,Imported,4.0,4000.0,Small,2003-09-10
+204,Lumera Egg Farms,Egg Farm,Israel,Central,Netanya,Domestic,1.0,1000.0,Small,2016-05-19
+205,Zorena Poultry Farms,Poultry Farm,France,Pays de la Loire,Laval,Imported,3.0,3000.0,Small,2007-05-14
+206,Ferenza Protein Foods,Meat Processor,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,5.0,5000.0,Medium,1999-06-01
+207,Galvex Protein Foods,Meat Processor,Greece,Crete,Heraklion,Imported,10.0,10000.0,Medium,1995-11-28
+208,Heliora Protein Foods,Meat Processor,Italy,Lombardy,Bergamo,Imported,16.0,16000.0,Medium,1987-12-08
+209,Ivantis Protein Foods,Meat Processor,Mexico,Jalisco,Guadalajara,Imported,8.0,8000.0,Medium,1988-06-01
+210,Jorvena Protein Foods,Meat Processor,Netherlands,Utrecht,Amersfoort,Imported,12.0,12000.0,Medium,2000-09-03
+211,Cendria Oils,Olive Oil Producer,Israel,Northern,Karmiel,Domestic,4.0,4000.0,Small,1998-12-23
+212,Dovena Oils,Olive Oil Producer,Norway,Vestland,Bergen,Imported,2.0,2000.0,Small,1995-05-07
+213,Belvora Honey Co.,Honey Producer,Poland,Greater Poland,Rawicz,Imported,,,,1989-02-08
+214,Belvora Grain & Pulses,Grain & Legume Processor,Singapore,Central Region,Singapore,Imported,129.0,129000.0,Large,2013-02-03
+215,Cendria Grain & Pulses,Grain & Legume Processor,Spain,Andalusia,Almeria,Imported,29.0,29000.0,Medium,1993-02-05
+1016,Asteron Beverages,Beverage Manufacturer,Switzerland,Zurich,Zurich,Imported,386.0,386000.0,Large,1984-05-28
+1017,Belvora Beverages,Beverage Manufacturer,United States,Illinois,Chicago,Imported,662.0,662000.0,Large,2009-06-28
+1018,Cendria Beverages,Beverage Manufacturer,Brazil,Sao Paulo,Sao Paulo,Imported,122.0,122000.0,Large,1997-08-27
+1019,Dovena Beverages,Beverage Manufacturer,Chile,O'Higgins,Rancagua,Imported,114.0,114000.0,Large,1990-05-19
+1020,Elvanta Beverages,Beverage Manufacturer,Denmark,Central Denmark Region,Randers,Imported,233.0,233000.0,Large,1979-01-22
+1021,Asteron Seafood Foods,Fish & Seafood Producer,Israel,Northern,Kiryat Shmona,Domestic,4.0,4000.0,Small,1994-01-01
+1022,Belvora Seafood Foods,Fish & Seafood Producer,France,Pays de la Loire,Laval,Imported,5.0,5000.0,Medium,1987-01-01
+1023,Cendria Seafood Foods,Fish & Seafood Producer,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,4.0,4000.0,Small,1998-01-01
+1024,Dovena Seafood Foods,Fish & Seafood Producer,Israel,Northern,Acre,Domestic,3.0,3000.0,Small,2006-01-01
+1025,Elvanta Seafood Foods,Fish & Seafood Producer,Greece,Crete,Heraklion,Imported,2.0,2000.0,Small,2012-01-01
+1026,Orvella Fruit Farms,Fruit Grower,United States,California,Westlake Village,Imported,20.0,20000.0,Medium,1985-01-01
+1027,Paventa Fruit Farms,Fruit Grower,Chile,O'Higgins,Rancagua,Imported,16.0,16000.0,Medium,1998-01-01
+1028,Kavira Fresh Produce,Vegetable Grower,Mexico,Jalisco,Guadalajara,Imported,24.0,24000.0,Medium,1990-01-01
+1029,Lumera Fresh Produce,Vegetable Grower,Spain,Andalusia,Almeria,Imported,25.0,25000.0,Medium,1996-01-01
+1030,Ulmera Dairy Foods,Dairy Manufacturer,Denmark,Central Denmark Region,Aarhus,Imported,40.0,40000.0,Medium,2000-01-01
+1031,Vireon Dairy Foods,Dairy Manufacturer,Netherlands,Utrecht,Amersfoort,Imported,22.0,22000.0,Medium,2008-01-01
+1032,Talvex Cheese Co.,Cheese Producer,France,Pays de la Loire,Laval,Imported,27.0,27000.0,Medium,1980-01-01
+1033,Urbena Cheese Co.,Cheese Producer,Italy,Lombardy,Bergamo,Imported,21.0,21000.0,Medium,1994-01-01
+1034,Dovena Grain & Pulses,Grain & Legume Processor,United States,Minnesota,Wayzata,Imported,116.0,116000.0,Large,1985-01-01
+1035,Elvanta Grain & Pulses,Grain & Legume Processor,Singapore,Central Region,Singapore,Imported,120.0,120000.0,Large,1989-01-01
+1036,Kavira Protein Foods,Meat Processor,Brazil,Sao Paulo,Sao Paulo,Imported,16.0,16000.0,Medium,1953-01-01
+1037,Lumera Protein Foods,Meat Processor,Denmark,Central Denmark Region,Randers,Imported,13.0,13000.0,Medium,1990-01-01
+1038,Ferenza Seafood Foods,Fish & Seafood Producer,Norway,Vestland,Bergen,Imported,3.0,3000.0,Small,1992-01-01
+1039,Galvex Seafood Foods,Fish & Seafood Producer,Norway,Vestland,Bergen,Imported,5.0,5000.0,Medium,1995-01-01
+1040,Elvanta Oils,Olive Oil Producer,Spain,Andalusia,Cordoba,Imported,7.0,7000.0,Medium,1990-01-01
+1041,Ferenza Oils,Olive Oil Producer,Greece,Crete,Heraklion,Imported,4.0,4000.0,Small,2001-01-01
+1042,Ferenza Beverages,Beverage Manufacturer,Italy,Lombardy,San Pellegrino Terme,Imported,104.0,104000.0,Large,1970-01-01
+1043,Galvex Beverages,Beverage Manufacturer,Germany,Rhineland-Palatinate,Nieder-Olm,Imported,112.0,112000.0,Large,1995-01-01
+1044,Elvanta Food Ingredients,Food Ingredients Manufacturer,Switzerland,Zurich,Zurich,Imported,73.0,73000.0,Large,1996-01-01
+1045,Ferenza Food Ingredients,Food Ingredients Manufacturer,United States,Illinois,Chicago,Imported,49.0,49000.0,Medium,1985-01-01
+1046,Belvora Foods,Food Manufacturer,Italy,Emilia-Romagna,Parma,Imported,16.0,16000.0,Medium,1970-01-01
+1047,Cendria Foods,Food Manufacturer,Italy,Emilia-Romagna,Bologna,Imported,15.0,15000.0,Medium,2004-01-01
+1048,Merovia Egg Farms,Egg Farm,Poland,Greater Poland,Rawicz,Imported,6.0,6000.0,Medium,1992-01-01

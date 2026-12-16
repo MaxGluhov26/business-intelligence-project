@@ -1,0 +1,321 @@
+ProductID,ProductName,ProductCategory,CaloriesPer100g,CalorieCategory
+56,Beefsteak Tomato,Vegetable,18,Low
+57,Roma Tomato,Vegetable,18,Low
+58,Cherry Tomato,Vegetable,18,Low
+59,Yellow Tomato,Vegetable,15,Low
+60,Green Tomato,Vegetable,23,Low
+61,Red Bell Pepper,Vegetable,31,Low
+62,Green Bell Pepper,Vegetable,20,Low
+63,Yellow Bell Pepper,Vegetable,27,Low
+64,Orange Bell Pepper,Vegetable,29,Low
+65,Jalapeño Pepper,Vegetable,29,Low
+66,Hot Chili Pepper,Vegetable,40,Low
+67,Cucumber,Vegetable,15,Low
+68,Persian Cucumber,Vegetable,15,Low
+69,Zucchini,Vegetable,17,Low
+70,Yellow Squash,Vegetable,16,Low
+71,Eggplant,Vegetable,25,Low
+72,Pumpkin,Vegetable,26,Low
+73,Butternut Squash,Vegetable,45,Low
+74,Acorn Squash,Vegetable,40,Low
+75,Spaghetti Squash,Vegetable,31,Low
+76,Chayote,Vegetable,19,Low
+77,Potato,Vegetable,77,Low
+78,Red Potato,Vegetable,70,Low
+79,Sweet Potato,Vegetable,86,Low
+80,Carrot,Vegetable,41,Low
+81,Beetroot,Vegetable,43,Low
+82,Turnip,Vegetable,28,Low
+83,Radish,Vegetable,16,Low
+84,Daikon Radish,Vegetable,18,Low
+85,Parsnip,Vegetable,75,Low
+86,Jerusalem Artichoke,Vegetable,73,Low
+87,Celery Root,Vegetable,42,Low
+88,Kohlrabi,Vegetable,27,Low
+89,Yellow Onion,Vegetable,40,Low
+90,Red Onion,Vegetable,40,Low
+91,White Onion,Vegetable,40,Low
+92,Shallot,Vegetable,72,Low
+93,Garlic,Vegetable,149,Low
+94,Leek,Vegetable,61,Low
+95,Romaine Lettuce,Vegetable,17,Low
+96,Iceberg Lettuce,Vegetable,14,Low
+97,Butter Lettuce,Vegetable,13,Low
+98,Spinach,Vegetable,23,Low
+99,Baby Spinach,Vegetable,23,Low
+100,Kale,Vegetable,49,Low
+101,Swiss Chard,Vegetable,19,Low
+102,Arugula,Vegetable,25,Low
+103,Endive,Vegetable,17,Low
+104,Chicory,Vegetable,23,Low
+105,Watercress,Vegetable,11,Low
+106,Bok Choy,Vegetable,13,Low
+107,Collard Greens,Vegetable,32,Low
+108,Mustard Greens,Vegetable,27,Low
+109,Green Cabbage,Vegetable,25,Low
+110,Red Cabbage,Vegetable,31,Low
+111,Savoy Cabbage,Vegetable,27,Low
+112,Cauliflower,Vegetable,25,Low
+113,Broccoli,Vegetable,34,Low
+114,Brussels Sprouts,Vegetable,43,Low
+115,Romanesco,Vegetable,30,Low
+116,Artichoke,Vegetable,47,Low
+117,Asparagus,Vegetable,20,Low
+118,Green Beans,Vegetable,31,Low
+119,Fresh Green Peas,Vegetable,81,Low
+120,Sweet Corn,Vegetable,86,Low
+121,Okra,Vegetable,33,Low
+122,Parsley,Vegetable,36,Low
+123,Cilantro,Vegetable,23,Low
+124,Dill,Vegetable,43,Low
+125,Basil,Vegetable,23,Low
+126,Mint,Vegetable,44,Low
+127,Rosemary,Vegetable,131,Low
+128,Thyme,Vegetable,101,Low
+129,Fresh Oregano,Vegetable,44,Low
+130,White Button Mushroom,Vegetable,22,Low
+131,Portobello Mushroom,Vegetable,22,Low
+132,Oyster Mushroom,Vegetable,33,Low
+133,Shiitake Mushroom,Vegetable,34,Low
+134,Enoki Mushroom,Vegetable,37,Low
+135,King Oyster Mushroom,Vegetable,35,Low
+1,Gala Apple,Fruit,52,Low
+2,Granny Smith Apple,Fruit,52,Low
+3,Golden Delicious Apple,Fruit,57,Low
+4,Pink Lady Apple,Fruit,55,Low
+5,Red Delicious Apple,Fruit,59,Low
+6,Fuji Apple,Fruit,63,Low
+7,Jonathan Apple,Fruit,52,Low
+8,Navel Orange,Fruit,47,Low
+9,Valencia Orange,Fruit,49,Low
+10,Clementine,Fruit,47,Low
+11,Mandarin,Fruit,53,Low
+12,Tangerine,Fruit,53,Low
+13,White Grapefruit,Fruit,33,Low
+14,Red Grapefruit,Fruit,42,Low
+15,Pomelo,Fruit,38,Low
+16,Lemon,Fruit,29,Low
+17,Lime,Fruit,30,Low
+18,Yellow Peach,Fruit,39,Low
+19,White Peach,Fruit,39,Low
+20,Nectarine,Fruit,44,Low
+21,Red Plum,Fruit,46,Low
+22,Black Plum,Fruit,46,Low
+23,Apricot,Fruit,48,Low
+24,Sweet Cherry,Fruit,63,Low
+25,Sour Cherry,Fruit,50,Low
+26,Fresh Fig,Fruit,74,Low
+27,Persimmon,Fruit,70,Low
+28,Quince,Fruit,57,Low
+29,Strawberry,Fruit,32,Low
+30,Blueberry,Fruit,57,Low
+31,Raspberry,Fruit,52,Low
+32,Blackberry,Fruit,43,Low
+33,Red Currant,Fruit,56,Low
+34,Black Currant,Fruit,63,Low
+35,Cranberry,Fruit,46,Low
+36,Mulberry,Fruit,43,Low
+37,Banana,Fruit,89,Low
+38,Mango,Fruit,60,Low
+39,Pineapple,Fruit,50,Low
+40,Papaya,Fruit,43,Low
+41,Kiwi,Fruit,61,Low
+42,Guava,Fruit,68,Low
+43,Passion Fruit,Fruit,97,Low
+44,Lychee,Fruit,66,Low
+45,Pomegranate,Fruit,83,Low
+46,Avocado,Fruit,160,Low
+48,Prickly Pear,Fruit,41,Low
+49,Watermelon,Fruit,30,Low
+50,Cantaloupe Melon,Fruit,34,Low
+51,Honeydew Melon,Fruit,36,Low
+54,Loquat,Fruit,47,Low
+55,Carambola,Fruit,31,Low
+171,Whole Cow Milk 3.5%,Dairy,61,Low
+172,Cow Milk 3%,Dairy,59,Low
+173,Cow Milk 2%,Dairy,50,Low
+174,Cow Milk 1%,Dairy,42,Low
+175,Skim Cow Milk,Dairy,34,Low
+176,Goat Milk,Dairy,69,Low
+177,Sheep Milk,Dairy,108,Low
+178,Buffalo Milk,Dairy,97,Low
+179,Plain Yogurt 1.5%,Dairy,50,Low
+180,Plain Yogurt 3%,Dairy,61,Low
+181,Greek Yogurt 5%,Dairy,97,Low
+182,Greek Yogurt 10%,Dairy,133,Low
+183,Goat Yogurt,Dairy,69,Low
+184,Sheep Yogurt,Dairy,100,Low
+185,Kefir,Dairy,61,Low
+186,Sour Cream 9%,Dairy,117,Low
+187,Sour Cream 15%,Dairy,159,Low
+189,Cooking Cream 15%,Dairy,160,Low
+191,Cottage Cheese 3%,Dairy,85,Low
+192,Cottage Cheese 5%,Dairy,103,Low
+193,White Cheese 5%,Dairy,100,Low
+200,Labneh,Dairy,150,Low
+201,"Whole Chicken Egg, Raw",Egg,143,Low
+202,"Chicken Egg White, Raw",Egg,52,Low
+204,"Quail Egg, Raw",Egg,158,Low
+205,"Duck Egg, Raw",Egg,185,Low
+206,"Turkey Egg, Raw",Egg,171,Low
+207,"Chicken Breast, Skinless, Raw",Meat,120,Low
+208,"Chicken Thigh, Skinless, Raw",Meat,144,Low
+209,"Chicken Drumstick, Raw",Meat,161,Low
+211,"Whole Chicken, Raw",Meat,190,Low
+212,"Chicken Liver, Raw",Meat,119,Low
+213,"Chicken Gizzard, Raw",Meat,94,Low
+214,"Turkey Breast, Raw",Meat,114,Low
+215,"Turkey Thigh, Raw",Meat,135,Low
+216,"Ground Turkey, Raw",Meat,170,Low
+217,"Whole Turkey, Raw",Meat,160,Low
+218,"Ground Beef 5% Fat, Raw",Meat,137,Low
+219,"Ground Beef 10% Fat, Raw",Meat,176,Low
+222,"Beef Tenderloin, Raw",Meat,179,Low
+227,"Beef Liver, Raw",Meat,135,Low
+228,"Veal Cutlet, Raw",Meat,172,Low
+232,"Goat Meat, Raw",Meat,109,Low
+233,"Pork Tenderloin, Raw",Meat,120,Low
+234,"Pork Shoulder, Raw",Meat,186,Low
+236,"Duck Breast, Skinless, Raw",Meat,123,Low
+238,"Rainbow Trout, Raw",Fish & Seafood,148,Low
+239,"Sea Bream, Raw",Fish & Seafood,96,Low
+240,"Sea Bass, Raw",Fish & Seafood,97,Low
+241,"Tilapia, Raw",Fish & Seafood,96,Low
+242,"Tuna, Raw",Fish & Seafood,144,Low
+245,"Cod, Raw",Fish & Seafood,82,Low
+246,"Hake, Raw",Fish & Seafood,90,Low
+247,"Halibut, Raw",Fish & Seafood,111,Low
+248,"Carp, Raw",Fish & Seafood,127,Low
+249,"Mullet, Raw",Fish & Seafood,117,Low
+250,"Red Snapper, Raw",Fish & Seafood,100,Low
+251,"Grouper, Raw",Fish & Seafood,92,Low
+252,"Anchovy, Raw",Fish & Seafood,131,Low
+253,"Herring, Raw",Fish & Seafood,158,Low
+254,"Swordfish, Raw",Fish & Seafood,144,Low
+255,"Shrimp, Raw",Fish & Seafood,85,Low
+256,"Prawn, Raw",Fish & Seafood,99,Low
+257,"Crab Meat, Raw",Fish & Seafood,87,Low
+258,"Lobster, Raw",Fish & Seafood,89,Low
+259,"Mussel, Raw",Fish & Seafood,86,Low
+260,"Clam, Raw",Fish & Seafood,74,Low
+261,"Oyster, Raw",Fish & Seafood,68,Low
+262,"Squid, Raw",Fish & Seafood,92,Low
+263,"Octopus, Raw",Fish & Seafood,82,Low
+264,"Scallop, Raw",Fish & Seafood,69,Low
+277,Still Mineral Water,Beverage,0,Low
+278,Spring Water,Beverage,0,Low
+279,Purified Water,Beverage,0,Low
+280,Sparkling Water,Beverage,0,Low
+281,Orange Juice,Beverage,45,Low
+282,Apple Juice,Beverage,46,Low
+283,Grape Juice,Beverage,60,Low
+284,Tomato Juice,Beverage,17,Low
+285,Lemon Juice,Beverage,22,Low
+286,Pomegranate Juice,Beverage,54,Low
+287,Carrot Juice,Beverage,40,Low
+288,Grapefruit Juice,Beverage,39,Low
+297,Table Salt,Food Ingredient,0,Low
+299,Fresh Baker's Yeast,Food Ingredient,105,Low
+303,Tomato Paste,Food Ingredient,82,Low
+308,Baking Soda,Food Ingredient,0,Low
+309,Hummus,Prepared Food,166,Low
+310,Pickled Cucumber,Prepared Food,11,Low
+311,Green Olives in Brine,Prepared Food,145,Low
+312,Black Olives in Brine,Prepared Food,116,Low
+317,Tofu,Prepared Food,76,Low
+318,Tempeh,Prepared Food,193,Low
+320,Tahini Sauce,Prepared Food,180,Low
+47,Fresh Coconut,Fruit,354,Medium
+52,Medjool Date,Fruit,277,Medium
+53,Barhi Date,Fruit,282,Medium
+136,Hard Wheat Grain,Grain & Legume,339,Medium
+137,Soft Wheat Grain,Grain & Legume,340,Medium
+138,Durum Wheat,Grain & Legume,339,Medium
+139,Barley Grain,Grain & Legume,354,Medium
+140,Whole Oats,Grain & Legume,389,Medium
+141,Rye Grain,Grain & Legume,338,Medium
+142,Corn Grain,Grain & Legume,365,Medium
+143,White Rice,Grain & Legume,365,Medium
+144,Brown Rice,Grain & Legume,370,Medium
+145,Basmati Rice,Grain & Legume,356,Medium
+146,Jasmine Rice,Grain & Legume,356,Medium
+147,Bulgur,Grain & Legume,342,Medium
+148,Quinoa,Grain & Legume,368,Medium
+149,Buckwheat,Grain & Legume,343,Medium
+150,Sorghum,Grain & Legume,329,Medium
+151,Millet,Grain & Legume,378,Medium
+152,Pearl Barley,Grain & Legume,352,Medium
+153,"Green Lentils, Dry",Grain & Legume,352,Medium
+154,"Red Lentils, Dry",Grain & Legume,358,Medium
+155,"Brown Lentils, Dry",Grain & Legume,353,Medium
+156,"Chickpeas, Dry",Grain & Legume,364,Medium
+157,"Kidney Beans, Dry",Grain & Legume,333,Medium
+158,"Black Beans, Dry",Grain & Legume,341,Medium
+159,"White Beans, Dry",Grain & Legume,333,Medium
+160,"Navy Beans, Dry",Grain & Legume,337,Medium
+161,"Pinto Beans, Dry",Grain & Legume,347,Medium
+162,"Split Peas, Dry",Grain & Legume,341,Medium
+163,"Soybeans, Dry",Grain & Legume,446,Medium
+164,"Fava Beans, Dry",Grain & Legume,341,Medium
+165,"Mung Beans, Dry",Grain & Legume,347,Medium
+166,"Lupin Beans, Dry",Grain & Legume,371,Medium
+167,"Black-Eyed Peas, Dry",Grain & Legume,336,Medium
+168,"Adzuki Beans, Dry",Grain & Legume,329,Medium
+169,"Cannellini Beans, Dry",Grain & Legume,333,Medium
+170,"Green Peas, Dry",Grain & Legume,352,Medium
+188,Heavy Cream 38%,Dairy,345,Medium
+194,Feta Cheese,Dairy,264,Medium
+195,Bulgarian Cheese,Dairy,250,Medium
+196,Mozzarella Cheese,Dairy,280,Medium
+197,Cheddar Cheese,Dairy,403,Medium
+198,Gouda Cheese,Dairy,356,Medium
+199,Parmesan Cheese,Dairy,431,Medium
+203,"Chicken Egg Yolk, Raw",Egg,322,Medium
+210,"Chicken Wing, Raw",Meat,203,Medium
+220,"Ground Beef 20% Fat, Raw",Meat,254,Medium
+221,"Beef Sirloin, Raw",Meat,201,Medium
+223,"Beef Ribeye, Raw",Meat,263,Medium
+224,"Beef Brisket, Raw",Meat,247,Medium
+225,"Beef Chuck, Raw",Meat,220,Medium
+226,"Beef Short Ribs, Raw",Meat,295,Medium
+229,"Lamb Leg, Raw",Meat,206,Medium
+230,"Lamb Shoulder, Raw",Meat,282,Medium
+231,"Ground Lamb, Raw",Meat,282,Medium
+235,"Pork Belly, Raw",Meat,518,Medium
+237,"Atlantic Salmon, Raw",Fish & Seafood,208,Medium
+243,"Sardine, Raw",Fish & Seafood,208,Medium
+244,"Mackerel, Raw",Fish & Seafood,205,Medium
+289,White Wheat Flour,Food Ingredient,364,Medium
+290,Whole Wheat Flour,Food Ingredient,340,Medium
+291,Durum Semolina,Food Ingredient,360,Medium
+292,Corn Flour,Food Ingredient,361,Medium
+293,Cornstarch,Food Ingredient,381,Medium
+294,Potato Starch,Food Ingredient,333,Medium
+295,White Sugar,Food Ingredient,387,Medium
+296,Brown Sugar,Food Ingredient,380,Medium
+298,Unsweetened Cocoa Powder,Food Ingredient,228,Medium
+300,Dry Baker's Yeast,Food Ingredient,325,Medium
+301,Raw Tahini,Food Ingredient,595,Medium
+302,Date Syrup,Food Ingredient,310,Medium
+304,Wildflower Honey,Food Ingredient,304,Medium
+305,Citrus Blossom Honey,Food Ingredient,304,Medium
+306,Eucalyptus Honey,Food Ingredient,304,Medium
+307,Gelatin Powder,Food Ingredient,335,Medium
+313,Strawberry Jam,Prepared Food,250,Medium
+314,Apricot Jam,Prepared Food,242,Medium
+315,Whole Wheat Bread,Prepared Food,247,Medium
+316,Pita Bread,Prepared Food,275,Medium
+319,Falafel Mixture,Prepared Food,333,Medium
+190,Butter,Dairy,717,High
+265,Extra Virgin Olive Oil,Oil,884,High
+266,Virgin Olive Oil,Oil,884,High
+267,Refined Olive Oil,Oil,884,High
+268,Canola Oil,Oil,884,High
+269,Sunflower Oil,Oil,884,High
+270,Soybean Oil,Oil,884,High
+271,Corn Oil,Oil,884,High
+272,Sesame Oil,Oil,884,High
+273,Avocado Oil,Oil,884,High
+274,Peanut Oil,Oil,884,High
+275,Coconut Oil,Oil,892,High
+276,Grapeseed Oil,Oil,884,High
