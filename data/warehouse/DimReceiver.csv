@@ -14,723 +14,723 @@ ReceiverID,ReceiverName,ReceiverType,ConsumerSegment,HouseholdSize,WasteType,Dis
 13,Karmiel Food Recycling,Waste facility,,,Dairy Waste,Anaerobic Digestion,Israel,Northern,Karmiel
 14,Tiberias Animal Waste Center,Waste facility,,,Meat Waste,Animal By-product Treatment,Israel,Northern,Tiberias
 15,Dimona Waste Facility,Waste facility,,,Poultry Waste,Animal By-product Treatment,Israel,Southern,Dimona
-216,Noa Cohen,Consumer,Moderately High,4,,,Israel,Central,Rehovot
-217,Ahmad Khalil,Consumer,Lower-Middle,5,,,Israel,Northern,Tiberias
-218,Maya Levi,Consumer,High,2,,,Israel,Tel Aviv,Tel Aviv
-219,Yousef Haddad,Consumer,Middle,6,,,Israel,Haifa,Haifa
-220,Daniel Mizrahi,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
-221,Rania Mansour,Consumer,Middle,4,,,Israel,Northern,Acre
-222,Lior Ben David,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
-223,Maria Levin,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
-224,Omar Jabareen,Consumer,Lower-Middle,6,,,Israel,Northern,Afula
-225,Shira Peretz,Consumer,Moderately High,3,,,Israel,Central,Netanya
-226,Eitan Azulay,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
-227,Lina Daher,Consumer,Middle,5,,,Israel,Haifa,Haifa
-228,Nadav Biton,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
-229,Sofia Romanov,Consumer,Moderately High,3,,,Israel,Central,Rishon LeZion
-230,Amir Abed,Consumer,Lower-Middle,5,,,Israel,Northern,Karmiel
-231,Yael Shalev,Consumer,Very High,1,,,Israel,Tel Aviv,Tel Aviv
-232,Mahmoud Saleh,Consumer,Low-Middle,7,,,Israel,Southern,Ashdod
-233,Tal Mor,Consumer,Middle,4,,,Israel,Central,Ramla
-234,Nour Khatib,Consumer,Lower-Middle,5,,,Israel,Northern,Acre
-235,Amit Rosen,Consumer,High,2,,,Israel,Central,Rehovot
-236,Hila Sasson,Consumer,Upper-Middle,4,,,Israel,Southern,Be'er Sheva
-237,Karim Masri,Consumer,Lower-Middle,6,,,Israel,Haifa,Hadera
-238,Alexei Petrov,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
-239,Dana Shitrit,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
-240,Samira Zoabi,Consumer,Middle,4,,,Israel,Northern,Tiberias
-241,Yuval Greenberg,Consumer,High,3,,,Israel,Central,Netanya
-242,Fadi Bishara,Consumer,Lower-Middle,5,,,Israel,Northern,Karmiel
-243,Neta Amar,Consumer,Lower-Middle,4,,,Israel,Southern,Dimona
-244,Mikhail Orlov,Consumer,Moderately High,2,,,Israel,Central,Rishon LeZion
-245,Ruth Ben Ami,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
-246,Hassan Agbaria,Consumer,Low-Middle,6,,,Israel,Haifa,Hadera
-247,Gal Sharabi,Consumer,Moderately High,4,,,Israel,Central,Rehovot
-248,Dina Srouji,Consumer,Lower-Middle,5,,,Israel,Northern,Afula
-249,Ori Katz,Consumer,Very High,2,,,Israel,Tel Aviv,Tel Aviv
-250,Israel Defense Forces,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-251,Latet,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-252,Leket Israel,Consumer,Organization,,,,Israel,Central,Petah Tikva
-253,Shufersal - Rishon LeZion Distribution Center,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-254,Rami Levy - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-255,Aroma Espresso Bar - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-256,Cafe Greg - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-257,Hadassah Medical Center,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-258,Dan Hotels - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-259,Isrotel - Tel Aviv Purchasing,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-260,Osher Ad - Petah Tikva,Consumer,Organization,,,,Israel,Central,Petah Tikva
-266,Dikla Lankri,Consumer,Upper-Middle,5,,,Israel,Jerusalem,Jerusalem
-267,Gal Bensimon,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
-268,Lior Marciano,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
-269,Maya Segal,Consumer,High,4,,,Israel,Haifa,Haifa
-270,Maayan Ayalon,Consumer,Middle,1,,,Israel,Northern,Karmiel
-271,Hanan Shalhoub,Consumer,Middle,2,,,Israel,Tel Aviv,Tel Aviv
-272,Khaled Agbaria,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-273,Anas Qasem,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
-274,Abeer Agbaria,Consumer,Upper-Middle,1,,,Israel,Southern,Ashdod
-275,Nurit Edri,Consumer,Upper-Middle,2,,,Israel,Tel Aviv,Tel Aviv
-276,Sivan Malka,Consumer,Moderately High,1,,,Israel,Southern,Ashdod
-277,Elena Makarov,Consumer,Moderately High,4,,,Israel,Central,Ramla
-278,Omer Segal,Consumer,Middle,2,,,Israel,Northern,Afula
-279,Zohar Shwartz,Consumer,Middle,2,,,Israel,Haifa,Haifa
-280,Adnan Khalil,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
-281,Eden Bar,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
-282,Tomer Lavi,Consumer,Low,5,,,Israel,Southern,Dimona
-283,Monica Martin,Consumer,Upper-Middle,5,,,Israel,Central,Rehovot
-284,Ilan Elbaz,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
-285,Nina Tarasov,Consumer,Upper-Middle,6,,,Israel,Central,Rehovot
-286,Shani Sasson,Consumer,Low-Middle,2,,,Israel,Southern,Dimona
-287,Eva Carter,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
-288,Rami Agbaria,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
-289,Hila Rosen,Consumer,Moderately High,1,,,Israel,Haifa,Hadera
-290,Noam Ben Shimon,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
-291,Matan Nahmias,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
-292,Neta Sharabi,Consumer,Upper-Middle,4,,,Israel,Central,Rishon LeZion
-293,Idan Vaknin,Consumer,Moderately High,2,,,Israel,Tel Aviv,Tel Aviv
-294,Aviv Shitrit,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
-295,Bashar Najjar,Consumer,Lower-Middle,7,,,Israel,Haifa,Hadera
-296,Roi Goldberg,Consumer,Middle,2,,,Israel,Central,Netanya
-297,Nadine Daher,Consumer,High,2,,,Israel,Tel Aviv,Tel Aviv
-298,Tehila Tal,Consumer,Low-Middle,4,,,Israel,Northern,Afula
-299,Niv Hadad,Consumer,Moderately High,4,,,Israel,Haifa,Haifa
-300,Kirill Thomas,Consumer,High,4,,,Israel,Central,Rehovot
-301,Ron Klein,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
-302,Yael Raz,Consumer,Middle,4,,,Israel,Southern,Dimona
-303,Yoni Dayan,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
-304,Rotem Asulin,Consumer,Moderately High,2,,,Israel,Central,Petah Tikva
-305,Maria Leroy,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
-306,Ruth Azoulay,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
-307,Martin Nikolaev,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
-308,Roni Halfon,Consumer,Middle,2,,,Israel,Central,Rishon LeZion
-309,Hila Ayalon,Consumer,Middle,6,,,Israel,Haifa,Haifa
-310,Victoria Fontaine,Consumer,Low-Middle,2,,,Israel,Northern,Acre
-311,Agam Vaknin,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
-312,Shani Levi,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
-313,Rula Yassin,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
-314,Roi Moyal,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
-315,Nadine Houri,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
-316,Elad Navon,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
-317,Kristina Ivanov,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
-318,Idan Saban,Consumer,High,5,,,Israel,Central,Netanya
-319,Michal Shoham,Consumer,Low-Middle,6,,,Israel,Jerusalem,Jerusalem
-320,Michal Levi,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
-321,Dvir Ben Ami,Consumer,Very High,3,,,Israel,Central,Rishon LeZion
-322,Smadar Mizrahi,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-323,Doron Revivo,Consumer,Moderately High,3,,,Israel,Northern,Afula
-324,Rotem Goldberg,Consumer,High,3,,,Israel,Central,Netanya
-325,Nicole Laurent,Consumer,Moderately High,7,,,Israel,Central,Rehovot
-326,Amit Ben Shimon,Consumer,High,3,,,Israel,Southern,Be'er Sheva
-327,Dikla Nahmias,Consumer,Moderately High,2,,,Israel,Central,Rehovot
-328,Noor Shalhoub,Consumer,Middle,4,,,Israel,Haifa,Haifa
-329,Salim Daoud,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-330,Eli Buzaglo,Consumer,Middle,2,,,Israel,Central,Petah Tikva
-331,Dikla Shapira,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
-332,Dana Shamir,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
-333,Wael Yassin,Consumer,Very High,3,,,Israel,Central,Petah Tikva
-334,Ilan Amar,Consumer,High,4,,,Israel,Haifa,Haifa
-335,Thomas Roux,Consumer,Upper-Middle,7,,,Israel,Haifa,Haifa
-336,Sapir Mor,Consumer,Low,4,,,Israel,Jerusalem,Jerusalem
-337,Or Hazan,Consumer,Lower-Middle,3,,,Israel,Central,Netanya
-338,Yifat Edri,Consumer,Low,2,,,Israel,Northern,Acre
-339,Imad Daoud,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
-340,Noa Asulin,Consumer,Moderately High,1,,,Israel,Central,Rehovot
-341,Alina Orlov,Consumer,Upper-Middle,1,,,Israel,Haifa,Hadera
-342,Anas Abed,Consumer,Middle,4,,,Israel,Central,Petah Tikva
-343,Raed Khoury,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
-344,Niv Greenberg,Consumer,Middle,6,,,Israel,Central,Rishon LeZion
-345,Ron Toledano,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
-346,Eden Sela,Consumer,Lower-Middle,4,,,Israel,Tel Aviv,Tel Aviv
-347,Yuri Belov,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
-348,Tareq Haddad,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
-349,Tatiana Brown,Consumer,Moderately High,5,,,Israel,Central,Netanya
-350,Mila Novikov,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
-351,David Bernard,Consumer,Moderately High,5,,,Israel,Haifa,Haifa
-352,Rula Qasem,Consumer,Middle,7,,,Israel,Tel Aviv,Tel Aviv
-353,Ofir Ohayon,Consumer,Middle,3,,,Israel,Haifa,Hadera
-354,Guy Carmi,Consumer,Moderately High,5,,,Israel,Southern,Ashdod
-355,Tehila Vaknin,Consumer,Lower-Middle,3,,,Israel,Northern,Afula
-356,Nurit Abutbul,Consumer,Middle,4,,,Israel,Northern,Afula
-357,Maria Ivanov,Consumer,Very High,4,,,Israel,Haifa,Haifa
-358,Ofir Weiss,Consumer,Upper-Middle,3,,,Israel,Tel Aviv,Tel Aviv
-359,Hussein Masarwa,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
-360,Daniel Saban,Consumer,Middle,2,,,Israel,Southern,Ashdod
-361,Shani Arad,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-362,Rami Mansour,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
-363,Anas Abu Rukn,Consumer,Very High,3,,,Israel,Central,Rehovot
-364,Maayan Sasson,Consumer,Moderately High,5,,,Israel,Haifa,Hadera
-365,Karim Bishara,Consumer,High,4,,,Israel,Southern,Ashdod
-366,Noam Ayalon,Consumer,Very High,1,,,Israel,Jerusalem,Jerusalem
-367,Tehila Shitrit,Consumer,Moderately High,4,,,Israel,Northern,Tiberias
-368,Ori Ohayon,Consumer,Upper-Middle,5,,,Israel,Northern,Karmiel
-369,Erez Toledano,Consumer,Moderately High,3,,,Israel,Central,Netanya
-370,Tehila Asulin,Consumer,Low-Middle,2,,,Israel,Northern,Acre
-371,Eden Arad,Consumer,Low-Middle,5,,,Israel,Northern,Acre
-372,Roni Dror,Consumer,Middle,6,,,Israel,Haifa,Haifa
-373,Keren Ben Hamo,Consumer,Upper-Middle,4,,,Israel,Southern,Ashdod
-374,Yoni Arad,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
-375,Shani Peretz,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
-376,Ziv Biton,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-377,Ron Harari,Consumer,Upper-Middle,2,,,Israel,Southern,Be'er Sheva
-378,Polina Becker,Consumer,Lower-Middle,2,,,Israel,Central,Rishon LeZion
-379,Yonatan Klein,Consumer,Upper-Middle,6,,,Israel,Central,Rishon LeZion
-380,Wael Khalil,Consumer,Very High,2,,,Israel,Central,Rehovot
-381,Marina Sokolov,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
-382,Avi Biton,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-383,Udi Elbaz,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
-384,Itai Halfon,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
-385,Meital Dror,Consumer,Middle,1,,,Israel,Southern,Ashdod
-386,Saeed Hassan,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
-387,Mark Miller,Consumer,High,2,,,Israel,Haifa,Haifa
-388,Maria Fontaine,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-389,Maayan Moshe,Consumer,Upper-Middle,3,,,Israel,Northern,Tiberias
-390,Avital Mizrahi,Consumer,Low-Middle,1,,,Israel,Northern,Karmiel
-391,Hussein Ghnaim,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
-392,Tal Shwartz,Consumer,Moderately High,5,,,Israel,Central,Petah Tikva
-393,Liat Ben Ami,Consumer,Lower-Middle,5,,,Israel,Central,Rishon LeZion
-394,Roni Lankri,Consumer,Upper-Middle,8,,,Israel,Jerusalem,Jerusalem
-395,Daniel Kadosh,Consumer,Low-Middle,7,,,Israel,Southern,Dimona
-396,Chloe Clark,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
-397,Samira Yassin,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
-398,Yarden Asulin,Consumer,Upper-Middle,6,,,Israel,Southern,Be'er Sheva
-399,Bilal Atallah,Consumer,Middle,4,,,Israel,Southern,Dimona
-400,Adi Bensimon,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
-401,Yarden Elkayam,Consumer,Lower-Middle,3,,,Israel,Northern,Afula
-402,Niv Toledano,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-403,Nadav Suissa,Consumer,Moderately High,4,,,Israel,Central,Rishon LeZion
-404,Hadar Kadosh,Consumer,Middle,1,,,Israel,Haifa,Hadera
-405,Raed Khawaled,Consumer,Moderately High,3,,,Israel,Central,Netanya
-406,Maayan Dror,Consumer,Lower-Middle,3,,,Israel,Central,Petah Tikva
-407,Harel Dayan,Consumer,Low,4,,,Israel,Northern,Tiberias
-408,Marwan Abed,Consumer,High,3,,,Israel,Southern,Be'er Sheva
-409,Ruth Ben Zaken,Consumer,Middle,1,,,Israel,Central,Petah Tikva
-410,Layan Srouji,Consumer,Low,1,,,Israel,Central,Rishon LeZion
-411,Alma Navon,Consumer,Lower-Middle,4,,,Israel,Southern,Be'er Sheva
-412,Elad Bergman,Consumer,Middle,3,,,Israel,Tel Aviv,Tel Aviv
-413,Eden Bensimon,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
-414,Chloe Kozlov,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
-415,Duaa Daher,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
-416,Zohar Ayalon,Consumer,High,5,,,Israel,Central,Rishon LeZion
-417,Idan Ravid,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
-418,Ahmad Khawaled,Consumer,Middle,4,,,Israel,Southern,Ashdod
-419,Itai Elbaz,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
-420,Alaa Hassan,Consumer,Upper-Middle,2,,,Israel,Central,Netanya
-421,Smadar Raz,Consumer,Low-Middle,2,,,Israel,Northern,Acre
-422,Dikla Zamir,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
-423,Limor Vaknin,Consumer,Middle,3,,,Israel,Southern,Be'er Sheva
-424,Erez Barda,Consumer,Middle,4,,,Israel,Tel Aviv,Tel Aviv
-425,Ruth Sharabi,Consumer,Moderately High,1,,,Israel,Southern,Be'er Sheva
-426,Neta Katz,Consumer,Middle,4,,,Israel,Southern,Dimona
-427,Mais Assad,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
-428,Dvir Kadosh,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
-429,Henry Novikov,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
-430,Rania Shahin,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
-431,Nathan Wilson,Consumer,Affluent,2,,,Israel,Central,Rishon LeZion
-432,Ohad Lavi,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-433,Meital Peled,Consumer,Very High,6,,,Israel,Jerusalem,Jerusalem
-434,Tomer Levi,Consumer,Upper-Middle,2,,,Israel,Haifa,Hadera
-435,Lea Thomas,Consumer,Upper-Middle,1,,,Israel,Northern,Acre
-436,Noam Halfon,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
-437,Lior Segal,Consumer,Upper-Middle,6,,,Israel,Central,Ramla
-438,Gal Carmi,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
-439,Sapir Bergman,Consumer,Upper-Middle,1,,,Israel,Southern,Ashdod
-440,Roman Wilson,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-441,Hadar Tal,Consumer,Middle,5,,,Israel,Central,Ramla
-442,Sivan Sela,Consumer,Low-Middle,2,,,Israel,Central,Ramla
-443,Nathan Scott,Consumer,Upper-Middle,2,,,Israel,Southern,Dimona
-444,Tareq Hassan,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-445,Yuval Goldberg,Consumer,Lower-Middle,2,,,Israel,Central,Ramla
-446,Imad Khatib,Consumer,Middle,1,,,Israel,Southern,Be'er Sheva
-447,Assaf Peretz,Consumer,Upper-Middle,5,,,Israel,Northern,Afula
-448,Nurit Malka,Consumer,High,2,,,Israel,Jerusalem,Jerusalem
-449,Ziv Shalev,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-450,Or Peretz,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
-451,Ibrahim Farah,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
-452,Martin Kuznetsov,Consumer,Middle,2,,,Israel,Central,Netanya
-453,Matan Harari,Consumer,Moderately High,2,,,Israel,Haifa,Haifa
-454,Dina Houri,Consumer,Middle,5,,,Israel,Central,Petah Tikva
-455,Tomer Tal,Consumer,Middle,3,,,Israel,Southern,Ashdod
-456,Omer Bergman,Consumer,Moderately High,2,,,Israel,Southern,Ashdod
-457,Eden Levi,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
-458,Dvir Azoulay,Consumer,Middle,1,,,Israel,Central,Rishon LeZion
-459,Adi Rubin,Consumer,Moderately High,1,,,Israel,Central,Petah Tikva
-460,Eva Volkov,Consumer,Low,3,,,Israel,Northern,Tiberias
-461,Karim Qasem,Consumer,Very High,5,,,Israel,Haifa,Haifa
-462,Hassan Yassin,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
-463,Gil Bachar,Consumer,Low-Middle,1,,,Israel,Jerusalem,Jerusalem
-464,Sawsan Khoury,Consumer,Affluent,2,,,Israel,Central,Petah Tikva
-465,Matan Shitrit,Consumer,Middle,6,,,Israel,Central,Petah Tikva
-466,Yair Raz,Consumer,Affluent,1,,,Israel,Southern,Ashdod
-467,Martin Lewis,Consumer,Lower-Middle,2,,,Israel,Southern,Be'er Sheva
-468,Abeer Zoabi,Consumer,Low,5,,,Israel,Central,Netanya
-469,Sapir Malka,Consumer,High,1,,,Israel,Tel Aviv,Tel Aviv
-470,Hadar Bachar,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
-471,Limor Klein,Consumer,Upper-Middle,8,,,Israel,Central,Netanya
-472,Noor Hassan,Consumer,Low-Middle,5,,,Israel,Northern,Tiberias
-473,Samar Najjar,Consumer,Moderately High,5,,,Israel,Central,Rehovot
-474,Igor Young,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-475,Shir Ben David,Consumer,Upper-Middle,3,,,Israel,Northern,Karmiel
-476,Talia Hadad,Consumer,Upper-Middle,4,,,Israel,Northern,Karmiel
-477,Yuval Harari,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
-478,Erez Halfon,Consumer,Lower-Middle,5,,,Israel,Southern,Ashdod
-479,Harel Katz,Consumer,Moderately High,1,,,Israel,Southern,Be'er Sheva
-480,Keren Ben Zaken,Consumer,High,2,,,Israel,Northern,Afula
-481,Meital Ben David,Consumer,Lower-Middle,6,,,Israel,Central,Ramla
-482,Alexei Makarov,Consumer,Lower-Middle,1,,,Israel,Northern,Tiberias
-483,Yaara Suissa,Consumer,Upper-Middle,5,,,Israel,Haifa,Haifa
-484,Zohar Harari,Consumer,Moderately High,2,,,Israel,Central,Netanya
-485,Yaara Lankri,Consumer,Middle,2,,,Israel,Northern,Tiberias
-486,Mila Frank,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
-487,Yael Goldberg,Consumer,Moderately High,5,,,Israel,Southern,Ashdod
-488,Amit Hadad,Consumer,Moderately High,4,,,Israel,Northern,Karmiel
-489,Ori Elbaz,Consumer,Low-Middle,3,,,Israel,Tel Aviv,Tel Aviv
-490,Veronica Hall,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-491,Dvir Weiss,Consumer,Upper-Middle,3,,,Israel,Central,Rehovot
-492,Ziv Shani,Consumer,Upper-Middle,2,,,Israel,Central,Ramla
-493,Mariam Ghnaim,Consumer,Moderately High,4,,,Israel,Central,Netanya
-494,Chloe Walker,Consumer,Moderately High,2,,,Israel,Jerusalem,Jerusalem
-495,Itai Levi,Consumer,Affluent,2,,,Israel,Central,Rishon LeZion
-496,Elad Vaknin,Consumer,Upper-Middle,1,,,Israel,Central,Petah Tikva
-497,Erez Shapira,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
-498,Yarden Shwartz,Consumer,Upper-Middle,1,,,Israel,Jerusalem,Jerusalem
-499,Neta Levi,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
-500,Tamar Peled,Consumer,Lower-Middle,1,,,Israel,Jerusalem,Jerusalem
-501,Ahmad Haddad,Consumer,Middle,1,,,Israel,Tel Aviv,Tel Aviv
-502,Tomer Shwartz,Consumer,Low-Middle,4,,,Israel,Southern,Dimona
-503,Mona Khatib,Consumer,Middle,3,,,Israel,Southern,Ashdod
-504,Khaled Shalhoub,Consumer,Middle,3,,,Israel,Haifa,Hadera
-505,Rami Haddad,Consumer,Lower-Middle,5,,,Israel,Central,Rishon LeZion
-506,Nawal Madi,Consumer,Upper-Middle,2,,,Israel,Northern,Afula
-507,Tomer Ben Shimon,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
-508,Aya Haj,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
-509,Ofir Atias,Consumer,Middle,4,,,Israel,Northern,Tiberias
-510,Rebecca Novikov,Consumer,High,4,,,Israel,Haifa,Haifa
-511,Nina Hall,Consumer,Moderately High,3,,,Israel,Southern,Ashdod
-512,Samira Daher,Consumer,Middle,2,,,Israel,Southern,Be'er Sheva
-513,Amir Farah,Consumer,High,3,,,Israel,Jerusalem,Jerusalem
-514,Liat Kadosh,Consumer,Middle,4,,,Israel,Northern,Afula
-515,Guy Gabai,Consumer,Moderately High,4,,,Israel,Central,Rehovot
-516,Salim Ayyash,Consumer,Upper-Middle,3,,,Israel,Southern,Ashdod
-517,Yasmin Zoabi,Consumer,Middle,3,,,Israel,Haifa,Haifa
-518,Yael Sasson,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
-519,Noa Bergman,Consumer,Upper-Middle,1,,,Israel,Northern,Karmiel
-520,Noa Azoulay,Consumer,Moderately High,2,,,Israel,Northern,Acre
-521,Yifat Dror,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
-522,Shani Atias,Consumer,Very High,1,,,Israel,Central,Rehovot
-523,Ariel Mizrahi,Consumer,Lower-Middle,3,,,Israel,Southern,Ashdod
-524,Ron Zamir,Consumer,Middle,3,,,Israel,Northern,Tiberias
-525,Noga Goldberg,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
-526,Dvir Mizrahi,Consumer,Moderately High,2,,,Israel,Tel Aviv,Tel Aviv
-527,Yuval Shapira,Consumer,Lower-Middle,4,,,Israel,Central,Ramla
-528,Mila King,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
-529,Rasha Farah,Consumer,Moderately High,2,,,Israel,Central,Ramla
-530,Ahmad Houri,Consumer,High,3,,,Israel,Central,Netanya
-531,Daniel Ravid,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
-532,Monica Laurent,Consumer,Very High,2,,,Israel,Northern,Karmiel
-533,Avital Ben Hamo,Consumer,Upper-Middle,5,,,Israel,Haifa,Hadera
-534,Ruth Navon,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
-535,Eli Suissa,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
-536,Samira Ghnaim,Consumer,High,5,,,Israel,Central,Rehovot
-537,Rebecca Roth,Consumer,Upper-Middle,2,,,Israel,Northern,Karmiel
-538,Anat Elbaz,Consumer,Middle,7,,,Israel,Jerusalem,Jerusalem
-539,Samar Azzam,Consumer,Lower-Middle,2,,,Israel,Northern,Afula
-540,Ran Peretz,Consumer,Moderately High,5,,,Israel,Central,Rishon LeZion
-541,Shireen Jubran,Consumer,Moderately High,4,,,Israel,Southern,Be'er Sheva
-542,Gal Sela,Consumer,Very High,1,,,Israel,Central,Rehovot
-543,Dana Marciano,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
-544,Ilan Mor,Consumer,Lower-Middle,6,,,Israel,Northern,Karmiel
-545,Tal Elkayam,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
-546,Noa Buzaglo,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
-547,Samira Haj,Consumer,Moderately High,5,,,Israel,Central,Petah Tikva
-548,Yair Gross,Consumer,Lower-Middle,5,,,Israel,Haifa,Hadera
-549,Maya Biton,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
-550,Shai Barda,Consumer,Upper-Middle,3,,,Israel,Central,Rishon LeZion
-551,Ilan Arad,Consumer,Moderately High,5,,,Israel,Central,Rehovot
-552,Neta Elkayam,Consumer,Lower-Middle,3,,,Israel,Tel Aviv,Tel Aviv
-553,Khaled Abbas,Consumer,Very High,4,,,Israel,Central,Netanya
-554,Dmitry Green,Consumer,Lower-Middle,5,,,Israel,Jerusalem,Jerusalem
-555,Vladimir Ivanov,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
-556,Manal Hassan,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
-557,Mila Johnson,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
-558,Elena Wilson,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
-559,Yair Rosen,Consumer,Middle,5,,,Israel,Southern,Dimona
-560,Sivan Navon,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
-561,Eva Hoffman,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
-562,Assaf Harari,Consumer,Moderately High,3,,,Israel,Southern,Be'er Sheva
-563,Ali Hijazi,Consumer,Middle,4,,,Israel,Haifa,Hadera
-564,Tomer Asulin,Consumer,Lower-Middle,6,,,Israel,Central,Ramla
-565,Abeer Hamdan,Consumer,Moderately High,7,,,Israel,Haifa,Haifa
-566,Sawsan Shalhoub,Consumer,Affluent,4,,,Israel,Central,Petah Tikva
-567,Omer Ben Ami,Consumer,Upper-Middle,6,,,Israel,Central,Rishon LeZion
-568,Limor Moyal,Consumer,Middle,2,,,Israel,Haifa,Haifa
-569,Or Levi,Consumer,Upper-Middle,6,,,Israel,Northern,Acre
-570,Ohad Saban,Consumer,Low-Middle,2,,,Israel,Central,Ramla
-571,Yoni Elkayam,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
-572,Michal Abutbul,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
-573,Neta Gabai,Consumer,Middle,6,,,Israel,Haifa,Haifa
-574,Mahmoud Assad,Consumer,Lower-Middle,2,,,Israel,Haifa,Hadera
-575,Dana Ben Hamo,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
-576,Shai Shapira,Consumer,Upper-Middle,4,,,Israel,Central,Rishon LeZion
-577,Sapir Vaknin,Consumer,Middle,4,,,Israel,Northern,Karmiel
-578,Guy Biton,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
-579,Neta Raz,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
-580,Aviv Rubin,Consumer,Moderately High,2,,,Israel,Central,Netanya
-581,Amit Moyal,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
-582,Roi Segal,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-583,Eli Shitrit,Consumer,Upper-Middle,5,,,Israel,Haifa,Hadera
-584,Yifat Harari,Consumer,High,4,,,Israel,Central,Petah Tikva
-585,Kristina Weber,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
-586,Limor Bensimon,Consumer,Middle,2,,,Israel,Northern,Acre
-587,Noa Peled,Consumer,Middle,4,,,Israel,Haifa,Haifa
-588,Smadar Carmi,Consumer,High,2,,,Israel,Central,Netanya
-589,Tareq Shahin,Consumer,High,5,,,Israel,Central,Rishon LeZion
-590,Liat Azoulay,Consumer,Low-Middle,1,,,Israel,Central,Netanya
-591,Liat Shani,Consumer,Lower-Middle,5,,,Israel,Central,Petah Tikva
-592,Meital Ayalon,Consumer,Lower-Middle,3,,,Israel,Haifa,Hadera
-593,Ariel Ben Shimon,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-594,Nabil Hamdan,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
-595,Ariel Bergman,Consumer,Very High,1,,,Israel,Central,Netanya
-596,Emma Baker,Consumer,Upper-Middle,2,,,Israel,Tel Aviv,Tel Aviv
-597,Daniel Shani,Consumer,Upper-Middle,1,,,Israel,Central,Rishon LeZion
-598,Lina Shalhoub,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
-599,Tatiana Nikolaev,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-600,Omer Dahan,Consumer,Upper-Middle,1,,,Israel,Jerusalem,Jerusalem
-601,Doron Levi,Consumer,Middle,4,,,Israel,Central,Petah Tikva
-602,Harel Marciano,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-603,Nurit Ben Ami,Consumer,Moderately High,2,,,Israel,Jerusalem,Jerusalem
-604,Lior Gross,Consumer,Lower-Middle,1,,,Israel,Central,Netanya
-605,Lina Bishara,Consumer,Moderately High,1,,,Israel,Jerusalem,Jerusalem
-606,Gal Harari,Consumer,Low-Middle,5,,,Israel,Jerusalem,Jerusalem
-607,Roman Medvedev,Consumer,Low-Middle,7,,,Israel,Jerusalem,Jerusalem
-608,Olga Kozlov,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
-609,Tal Shapira,Consumer,Moderately High,6,,,Israel,Central,Netanya
-610,Boaz Biton,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
-611,Duaa Ghanem,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
-612,Isabella Novikov,Consumer,High,1,,,Israel,Haifa,Haifa
-613,Bar Sela,Consumer,Low-Middle,3,,,Israel,Haifa,Haifa
-614,Noa Shwartz,Consumer,Upper-Middle,3,,,Israel,Central,Rehovot
-615,Dana Lavi,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
-616,Noam Elbaz,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-617,Yifat Bachar,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-618,Amit Halfon,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
-619,Udi Shamir,Consumer,Very High,2,,,Israel,Central,Rehovot
-620,Thomas Makarov,Consumer,Upper-Middle,1,,,Israel,Tel Aviv,Tel Aviv
-621,Avi Peled,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
-622,Doron Shapira,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
-623,Lama Halabi,Consumer,Low,1,,,Israel,Northern,Afula
-624,Avital Barda,Consumer,Middle,2,,,Israel,Southern,Ashdod
-625,Fadi Hijazi,Consumer,Very High,4,,,Israel,Southern,Ashdod
-626,Anas Salameh,Consumer,Lower-Middle,1,,,Israel,Central,Rehovot
-627,Wafaa Houri,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
-628,Marina Muller,Consumer,Moderately High,1,,,Israel,Haifa,Hadera
-629,Ofir Sharabi,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
-630,Dana Arad,Consumer,High,2,,,Israel,Central,Rishon LeZion
-631,Tamar Atias,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
-632,Manal Mahajna,Consumer,Very High,4,,,Israel,Jerusalem,Jerusalem
-633,Assaf Amar,Consumer,Lower-Middle,6,,,Israel,Haifa,Haifa
-634,Tal Bar,Consumer,Lower-Middle,5,,,Israel,Northern,Afula
-635,Or Edri,Consumer,Middle,4,,,Israel,Tel Aviv,Tel Aviv
-636,Hila Segal,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
-637,Maya Edri,Consumer,Lower-Middle,4,,,Israel,Haifa,Hadera
-638,Rami Najjar,Consumer,Middle,5,,,Israel,Northern,Karmiel
-639,Rebecca Scott,Consumer,Middle,1,,,Israel,Jerusalem,Jerusalem
-640,Hila Ben Ami,Consumer,Very High,5,,,Israel,Central,Netanya
-641,Maayan Hazan,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
-642,Yoni Dahan,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
-643,Rotem Shoham,Consumer,High,1,,,Israel,Northern,Tiberias
-644,Guy Malka,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-645,Talia Greenberg,Consumer,Lower-Middle,6,,,Israel,Northern,Tiberias
-646,Meital Buzaglo,Consumer,High,2,,,Israel,Southern,Be'er Sheva
-647,Boaz Elbaz,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
-648,Dikla Marciano,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
-649,Shahar Ohayon,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
-650,Keren Zamir,Consumer,Upper-Middle,5,,,Israel,Central,Rehovot
-651,Keren Hadad,Consumer,Lower-Middle,1,,,Israel,Haifa,Haifa
-652,Boaz Carmi,Consumer,Low,5,,,Israel,Northern,Acre
-653,Eli Asulin,Consumer,Moderately High,1,,,Israel,Central,Rishon LeZion
-654,Maor Buzaglo,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
-655,Ofir Katz,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
-656,Avital Asulin,Consumer,Lower-Middle,2,,,Israel,Central,Netanya
-657,Guy Bergman,Consumer,Moderately High,2,,,Israel,Central,Rehovot
-658,Roi Edri,Consumer,Moderately High,4,,,Israel,Southern,Ashdod
-659,Firas Zoabi,Consumer,Upper-Middle,3,,,Israel,Haifa,Hadera
-660,Reem Jamal,Consumer,Middle,3,,,Israel,Central,Petah Tikva
-661,Yifat Peretz,Consumer,Middle,3,,,Israel,Northern,Acre
-662,Dmitry Walker,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
-663,Alma Shani,Consumer,Middle,3,,,Israel,Central,Rehovot
-664,Niv Gross,Consumer,Low-Middle,6,,,Israel,Central,Netanya
-665,Khaled Haddad,Consumer,Lower-Middle,3,,,Israel,Northern,Tiberias
-666,Idan Bachar,Consumer,Middle,6,,,Israel,Northern,Afula
-667,Shai Tal,Consumer,Moderately High,5,,,Israel,Southern,Dimona
-668,Eva Fischer,Consumer,High,3,,,Israel,Tel Aviv,Tel Aviv
-669,Emily Volkov,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-670,Rotem Tal,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
-671,Matan Carmi,Consumer,High,4,,,Israel,Haifa,Haifa
-672,Bar Lankri,Consumer,Upper-Middle,4,,,Israel,Northern,Tiberias
-673,Daniel Hazan,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-674,Inbal Lankri,Consumer,High,1,,,Israel,Haifa,Haifa
-675,Tamar Saban,Consumer,Upper-Middle,3,,,Israel,Southern,Ashdod
-676,Nadav Shani,Consumer,Upper-Middle,4,,,Israel,Southern,Ashdod
-677,Sivan Tal,Consumer,Low,1,,,Israel,Jerusalem,Jerusalem
-678,Neta Gross,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
-679,Anton Young,Consumer,Lower-Middle,6,,,Israel,Southern,Be'er Sheva
-680,Gil Atias,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
-681,Wael Awad,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-682,Lior Peled,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-683,Nabil Madi,Consumer,Middle,3,,,Israel,Southern,Ashdod
-684,Tehila Saban,Consumer,Middle,1,,,Israel,Southern,Ashdod
-685,Monica Wilson,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
-686,Tomer Ben David,Consumer,Upper-Middle,4,,,Israel,Central,Netanya
-687,Amanda Makarov,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
-688,Jana Salameh,Consumer,Upper-Middle,3,,,Israel,Central,Rishon LeZion
-689,Polina Volkov,Consumer,Lower-Middle,1,,,Israel,Jerusalem,Jerusalem
-690,Tal Amar,Consumer,Middle,3,,,Israel,Tel Aviv,Tel Aviv
-691,Elad Goldberg,Consumer,Middle,2,,,Israel,Northern,Afula
-692,Meital Shitrit,Consumer,Moderately High,1,,,Israel,Jerusalem,Jerusalem
-693,Malak Qasem,Consumer,Low-Middle,4,,,Israel,Central,Rishon LeZion
-694,Yoni Moshe,Consumer,Middle,1,,,Israel,Jerusalem,Jerusalem
-695,Meital Segal,Consumer,Moderately High,3,,,Israel,Central,Rishon LeZion
-696,Felix Popov,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
-697,Tehila Kadosh,Consumer,Middle,5,,,Israel,Northern,Tiberias
-698,Mark Adams,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
-699,Nadine Jubran,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
-700,Imad Suleiman,Consumer,Moderately High,2,,,Israel,Central,Petah Tikva
-701,Alma Peretz,Consumer,Middle,2,,,Israel,Northern,Acre
-702,Rebecca Fischer,Consumer,Low-Middle,1,,,Israel,Northern,Afula
-703,Roni Abutbul,Consumer,Moderately High,6,,,Israel,Central,Petah Tikva
-704,Itai Greenberg,Consumer,Middle,4,,,Israel,Haifa,Hadera
-705,Shai Abutbul,Consumer,Low-Middle,3,,,Israel,Jerusalem,Jerusalem
-706,Avi Raz,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
-707,Artem Blanc,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-708,Veronica Roth,Consumer,Very High,4,,,Israel,Central,Rehovot
-709,Erez Katz,Consumer,Middle,5,,,Israel,Southern,Dimona
-710,Maor Moshe,Consumer,Upper-Middle,5,,,Israel,Northern,Tiberias
-711,Eitan Lavi,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
-712,Gal Golan,Consumer,Middle,5,,,Israel,Northern,Acre
-713,Nina Johnson,Consumer,Middle,2,,,Israel,Jerusalem,Jerusalem
-714,Anton Tarasov,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
-715,Yair Hazan,Consumer,Very High,5,,,Israel,Southern,Be'er Sheva
-716,Ahmad Jubran,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
-717,Harel Levi,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
-718,Gal Shwartz,Consumer,Lower-Middle,2,,,Israel,Northern,Afula
-719,Ibrahim Daoud,Consumer,Moderately High,5,,,Israel,Southern,Dimona
-720,Leon Belov,Consumer,Very High,2,,,Israel,Central,Rehovot
-721,Noam Rosen,Consumer,High,2,,,Israel,Central,Petah Tikva
-722,Adnan Khatib,Consumer,Upper-Middle,1,,,Israel,Central,Ramla
-723,Alma Lavi,Consumer,High,3,,,Israel,Central,Rishon LeZion
-724,Elad Rosen,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
-725,Anat Gross,Consumer,Moderately High,2,,,Israel,Central,Rishon LeZion
-726,Hadar Asulin,Consumer,Middle,2,,,Israel,Northern,Acre
-727,Nurit Mor,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
-728,Yuval Kadosh,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
-729,Maayan Weiss,Consumer,Lower-Middle,1,,,Israel,Haifa,Haifa
-730,Abeer Tarif,Consumer,Low-Middle,5,,,Israel,Southern,Ashdod
-731,Shahar Shoham,Consumer,Moderately High,4,,,Israel,Northern,Karmiel
-732,Ruth Mizrahi,Consumer,Moderately High,6,,,Israel,Haifa,Haifa
-733,Daniel Marciano,Consumer,Upper-Middle,4,,,Israel,Central,Netanya
-734,Shira Shalev,Consumer,Upper-Middle,5,,,Israel,Central,Ramla
-735,Peter Hoffman,Consumer,Low-Middle,2,,,Israel,Southern,Dimona
-736,Yael Arad,Consumer,Upper-Middle,2,,,Israel,Haifa,Haifa
-737,Nadav Gross,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
-738,Layan Saleh,Consumer,Moderately High,2,,,Israel,Southern,Be'er Sheva
-739,Doron Toledano,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
-740,Doron Segal,Consumer,High,5,,,Israel,Jerusalem,Jerusalem
-741,Ruth Shwartz,Consumer,Middle,1,,,Israel,Tel Aviv,Tel Aviv
-742,Shai Friedman,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
-743,Sofia Bernard,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-744,Ilya Medvedev,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
-745,Zohar Shalev,Consumer,Upper-Middle,2,,,Israel,Haifa,Haifa
-746,Olga Levin,Consumer,Lower-Middle,3,,,Israel,Southern,Ashdod
-747,Basel Mahajna,Consumer,Upper-Middle,6,,,Israel,Jerusalem,Jerusalem
-748,Tal Klein,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
-749,Alex Kuznetsov,Consumer,Lower-Middle,4,,,Israel,Central,Rishon LeZion
-750,Udi Ben Ami,Consumer,Moderately High,6,,,Israel,Tel Aviv,Tel Aviv
-751,Eden Revivo,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
-752,Maor Vaknin,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
-753,Roi Mor,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
-754,Tehila Suissa,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
-755,Idan Azoulay,Consumer,Low-Middle,2,,,Israel,Northern,Acre
-756,Adnan Daoud,Consumer,Upper-Middle,5,,,Israel,Central,Rishon LeZion
-757,Alaa Zidan,Consumer,Upper-Middle,1,,,Israel,Central,Ramla
-758,Dvir Atias,Consumer,Affluent,3,,,Israel,Northern,Acre
-759,Ayman Haj,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
-760,Idan Marciano,Consumer,Middle,6,,,Israel,Southern,Ashdod
-761,Isabella Miller,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
-762,Dor Harari,Consumer,Lower-Middle,5,,,Israel,Northern,Tiberias
-763,Yonatan Arad,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
-764,Manal Khawaled,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
-765,Amir Yassin,Consumer,Upper-Middle,6,,,Israel,Northern,Tiberias
-766,Michal Asulin,Consumer,Affluent,3,,,Israel,Tel Aviv,Tel Aviv
-767,Mais Khatib,Consumer,Middle,5,,,Israel,Southern,Ashdod
-768,Mays Zoabi,Consumer,High,2,,,Israel,Central,Rishon LeZion
-769,Limor Sasson,Consumer,Upper-Middle,3,,,Israel,Central,Netanya
-770,Sapir Shamir,Consumer,Lower-Middle,4,,,Israel,Northern,Afula
-771,Rotem Carmi,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
-772,Vladimir Weber,Consumer,Middle,5,,,Israel,Central,Petah Tikva
-773,Liat Gross,Consumer,Low-Middle,5,,,Israel,Southern,Dimona
-774,Michal Ben David,Consumer,Middle,2,,,Israel,Haifa,Hadera
-775,Eli Hazan,Consumer,Affluent,2,,,Israel,Central,Netanya
-776,Mustafa Ayyash,Consumer,Lower-Middle,2,,,Israel,Haifa,Haifa
-777,Anas Jabareen,Consumer,Moderately High,3,,,Israel,Central,Netanya
-778,Hila Azoulay,Consumer,Upper-Middle,2,,,Israel,Central,Netanya
-779,Noa Ben Ami,Consumer,Upper-Middle,1,,,Israel,Tel Aviv,Tel Aviv
-780,Gal Malka,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
-781,Eden Barda,Consumer,Middle,3,,,Israel,Southern,Ashdod
-782,Emma Carter,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
-783,Ariel Golan,Consumer,Lower-Middle,7,,,Israel,Jerusalem,Jerusalem
-784,Or Shalev,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
-785,Firas Awad,Consumer,Moderately High,2,,,Israel,Central,Ramla
-786,Nurit Shalev,Consumer,High,5,,,Israel,Central,Rishon LeZion
-787,Layan Houri,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
-788,Limor Suissa,Consumer,High,1,,,Israel,Tel Aviv,Tel Aviv
-789,Assaf Saban,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
-790,Diana Makarov,Consumer,Moderately High,1,,,Israel,Southern,Ashdod
-791,Shufersal - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-792,Shufersal - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-793,Shufersal - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-794,Shufersal - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-795,Shufersal - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-796,Shufersal - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-797,Rami Levy - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-798,Rami Levy - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-799,Rami Levy - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-800,Rami Levy - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-801,Rami Levy - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-802,Victory - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-803,Victory - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-804,Victory - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-805,Victory - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-806,Victory - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-807,Victory - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-808,Yohananof - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-809,Yohananof - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-810,Yohananof - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-811,Yohananof - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-812,Yohananof - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-813,Yohananof - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-814,Osher Ad - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-815,Osher Ad - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-816,Osher Ad - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-817,Osher Ad - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-818,Osher Ad - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-819,Osher Ad - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-820,Tiv Taam - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-821,Tiv Taam - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-822,Tiv Taam - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-823,Tiv Taam - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-824,Tiv Taam - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-825,Tiv Taam - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-826,Carrefour Israel - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-827,Carrefour Israel - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-828,Carrefour Israel - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-829,Carrefour Israel - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-830,Carrefour Israel - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-831,Carrefour Israel - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-832,Machsanei HaShuk - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-833,Machsanei HaShuk - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-834,Machsanei HaShuk - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-835,Machsanei HaShuk - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-836,Machsanei HaShuk - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-837,Machsanei HaShuk - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-838,Hatzi Hinam - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-839,Hatzi Hinam - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-840,Hatzi Hinam - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-841,Hatzi Hinam - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-842,Hatzi Hinam - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-843,Hatzi Hinam - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-844,King Store - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-845,King Store - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-846,King Store - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-847,King Store - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-848,King Store - Ashdod,Consumer,Organization,,,,Israel,Southern,Ashdod
-849,King Store - Rishon LeZion,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-850,Aroma Espresso Bar - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-851,Aroma Espresso Bar - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-852,Aroma Espresso Bar - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-853,Aroma Espresso Bar - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-854,Cafe Greg - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-855,Cafe Greg - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-856,Cafe Greg - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-857,Cafe Greg - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-858,Landwer Cafe - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-859,Landwer Cafe - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-860,Landwer Cafe - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-861,Landwer Cafe - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-862,Landwer Cafe - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-863,Arcaffe - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-864,Arcaffe - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-865,Arcaffe - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-866,Arcaffe - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-867,Arcaffe - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-868,Roladin - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-869,Roladin - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-870,Roladin - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-871,Roladin - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-872,Roladin - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-873,Cafe Joe - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-874,Cafe Joe - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-875,Cafe Joe - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-876,Cafe Joe - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-877,Cafe Joe - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-878,Japanika - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-879,Japanika - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-880,Japanika - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-881,Japanika - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-882,Japanika - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-883,BBB - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-884,BBB - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-885,BBB - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-886,BBB - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-887,BBB - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-888,Domino's Pizza Israel - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-889,Domino's Pizza Israel - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-890,Domino's Pizza Israel - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-891,Domino's Pizza Israel - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-892,Domino's Pizza Israel - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-893,McDonald's Israel - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-894,McDonald's Israel - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-895,McDonald's Israel - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-896,McDonald's Israel - Be'er Sheva,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-897,McDonald's Israel - Netanya,Consumer,Organization,,,,Israel,Central,Netanya
-898,Dan Hotels - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-899,Dan Hotels - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-900,Dan Hotels - Eilat,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-901,Isrotel - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-902,Isrotel - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-903,Isrotel - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-904,Isrotel - Eilat,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-905,Leonardo Hotels - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-906,Leonardo Hotels - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-907,Leonardo Hotels - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-908,Leonardo Hotels - Eilat,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-909,Brown Hotels - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-910,Brown Hotels - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-911,Brown Hotels - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-912,Brown Hotels - Eilat,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-913,Atlas Hotels - Tel Aviv,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-914,Atlas Hotels - Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-915,Atlas Hotels - Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-916,Atlas Hotels - Eilat,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-917,Sheba Medical Center,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-918,Rambam Health Care Campus,Consumer,Organization,,,,Israel,Haifa,Haifa
-919,Soroka Medical Center,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-920,Tel Aviv Sourasky Medical Center,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-921,Rabin Medical Center,Consumer,Organization,,,,Israel,Central,Petah Tikva
-922,Kaplan Medical Center,Consumer,Organization,,,,Israel,Central,Rehovot
-923,Barzilai Medical Center,Consumer,Organization,,,,Israel,Southern,Ashdod
-924,Laniado Hospital,Consumer,Organization,,,,Israel,Central,Netanya
-925,Hillel Yaffe Medical Center,Consumer,Organization,,,,Israel,Haifa,Hadera
-926,Ziv Medical Center,Consumer,Organization,,,,Israel,Northern,Tiberias
-927,Assuta Medical Center,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-928,Shamir Medical Center,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-929,Tel Aviv University,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-930,Hebrew University of Jerusalem,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-931,Technion - Israel Institute of Technology,Consumer,Organization,,,,Israel,Haifa,Haifa
-932,Ben-Gurion University of the Negev,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
-933,Bar-Ilan University,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-934,University of Haifa,Consumer,Organization,,,,Israel,Haifa,Haifa
-935,The Open University of Israel,Consumer,Organization,,,,Israel,Central,Netanya
-936,Pitchon Lev,Consumer,Organization,,,,Israel,Central,Rishon LeZion
-937,Yad Ezra V'Shulamit,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-938,Meir Panim,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
-939,Chasdei Naomi,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
-940,Magen David Adom,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+216,Consumer 450,Consumer,Moderately High,4,,,Israel,Central,Rehovot
+217,Consumer 014,Consumer,Lower-Middle,5,,,Israel,Northern,Tiberias
+218,Consumer 386,Consumer,High,2,,,Israel,Tel Aviv,Tel Aviv
+219,Consumer 706,Consumer,Middle,6,,,Israel,Haifa,Haifa
+220,Consumer 133,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
+221,Consumer 516,Consumer,Middle,4,,,Israel,Northern,Acre
+222,Consumer 338,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
+223,Consumer 370,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
+224,Consumer 477,Consumer,Lower-Middle,6,,,Israel,Northern,Afula
+225,Consumer 590,Consumer,Moderately High,3,,,Israel,Central,Netanya
+226,Consumer 174,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
+227,Consumer 336,Consumer,Middle,5,,,Israel,Haifa,Haifa
+228,Consumer 419,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
+229,Consumer 608,Consumer,Moderately High,3,,,Israel,Central,Rishon LeZion
+230,Consumer 028,Consumer,Lower-Middle,5,,,Israel,Northern,Karmiel
+231,Consumer 679,Consumer,Very High,1,,,Israel,Tel Aviv,Tel Aviv
+232,Consumer 357,Consumer,Low-Middle,7,,,Israel,Southern,Ashdod
+233,Consumer 614,Consumer,Middle,4,,,Israel,Central,Ramla
+234,Consumer 461,Consumer,Lower-Middle,5,,,Israel,Northern,Acre
+235,Consumer 035,Consumer,High,2,,,Israel,Central,Rehovot
+236,Consumer 244,Consumer,Upper-Middle,4,,,Israel,Southern,Be'er Sheva
+237,Consumer 287,Consumer,Lower-Middle,6,,,Israel,Haifa,Hadera
+238,Consumer 020,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
+239,Consumer 129,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
+240,Consumer 567,Consumer,Middle,4,,,Israel,Northern,Tiberias
+241,Consumer 709,Consumer,High,3,,,Israel,Central,Netanya
+242,Consumer 200,Consumer,Lower-Middle,5,,,Israel,Northern,Karmiel
+243,Consumer 429,Consumer,Lower-Middle,4,,,Israel,Southern,Dimona
+244,Consumer 407,Consumer,Moderately High,2,,,Israel,Central,Rishon LeZion
+245,Consumer 552,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
+246,Consumer 230,Consumer,Low-Middle,6,,,Israel,Haifa,Hadera
+247,Consumer 211,Consumer,Moderately High,4,,,Israel,Central,Rehovot
+248,Consumer 145,Consumer,Lower-Middle,5,,,Israel,Northern,Afula
+249,Consumer 488,Consumer,Very High,2,,,Israel,Tel Aviv,Tel Aviv
+250,Consumer 269,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+251,Consumer 313,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+252,Consumer 318,Consumer,Organization,,,,Israel,Central,Petah Tikva
+253,Consumer 598,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+254,Consumer 510,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+255,Consumer 056,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+256,Consumer 101,Consumer,Organization,,,,Israel,Haifa,Haifa
+257,Consumer 224,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+258,Consumer 123,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+259,Consumer 274,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+260,Consumer 494,Consumer,Organization,,,,Israel,Central,Petah Tikva
+266,Consumer 139,Consumer,Upper-Middle,5,,,Israel,Jerusalem,Jerusalem
+267,Consumer 205,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
+268,Consumer 340,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
+269,Consumer 387,Consumer,High,4,,,Israel,Haifa,Haifa
+270,Consumer 343,Consumer,Middle,1,,,Israel,Northern,Karmiel
+271,Consumer 225,Consumer,Middle,2,,,Israel,Tel Aviv,Tel Aviv
+272,Consumer 294,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+273,Consumer 039,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
+274,Consumer 001,Consumer,Upper-Middle,1,,,Israel,Southern,Ashdod
+275,Consumer 464,Consumer,Upper-Middle,2,,,Israel,Tel Aviv,Tel Aviv
+276,Consumer 600,Consumer,Moderately High,1,,,Israel,Southern,Ashdod
+277,Consumer 181,Consumer,Moderately High,4,,,Israel,Central,Ramla
+278,Consumer 481,Consumer,Middle,2,,,Israel,Northern,Afula
+279,Consumer 720,Consumer,Middle,2,,,Israel,Haifa,Haifa
+280,Consumer 008,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
+281,Consumer 168,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
+282,Consumer 649,Consumer,Low,5,,,Israel,Southern,Dimona
+283,Consumer 414,Consumer,Upper-Middle,5,,,Israel,Central,Rehovot
+284,Consumer 260,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
+285,Consumer 440,Consumer,Upper-Middle,6,,,Israel,Central,Rehovot
+286,Consumer 587,Consumer,Low-Middle,2,,,Israel,Southern,Dimona
+287,Consumer 196,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
+288,Consumer 505,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
+289,Consumer 243,Consumer,Moderately High,1,,,Israel,Haifa,Hadera
+290,Consumer 454,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
+291,Consumer 382,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
+292,Consumer 436,Consumer,Upper-Middle,4,,,Israel,Central,Rishon LeZion
+293,Consumer 256,Consumer,Moderately High,2,,,Israel,Tel Aviv,Tel Aviv
+294,Consumer 077,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
+295,Consumer 090,Consumer,Lower-Middle,7,,,Israel,Haifa,Hadera
+296,Consumer 525,Consumer,Middle,2,,,Israel,Central,Netanya
+297,Consumer 423,Consumer,High,2,,,Israel,Tel Aviv,Tel Aviv
+298,Consumer 633,Consumer,Low-Middle,4,,,Israel,Northern,Afula
+299,Consumer 443,Consumer,Moderately High,4,,,Israel,Haifa,Haifa
+300,Consumer 303,Consumer,High,4,,,Israel,Central,Rehovot
+301,Consumer 537,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
+302,Consumer 677,Consumer,Middle,4,,,Israel,Southern,Dimona
+303,Consumer 703,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
+304,Consumer 544,Consumer,Moderately High,2,,,Israel,Central,Petah Tikva
+305,Consumer 369,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
+306,Consumer 551,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
+307,Consumer 378,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
+308,Consumer 542,Consumer,Middle,2,,,Israel,Central,Rishon LeZion
+309,Consumer 240,Consumer,Middle,6,,,Israel,Haifa,Haifa
+310,Consumer 659,Consumer,Low-Middle,2,,,Israel,Northern,Acre
+311,Consumer 010,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
+312,Consumer 585,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
+313,Consumer 550,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
+314,Consumer 527,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
+315,Consumer 424,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
+316,Consumer 178,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
+317,Consumer 304,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
+318,Consumer 255,Consumer,High,5,,,Israel,Central,Netanya
+319,Consumer 406,Consumer,Low-Middle,6,,,Israel,Jerusalem,Jerusalem
+320,Consumer 405,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
+321,Consumer 163,Consumer,Very High,3,,,Israel,Central,Rishon LeZion
+322,Consumer 605,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+323,Consumer 155,Consumer,Moderately High,3,,,Israel,Northern,Afula
+324,Consumer 546,Consumer,High,3,,,Israel,Central,Netanya
+325,Consumer 437,Consumer,Moderately High,7,,,Israel,Central,Rehovot
+326,Consumer 031,Consumer,High,3,,,Israel,Southern,Be'er Sheva
+327,Consumer 141,Consumer,Moderately High,2,,,Israel,Central,Rehovot
+328,Consumer 460,Consumer,Middle,4,,,Israel,Haifa,Haifa
+329,Consumer 560,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+330,Consumer 184,Consumer,Middle,2,,,Israel,Central,Petah Tikva
+331,Consumer 142,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
+332,Consumer 128,Consumer,Upper-Middle,3,,,Israel,Central,Petah Tikva
+333,Consumer 670,Consumer,Very High,3,,,Israel,Central,Petah Tikva
+334,Consumer 258,Consumer,High,4,,,Israel,Haifa,Haifa
+335,Consumer 639,Consumer,Upper-Middle,7,,,Israel,Haifa,Haifa
+336,Consumer 570,Consumer,Low,4,,,Israel,Jerusalem,Jerusalem
+337,Consumer 483,Consumer,Lower-Middle,3,,,Israel,Central,Netanya
+338,Consumer 690,Consumer,Low,2,,,Israel,Northern,Acre
+339,Consumer 263,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
+340,Consumer 445,Consumer,Moderately High,1,,,Israel,Central,Rehovot
+341,Consumer 022,Consumer,Upper-Middle,1,,,Israel,Haifa,Hadera
+342,Consumer 036,Consumer,Middle,4,,,Israel,Central,Petah Tikva
+343,Consumer 503,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
+344,Consumer 441,Consumer,Middle,6,,,Israel,Central,Rishon LeZion
+345,Consumer 538,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
+346,Consumer 173,Consumer,Lower-Middle,4,,,Israel,Tel Aviv,Tel Aviv
+347,Consumer 707,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
+348,Consumer 622,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
+349,Consumer 625,Consumer,Moderately High,5,,,Israel,Central,Netanya
+350,Consumer 411,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
+351,Consumer 137,Consumer,Moderately High,5,,,Israel,Haifa,Haifa
+352,Consumer 549,Consumer,Middle,7,,,Israel,Tel Aviv,Tel Aviv
+353,Consumer 470,Consumer,Middle,3,,,Israel,Haifa,Hadera
+354,Consumer 217,Consumer,Moderately High,5,,,Israel,Southern,Ashdod
+355,Consumer 634,Consumer,Lower-Middle,3,,,Israel,Northern,Afula
+356,Consumer 462,Consumer,Middle,4,,,Israel,Northern,Afula
+357,Consumer 368,Consumer,Very High,4,,,Israel,Haifa,Haifa
+358,Consumer 472,Consumer,Upper-Middle,3,,,Israel,Tel Aviv,Tel Aviv
+359,Consumer 248,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
+360,Consumer 135,Consumer,Middle,2,,,Israel,Southern,Ashdod
+361,Consumer 583,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+362,Consumer 513,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
+363,Consumer 037,Consumer,Very High,3,,,Israel,Central,Rehovot
+364,Consumer 347,Consumer,Moderately High,5,,,Israel,Haifa,Hadera
+365,Consumer 286,Consumer,High,4,,,Israel,Southern,Ashdod
+366,Consumer 453,Consumer,Very High,1,,,Israel,Jerusalem,Jerusalem
+367,Consumer 631,Consumer,Moderately High,4,,,Israel,Northern,Tiberias
+368,Consumer 489,Consumer,Upper-Middle,5,,,Israel,Northern,Karmiel
+369,Consumer 195,Consumer,Moderately High,3,,,Israel,Central,Netanya
+370,Consumer 628,Consumer,Low-Middle,2,,,Israel,Northern,Acre
+371,Consumer 167,Consumer,Low-Middle,5,,,Israel,Northern,Acre
+372,Consumer 541,Consumer,Middle,6,,,Israel,Haifa,Haifa
+373,Consumer 289,Consumer,Upper-Middle,4,,,Israel,Southern,Ashdod
+374,Consumer 701,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
+375,Consumer 586,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
+376,Consumer 713,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+377,Consumer 536,Consumer,Upper-Middle,2,,,Israel,Southern,Be'er Sheva
+378,Consumer 499,Consumer,Lower-Middle,2,,,Israel,Central,Rishon LeZion
+379,Consumer 700,Consumer,Upper-Middle,6,,,Israel,Central,Rishon LeZion
+380,Consumer 669,Consumer,Very High,2,,,Israel,Central,Rehovot
+381,Consumer 373,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
+382,Consumer 069,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+383,Consumer 654,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
+384,Consumer 277,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
+385,Consumer 398,Consumer,Middle,1,,,Israel,Southern,Ashdod
+386,Consumer 558,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
+387,Consumer 375,Consumer,High,2,,,Israel,Haifa,Haifa
+388,Consumer 367,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+389,Consumer 346,Consumer,Upper-Middle,3,,,Israel,Northern,Tiberias
+390,Consumer 075,Consumer,Low-Middle,1,,,Israel,Northern,Karmiel
+391,Consumer 247,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
+392,Consumer 616,Consumer,Moderately High,5,,,Israel,Central,Petah Tikva
+393,Consumer 325,Consumer,Lower-Middle,5,,,Israel,Central,Rishon LeZion
+394,Consumer 543,Consumer,Upper-Middle,8,,,Israel,Jerusalem,Jerusalem
+395,Consumer 131,Consumer,Low-Middle,7,,,Israel,Southern,Dimona
+396,Consumer 117,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
+397,Consumer 566,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
+398,Consumer 684,Consumer,Upper-Middle,6,,,Israel,Southern,Be'er Sheva
+399,Consumer 092,Consumer,Middle,4,,,Israel,Southern,Dimona
+400,Consumer 005,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
+401,Consumer 685,Consumer,Lower-Middle,3,,,Israel,Northern,Afula
+402,Consumer 444,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+403,Consumer 422,Consumer,Moderately High,4,,,Israel,Central,Rishon LeZion
+404,Consumer 222,Consumer,Middle,1,,,Israel,Haifa,Hadera
+405,Consumer 502,Consumer,Moderately High,3,,,Israel,Central,Netanya
+406,Consumer 344,Consumer,Lower-Middle,3,,,Israel,Central,Petah Tikva
+407,Consumer 226,Consumer,Low,4,,,Israel,Northern,Tiberias
+408,Consumer 379,Consumer,High,3,,,Israel,Southern,Be'er Sheva
+409,Consumer 553,Consumer,Middle,1,,,Israel,Central,Petah Tikva
+410,Consumer 316,Consumer,Low,1,,,Israel,Central,Rishon LeZion
+411,Consumer 024,Consumer,Lower-Middle,4,,,Israel,Southern,Be'er Sheva
+412,Consumer 176,Consumer,Middle,3,,,Israel,Tel Aviv,Tel Aviv
+413,Consumer 170,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
+414,Consumer 118,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
+415,Consumer 159,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
+416,Consumer 717,Consumer,High,5,,,Israel,Central,Rishon LeZion
+417,Consumer 254,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
+418,Consumer 015,Consumer,Middle,4,,,Israel,Southern,Ashdod
+419,Consumer 275,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
+420,Consumer 016,Consumer,Upper-Middle,2,,,Israel,Central,Netanya
+421,Consumer 606,Consumer,Low-Middle,2,,,Israel,Northern,Acre
+422,Consumer 143,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
+423,Consumer 334,Consumer,Middle,3,,,Israel,Southern,Be'er Sheva
+424,Consumer 191,Consumer,Middle,4,,,Israel,Tel Aviv,Tel Aviv
+425,Consumer 556,Consumer,Moderately High,1,,,Israel,Southern,Be'er Sheva
+426,Consumer 433,Consumer,Middle,4,,,Israel,Southern,Dimona
+427,Consumer 358,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
+428,Consumer 164,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
+429,Consumer 239,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
+430,Consumer 517,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
+431,Consumer 427,Consumer,Affluent,2,,,Israel,Central,Rishon LeZion
+432,Consumer 473,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+433,Consumer 399,Consumer,Very High,6,,,Israel,Jerusalem,Jerusalem
+434,Consumer 650,Consumer,Upper-Middle,2,,,Israel,Haifa,Hadera
+435,Consumer 317,Consumer,Upper-Middle,1,,,Israel,Northern,Acre
+436,Consumer 456,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
+437,Consumer 342,Consumer,Upper-Middle,6,,,Israel,Central,Ramla
+438,Consumer 206,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
+439,Consumer 568,Consumer,Upper-Middle,1,,,Israel,Southern,Ashdod
+440,Consumer 535,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+441,Consumer 223,Consumer,Middle,5,,,Israel,Central,Ramla
+442,Consumer 602,Consumer,Low-Middle,2,,,Israel,Central,Ramla
+443,Consumer 426,Consumer,Upper-Middle,2,,,Israel,Southern,Dimona
+444,Consumer 623,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+445,Consumer 708,Consumer,Lower-Middle,2,,,Israel,Central,Ramla
+446,Consumer 264,Consumer,Middle,1,,,Israel,Southern,Be'er Sheva
+447,Consumer 062,Consumer,Upper-Middle,5,,,Israel,Northern,Afula
+448,Consumer 465,Consumer,High,2,,,Israel,Jerusalem,Jerusalem
+449,Consumer 715,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+450,Consumer 485,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
+451,Consumer 250,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
+452,Consumer 376,Consumer,Middle,2,,,Israel,Central,Netanya
+453,Consumer 381,Consumer,Moderately High,2,,,Israel,Haifa,Haifa
+454,Consumer 144,Consumer,Middle,5,,,Israel,Central,Petah Tikva
+455,Consumer 652,Consumer,Middle,3,,,Israel,Southern,Ashdod
+456,Consumer 479,Consumer,Moderately High,2,,,Israel,Southern,Ashdod
+457,Consumer 171,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
+458,Consumer 162,Consumer,Middle,1,,,Israel,Central,Rishon LeZion
+459,Consumer 006,Consumer,Moderately High,1,,,Israel,Central,Petah Tikva
+460,Consumer 199,Consumer,Low,3,,,Israel,Northern,Tiberias
+461,Consumer 288,Consumer,Very High,5,,,Israel,Haifa,Haifa
+462,Consumer 231,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
+463,Consumer 214,Consumer,Low-Middle,1,,,Israel,Jerusalem,Jerusalem
+464,Consumer 573,Consumer,Affluent,2,,,Israel,Central,Petah Tikva
+465,Consumer 383,Consumer,Middle,6,,,Israel,Central,Petah Tikva
+466,Consumer 682,Consumer,Affluent,1,,,Israel,Southern,Ashdod
+467,Consumer 377,Consumer,Lower-Middle,2,,,Israel,Southern,Be'er Sheva
+468,Consumer 004,Consumer,Low,5,,,Israel,Central,Netanya
+469,Consumer 569,Consumer,High,1,,,Israel,Tel Aviv,Tel Aviv
+470,Consumer 221,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
+471,Consumer 330,Consumer,Upper-Middle,8,,,Israel,Central,Netanya
+472,Consumer 459,Consumer,Low-Middle,5,,,Israel,Northern,Tiberias
+473,Consumer 562,Consumer,Moderately High,5,,,Israel,Central,Rehovot
+474,Consumer 257,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+475,Consumer 589,Consumer,Upper-Middle,3,,,Israel,Northern,Karmiel
+476,Consumer 618,Consumer,Upper-Middle,4,,,Israel,Northern,Karmiel
+477,Consumer 710,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
+478,Consumer 192,Consumer,Lower-Middle,5,,,Israel,Southern,Ashdod
+479,Consumer 227,Consumer,Moderately High,1,,,Israel,Southern,Be'er Sheva
+480,Consumer 290,Consumer,High,2,,,Israel,Northern,Afula
+481,Consumer 396,Consumer,Lower-Middle,6,,,Israel,Central,Ramla
+482,Consumer 019,Consumer,Lower-Middle,1,,,Israel,Northern,Tiberias
+483,Consumer 673,Consumer,Upper-Middle,5,,,Israel,Haifa,Haifa
+484,Consumer 718,Consumer,Moderately High,2,,,Israel,Central,Netanya
+485,Consumer 672,Consumer,Middle,2,,,Israel,Northern,Tiberias
+486,Consumer 408,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
+487,Consumer 676,Consumer,Moderately High,5,,,Israel,Southern,Ashdod
+488,Consumer 032,Consumer,Moderately High,4,,,Israel,Northern,Karmiel
+489,Consumer 487,Consumer,Low-Middle,3,,,Israel,Tel Aviv,Tel Aviv
+490,Consumer 657,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+491,Consumer 166,Consumer,Upper-Middle,3,,,Israel,Central,Rehovot
+492,Consumer 716,Consumer,Upper-Middle,2,,,Israel,Central,Ramla
+493,Consumer 371,Consumer,Moderately High,4,,,Israel,Central,Netanya
+494,Consumer 119,Consumer,Moderately High,2,,,Israel,Jerusalem,Jerusalem
+495,Consumer 278,Consumer,Affluent,2,,,Israel,Central,Rishon LeZion
+496,Consumer 180,Consumer,Upper-Middle,1,,,Israel,Central,Petah Tikva
+497,Consumer 194,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
+498,Consumer 686,Consumer,Upper-Middle,1,,,Israel,Jerusalem,Jerusalem
+499,Consumer 434,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
+500,Consumer 620,Consumer,Lower-Middle,1,,,Israel,Jerusalem,Jerusalem
+501,Consumer 011,Consumer,Middle,1,,,Israel,Tel Aviv,Tel Aviv
+502,Consumer 651,Consumer,Low-Middle,4,,,Israel,Southern,Dimona
+503,Consumer 412,Consumer,Middle,3,,,Israel,Southern,Ashdod
+504,Consumer 296,Consumer,Middle,3,,,Israel,Haifa,Hadera
+505,Consumer 506,Consumer,Lower-Middle,5,,,Israel,Central,Rishon LeZion
+506,Consumer 428,Consumer,Upper-Middle,2,,,Israel,Northern,Afula
+507,Consumer 648,Consumer,Upper-Middle,5,,,Israel,Southern,Ashdod
+508,Consumer 078,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
+509,Consumer 468,Consumer,Middle,4,,,Israel,Northern,Tiberias
+510,Consumer 520,Consumer,High,4,,,Israel,Haifa,Haifa
+511,Consumer 438,Consumer,Moderately High,3,,,Israel,Southern,Ashdod
+512,Consumer 563,Consumer,Middle,2,,,Israel,Southern,Be'er Sheva
+513,Consumer 029,Consumer,High,3,,,Israel,Jerusalem,Jerusalem
+514,Consumer 327,Consumer,Middle,4,,,Israel,Northern,Afula
+515,Consumer 218,Consumer,Moderately High,4,,,Israel,Central,Rehovot
+516,Consumer 559,Consumer,Upper-Middle,3,,,Israel,Southern,Ashdod
+517,Consumer 687,Consumer,Middle,3,,,Israel,Haifa,Haifa
+518,Consumer 678,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
+519,Consumer 448,Consumer,Upper-Middle,1,,,Israel,Northern,Karmiel
+520,Consumer 446,Consumer,Moderately High,2,,,Israel,Northern,Acre
+521,Consumer 689,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
+522,Consumer 584,Consumer,Very High,1,,,Israel,Central,Rehovot
+523,Consumer 053,Consumer,Lower-Middle,3,,,Israel,Southern,Ashdod
+524,Consumer 539,Consumer,Middle,3,,,Israel,Northern,Tiberias
+525,Consumer 458,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
+526,Consumer 165,Consumer,Moderately High,2,,,Israel,Tel Aviv,Tel Aviv
+527,Consumer 712,Consumer,Lower-Middle,4,,,Israel,Central,Ramla
+528,Consumer 410,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
+529,Consumer 518,Consumer,Moderately High,2,,,Israel,Central,Ramla
+530,Consumer 012,Consumer,High,3,,,Israel,Central,Netanya
+531,Consumer 134,Consumer,Moderately High,4,,,Israel,Central,Petah Tikva
+532,Consumer 413,Consumer,Very High,2,,,Israel,Northern,Karmiel
+533,Consumer 074,Consumer,Upper-Middle,5,,,Israel,Haifa,Hadera
+534,Consumer 555,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
+535,Consumer 187,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
+536,Consumer 564,Consumer,High,5,,,Israel,Central,Rehovot
+537,Consumer 521,Consumer,Upper-Middle,2,,,Israel,Northern,Karmiel
+538,Consumer 041,Consumer,Middle,7,,,Israel,Jerusalem,Jerusalem
+539,Consumer 561,Consumer,Lower-Middle,2,,,Israel,Northern,Afula
+540,Consumer 515,Consumer,Moderately High,5,,,Israel,Central,Rishon LeZion
+541,Consumer 592,Consumer,Moderately High,4,,,Israel,Southern,Be'er Sheva
+542,Consumer 210,Consumer,Very High,1,,,Israel,Central,Rehovot
+543,Consumer 127,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
+544,Consumer 261,Consumer,Lower-Middle,6,,,Israel,Northern,Karmiel
+545,Consumer 612,Consumer,High,5,,,Israel,Tel Aviv,Tel Aviv
+546,Consumer 449,Consumer,Middle,5,,,Israel,Tel Aviv,Tel Aviv
+547,Consumer 565,Consumer,Moderately High,5,,,Israel,Central,Petah Tikva
+548,Consumer 680,Consumer,Lower-Middle,5,,,Israel,Haifa,Hadera
+549,Consumer 384,Consumer,Upper-Middle,4,,,Israel,Jerusalem,Jerusalem
+550,Consumer 578,Consumer,Upper-Middle,3,,,Israel,Central,Rishon LeZion
+551,Consumer 259,Consumer,Moderately High,5,,,Israel,Central,Rehovot
+552,Consumer 430,Consumer,Lower-Middle,3,,,Israel,Tel Aviv,Tel Aviv
+553,Consumer 293,Consumer,Very High,4,,,Israel,Central,Netanya
+554,Consumer 146,Consumer,Lower-Middle,5,,,Israel,Jerusalem,Jerusalem
+555,Consumer 666,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
+556,Consumer 361,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
+557,Consumer 409,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
+558,Consumer 182,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
+559,Consumer 683,Consumer,Middle,5,,,Israel,Southern,Dimona
+560,Consumer 601,Consumer,Upper-Middle,3,,,Israel,Haifa,Haifa
+561,Consumer 198,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
+562,Consumer 061,Consumer,Moderately High,3,,,Israel,Southern,Be'er Sheva
+563,Consumer 021,Consumer,Middle,4,,,Israel,Haifa,Hadera
+564,Consumer 646,Consumer,Lower-Middle,6,,,Israel,Central,Ramla
+565,Consumer 002,Consumer,Moderately High,7,,,Israel,Haifa,Haifa
+566,Consumer 574,Consumer,Affluent,4,,,Israel,Central,Petah Tikva
+567,Consumer 478,Consumer,Upper-Middle,6,,,Israel,Central,Rishon LeZion
+568,Consumer 331,Consumer,Middle,2,,,Israel,Haifa,Haifa
+569,Consumer 484,Consumer,Upper-Middle,6,,,Israel,Northern,Acre
+570,Consumer 474,Consumer,Low-Middle,2,,,Israel,Central,Ramla
+571,Consumer 704,Consumer,Moderately High,2,,,Israel,Haifa,Hadera
+572,Consumer 402,Consumer,Middle,4,,,Israel,Southern,Be'er Sheva
+573,Consumer 431,Consumer,Middle,6,,,Israel,Haifa,Haifa
+574,Consumer 356,Consumer,Lower-Middle,2,,,Israel,Haifa,Hadera
+575,Consumer 125,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
+576,Consumer 580,Consumer,Upper-Middle,4,,,Israel,Central,Rishon LeZion
+577,Consumer 572,Consumer,Middle,4,,,Israel,Northern,Karmiel
+578,Consumer 216,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
+579,Consumer 435,Consumer,Lower-Middle,3,,,Israel,Jerusalem,Jerusalem
+580,Consumer 076,Consumer,Moderately High,2,,,Israel,Central,Netanya
+581,Consumer 034,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
+582,Consumer 528,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+583,Consumer 186,Consumer,Upper-Middle,5,,,Israel,Haifa,Hadera
+584,Consumer 691,Consumer,High,4,,,Israel,Central,Petah Tikva
+585,Consumer 305,Consumer,Upper-Middle,4,,,Israel,Tel Aviv,Tel Aviv
+586,Consumer 329,Consumer,Middle,2,,,Israel,Northern,Acre
+587,Consumer 451,Consumer,Middle,4,,,Israel,Haifa,Haifa
+588,Consumer 604,Consumer,High,2,,,Israel,Central,Netanya
+589,Consumer 624,Consumer,High,5,,,Israel,Central,Rishon LeZion
+590,Consumer 324,Consumer,Low-Middle,1,,,Israel,Central,Netanya
+591,Consumer 328,Consumer,Lower-Middle,5,,,Israel,Central,Petah Tikva
+592,Consumer 395,Consumer,Lower-Middle,3,,,Israel,Haifa,Hadera
+593,Consumer 050,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+594,Consumer 417,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
+595,Consumer 051,Consumer,Very High,1,,,Israel,Central,Netanya
+596,Consumer 189,Consumer,Upper-Middle,2,,,Israel,Tel Aviv,Tel Aviv
+597,Consumer 136,Consumer,Upper-Middle,1,,,Israel,Central,Rishon LeZion
+598,Consumer 337,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
+599,Consumer 626,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+600,Consumer 480,Consumer,Upper-Middle,1,,,Israel,Jerusalem,Jerusalem
+601,Consumer 154,Consumer,Middle,4,,,Israel,Central,Petah Tikva
+602,Consumer 229,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+603,Consumer 463,Consumer,Moderately High,2,,,Israel,Jerusalem,Jerusalem
+604,Consumer 339,Consumer,Lower-Middle,1,,,Israel,Central,Netanya
+605,Consumer 335,Consumer,Moderately High,1,,,Israel,Jerusalem,Jerusalem
+606,Consumer 208,Consumer,Low-Middle,5,,,Israel,Jerusalem,Jerusalem
+607,Consumer 534,Consumer,Low-Middle,7,,,Israel,Jerusalem,Jerusalem
+608,Consumer 475,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
+609,Consumer 615,Consumer,Moderately High,6,,,Israel,Central,Netanya
+610,Consumer 093,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
+611,Consumer 160,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
+612,Consumer 268,Consumer,High,1,,,Israel,Haifa,Haifa
+613,Consumer 086,Consumer,Low-Middle,3,,,Israel,Haifa,Haifa
+614,Consumer 452,Consumer,Upper-Middle,3,,,Israel,Central,Rehovot
+615,Consumer 126,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
+616,Consumer 455,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+617,Consumer 688,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+618,Consumer 033,Consumer,Lower-Middle,2,,,Israel,Southern,Ashdod
+619,Consumer 655,Consumer,Very High,2,,,Israel,Central,Rehovot
+620,Consumer 638,Consumer,Upper-Middle,1,,,Israel,Tel Aviv,Tel Aviv
+621,Consumer 070,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
+622,Consumer 157,Consumer,Upper-Middle,4,,,Israel,Haifa,Haifa
+623,Consumer 306,Consumer,Low,1,,,Israel,Northern,Afula
+624,Consumer 073,Consumer,Middle,2,,,Israel,Southern,Ashdod
+625,Consumer 201,Consumer,Very High,4,,,Israel,Southern,Ashdod
+626,Consumer 040,Consumer,Lower-Middle,1,,,Israel,Central,Rehovot
+627,Consumer 671,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
+628,Consumer 372,Consumer,Moderately High,1,,,Israel,Haifa,Hadera
+629,Consumer 471,Consumer,Middle,5,,,Israel,Jerusalem,Jerusalem
+630,Consumer 124,Consumer,High,2,,,Israel,Central,Rishon LeZion
+631,Consumer 619,Consumer,Moderately High,1,,,Israel,Tel Aviv,Tel Aviv
+632,Consumer 363,Consumer,Very High,4,,,Israel,Jerusalem,Jerusalem
+633,Consumer 060,Consumer,Lower-Middle,6,,,Israel,Haifa,Haifa
+634,Consumer 611,Consumer,Lower-Middle,5,,,Israel,Northern,Afula
+635,Consumer 482,Consumer,Middle,4,,,Israel,Tel Aviv,Tel Aviv
+636,Consumer 245,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
+637,Consumer 385,Consumer,Lower-Middle,4,,,Israel,Haifa,Hadera
+638,Consumer 514,Consumer,Middle,5,,,Israel,Northern,Karmiel
+639,Consumer 522,Consumer,Middle,1,,,Israel,Jerusalem,Jerusalem
+640,Consumer 242,Consumer,Very High,5,,,Israel,Central,Netanya
+641,Consumer 345,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
+642,Consumer 702,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
+643,Consumer 547,Consumer,High,1,,,Israel,Northern,Tiberias
+644,Consumer 219,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+645,Consumer 617,Consumer,Lower-Middle,6,,,Israel,Northern,Tiberias
+646,Consumer 397,Consumer,High,2,,,Israel,Southern,Be'er Sheva
+647,Consumer 095,Consumer,Very High,4,,,Israel,Tel Aviv,Tel Aviv
+648,Consumer 140,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
+649,Consumer 575,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
+650,Consumer 292,Consumer,Upper-Middle,5,,,Israel,Central,Rehovot
+651,Consumer 291,Consumer,Lower-Middle,1,,,Israel,Haifa,Haifa
+652,Consumer 094,Consumer,Low,5,,,Israel,Northern,Acre
+653,Consumer 183,Consumer,Moderately High,1,,,Israel,Central,Rishon LeZion
+654,Consumer 364,Consumer,Middle,3,,,Israel,Jerusalem,Jerusalem
+655,Consumer 469,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
+656,Consumer 072,Consumer,Lower-Middle,2,,,Israel,Central,Netanya
+657,Consumer 215,Consumer,Moderately High,2,,,Israel,Central,Rehovot
+658,Consumer 524,Consumer,Moderately High,4,,,Israel,Southern,Ashdod
+659,Consumer 204,Consumer,Upper-Middle,3,,,Israel,Haifa,Hadera
+660,Consumer 523,Consumer,Middle,3,,,Israel,Central,Petah Tikva
+661,Consumer 692,Consumer,Middle,3,,,Israel,Northern,Acre
+662,Consumer 147,Consumer,Low-Middle,4,,,Israel,Jerusalem,Jerusalem
+663,Consumer 026,Consumer,Middle,3,,,Israel,Central,Rehovot
+664,Consumer 442,Consumer,Low-Middle,6,,,Israel,Central,Netanya
+665,Consumer 295,Consumer,Lower-Middle,3,,,Israel,Northern,Tiberias
+666,Consumer 252,Consumer,Middle,6,,,Israel,Northern,Afula
+667,Consumer 581,Consumer,Moderately High,5,,,Israel,Southern,Dimona
+668,Consumer 197,Consumer,High,3,,,Israel,Tel Aviv,Tel Aviv
+669,Consumer 188,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+670,Consumer 548,Consumer,Lower-Middle,2,,,Israel,Jerusalem,Jerusalem
+671,Consumer 380,Consumer,High,4,,,Israel,Haifa,Haifa
+672,Consumer 085,Consumer,Upper-Middle,4,,,Israel,Northern,Tiberias
+673,Consumer 130,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+674,Consumer 266,Consumer,High,1,,,Israel,Haifa,Haifa
+675,Consumer 621,Consumer,Upper-Middle,3,,,Israel,Southern,Ashdod
+676,Consumer 421,Consumer,Upper-Middle,4,,,Israel,Southern,Ashdod
+677,Consumer 603,Consumer,Low,1,,,Israel,Jerusalem,Jerusalem
+678,Consumer 432,Consumer,Very High,3,,,Israel,Tel Aviv,Tel Aviv
+679,Consumer 044,Consumer,Lower-Middle,6,,,Israel,Southern,Be'er Sheva
+680,Consumer 213,Consumer,Middle,5,,,Israel,Southern,Be'er Sheva
+681,Consumer 668,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+682,Consumer 341,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+683,Consumer 418,Consumer,Middle,3,,,Israel,Southern,Ashdod
+684,Consumer 630,Consumer,Middle,1,,,Israel,Southern,Ashdod
+685,Consumer 415,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
+686,Consumer 647,Consumer,Upper-Middle,4,,,Israel,Central,Netanya
+687,Consumer 027,Consumer,Moderately High,3,,,Israel,Tel Aviv,Tel Aviv
+688,Consumer 279,Consumer,Upper-Middle,3,,,Israel,Central,Rishon LeZion
+689,Consumer 500,Consumer,Lower-Middle,1,,,Israel,Jerusalem,Jerusalem
+690,Consumer 610,Consumer,Middle,3,,,Israel,Tel Aviv,Tel Aviv
+691,Consumer 177,Consumer,Middle,2,,,Israel,Northern,Afula
+692,Consumer 401,Consumer,Moderately High,1,,,Israel,Jerusalem,Jerusalem
+693,Consumer 360,Consumer,Low-Middle,4,,,Israel,Central,Rishon LeZion
+694,Consumer 705,Consumer,Middle,1,,,Israel,Jerusalem,Jerusalem
+695,Consumer 400,Consumer,Moderately High,3,,,Israel,Central,Rishon LeZion
+696,Consumer 202,Consumer,Low-Middle,2,,,Israel,Jerusalem,Jerusalem
+697,Consumer 629,Consumer,Middle,5,,,Israel,Northern,Tiberias
+698,Consumer 374,Consumer,Moderately High,4,,,Israel,Jerusalem,Jerusalem
+699,Consumer 425,Consumer,Lower-Middle,2,,,Israel,Northern,Karmiel
+700,Consumer 265,Consumer,Moderately High,2,,,Israel,Central,Petah Tikva
+701,Consumer 025,Consumer,Middle,2,,,Israel,Northern,Acre
+702,Consumer 519,Consumer,Low-Middle,1,,,Israel,Northern,Afula
+703,Consumer 540,Consumer,Moderately High,6,,,Israel,Central,Petah Tikva
+704,Consumer 276,Consumer,Middle,4,,,Israel,Haifa,Hadera
+705,Consumer 577,Consumer,Low-Middle,3,,,Israel,Jerusalem,Jerusalem
+706,Consumer 071,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
+707,Consumer 059,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+708,Consumer 658,Consumer,Very High,4,,,Israel,Central,Rehovot
+709,Consumer 193,Consumer,Middle,5,,,Israel,Southern,Dimona
+710,Consumer 365,Consumer,Upper-Middle,5,,,Israel,Northern,Tiberias
+711,Consumer 175,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
+712,Consumer 207,Consumer,Middle,5,,,Israel,Northern,Acre
+713,Consumer 439,Consumer,Middle,2,,,Israel,Jerusalem,Jerusalem
+714,Consumer 043,Consumer,Very High,5,,,Israel,Tel Aviv,Tel Aviv
+715,Consumer 681,Consumer,Very High,5,,,Israel,Southern,Be'er Sheva
+716,Consumer 013,Consumer,Moderately High,3,,,Israel,Jerusalem,Jerusalem
+717,Consumer 228,Consumer,High,4,,,Israel,Tel Aviv,Tel Aviv
+718,Consumer 212,Consumer,Lower-Middle,2,,,Israel,Northern,Afula
+719,Consumer 249,Consumer,Moderately High,5,,,Israel,Southern,Dimona
+720,Consumer 319,Consumer,Very High,2,,,Israel,Central,Rehovot
+721,Consumer 457,Consumer,High,2,,,Israel,Central,Petah Tikva
+722,Consumer 009,Consumer,Upper-Middle,1,,,Israel,Central,Ramla
+723,Consumer 023,Consumer,High,3,,,Israel,Central,Rishon LeZion
+724,Consumer 179,Consumer,Upper-Middle,2,,,Israel,Jerusalem,Jerusalem
+725,Consumer 042,Consumer,Moderately High,2,,,Israel,Central,Rishon LeZion
+726,Consumer 220,Consumer,Middle,2,,,Israel,Northern,Acre
+727,Consumer 466,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
+728,Consumer 711,Consumer,Upper-Middle,3,,,Israel,Jerusalem,Jerusalem
+729,Consumer 348,Consumer,Lower-Middle,1,,,Israel,Haifa,Haifa
+730,Consumer 003,Consumer,Low-Middle,5,,,Israel,Southern,Ashdod
+731,Consumer 576,Consumer,Moderately High,4,,,Israel,Northern,Karmiel
+732,Consumer 554,Consumer,Moderately High,6,,,Israel,Haifa,Haifa
+733,Consumer 132,Consumer,Upper-Middle,4,,,Israel,Central,Netanya
+734,Consumer 591,Consumer,Upper-Middle,5,,,Israel,Central,Ramla
+735,Consumer 497,Consumer,Low-Middle,2,,,Israel,Southern,Dimona
+736,Consumer 675,Consumer,Upper-Middle,2,,,Israel,Haifa,Haifa
+737,Consumer 420,Consumer,Moderately High,5,,,Israel,Tel Aviv,Tel Aviv
+738,Consumer 315,Consumer,Moderately High,2,,,Israel,Southern,Be'er Sheva
+739,Consumer 158,Consumer,Lower-Middle,4,,,Israel,Jerusalem,Jerusalem
+740,Consumer 156,Consumer,High,5,,,Israel,Jerusalem,Jerusalem
+741,Consumer 557,Consumer,Middle,1,,,Israel,Tel Aviv,Tel Aviv
+742,Consumer 579,Consumer,Upper-Middle,2,,,Israel,Southern,Ashdod
+743,Consumer 607,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+744,Consumer 262,Consumer,Upper-Middle,2,,,Israel,Central,Rishon LeZion
+745,Consumer 719,Consumer,Upper-Middle,2,,,Israel,Haifa,Haifa
+746,Consumer 476,Consumer,Lower-Middle,3,,,Israel,Southern,Ashdod
+747,Consumer 089,Consumer,Upper-Middle,6,,,Israel,Jerusalem,Jerusalem
+748,Consumer 613,Consumer,Upper-Middle,5,,,Israel,Central,Petah Tikva
+749,Consumer 018,Consumer,Lower-Middle,4,,,Israel,Central,Rishon LeZion
+750,Consumer 653,Consumer,Moderately High,6,,,Israel,Tel Aviv,Tel Aviv
+751,Consumer 172,Consumer,Moderately High,3,,,Israel,Haifa,Haifa
+752,Consumer 366,Consumer,Middle,4,,,Israel,Jerusalem,Jerusalem
+753,Consumer 526,Consumer,Moderately High,5,,,Israel,Jerusalem,Jerusalem
+754,Consumer 632,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
+755,Consumer 251,Consumer,Low-Middle,2,,,Israel,Northern,Acre
+756,Consumer 007,Consumer,Upper-Middle,5,,,Israel,Central,Rishon LeZion
+757,Consumer 017,Consumer,Upper-Middle,1,,,Israel,Central,Ramla
+758,Consumer 161,Consumer,Affluent,3,,,Israel,Northern,Acre
+759,Consumer 079,Consumer,High,4,,,Israel,Jerusalem,Jerusalem
+760,Consumer 253,Consumer,Middle,6,,,Israel,Southern,Ashdod
+761,Consumer 267,Consumer,Moderately High,4,,,Israel,Tel Aviv,Tel Aviv
+762,Consumer 153,Consumer,Lower-Middle,5,,,Israel,Northern,Tiberias
+763,Consumer 699,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
+764,Consumer 362,Consumer,Upper-Middle,2,,,Israel,Central,Rehovot
+765,Consumer 030,Consumer,Upper-Middle,6,,,Israel,Northern,Tiberias
+766,Consumer 403,Consumer,Affluent,3,,,Israel,Tel Aviv,Tel Aviv
+767,Consumer 359,Consumer,Middle,5,,,Israel,Southern,Ashdod
+768,Consumer 388,Consumer,High,2,,,Israel,Central,Rishon LeZion
+769,Consumer 332,Consumer,Upper-Middle,3,,,Israel,Central,Netanya
+770,Consumer 571,Consumer,Lower-Middle,4,,,Israel,Northern,Afula
+771,Consumer 545,Consumer,Moderately High,5,,,Israel,Southern,Be'er Sheva
+772,Consumer 667,Consumer,Middle,5,,,Israel,Central,Petah Tikva
+773,Consumer 326,Consumer,Low-Middle,5,,,Israel,Southern,Dimona
+774,Consumer 404,Consumer,Middle,2,,,Israel,Haifa,Hadera
+775,Consumer 185,Consumer,Affluent,2,,,Israel,Central,Netanya
+776,Consumer 416,Consumer,Lower-Middle,2,,,Israel,Haifa,Haifa
+777,Consumer 038,Consumer,Moderately High,3,,,Israel,Central,Netanya
+778,Consumer 241,Consumer,Upper-Middle,2,,,Israel,Central,Netanya
+779,Consumer 447,Consumer,Upper-Middle,1,,,Israel,Tel Aviv,Tel Aviv
+780,Consumer 209,Consumer,Moderately High,4,,,Israel,Haifa,Hadera
+781,Consumer 169,Consumer,Middle,3,,,Israel,Southern,Ashdod
+782,Consumer 190,Consumer,Lower-Middle,3,,,Israel,Northern,Karmiel
+783,Consumer 052,Consumer,Lower-Middle,7,,,Israel,Jerusalem,Jerusalem
+784,Consumer 486,Consumer,Upper-Middle,4,,,Israel,Central,Petah Tikva
+785,Consumer 203,Consumer,Moderately High,2,,,Israel,Central,Ramla
+786,Consumer 467,Consumer,High,5,,,Israel,Central,Rishon LeZion
+787,Consumer 314,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
+788,Consumer 333,Consumer,High,1,,,Israel,Tel Aviv,Tel Aviv
+789,Consumer 063,Consumer,Upper-Middle,6,,,Israel,Tel Aviv,Tel Aviv
+790,Consumer 138,Consumer,Moderately High,1,,,Israel,Southern,Ashdod
+791,Consumer 599,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+792,Consumer 596,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+793,Consumer 595,Consumer,Organization,,,,Israel,Haifa,Haifa
+794,Consumer 594,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+795,Consumer 593,Consumer,Organization,,,,Israel,Southern,Ashdod
+796,Consumer 597,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+797,Consumer 512,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+798,Consumer 509,Consumer,Organization,,,,Israel,Haifa,Haifa
+799,Consumer 508,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+800,Consumer 507,Consumer,Organization,,,,Israel,Southern,Ashdod
+801,Consumer 511,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+802,Consumer 665,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+803,Consumer 663,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+804,Consumer 662,Consumer,Organization,,,,Israel,Haifa,Haifa
+805,Consumer 661,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+806,Consumer 660,Consumer,Organization,,,,Israel,Southern,Ashdod
+807,Consumer 664,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+808,Consumer 698,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+809,Consumer 696,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+810,Consumer 695,Consumer,Organization,,,,Israel,Haifa,Haifa
+811,Consumer 694,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+812,Consumer 693,Consumer,Organization,,,,Israel,Southern,Ashdod
+813,Consumer 697,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+814,Consumer 496,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+815,Consumer 493,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+816,Consumer 492,Consumer,Organization,,,,Israel,Haifa,Haifa
+817,Consumer 491,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+818,Consumer 490,Consumer,Organization,,,,Israel,Southern,Ashdod
+819,Consumer 495,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+820,Consumer 645,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+821,Consumer 643,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+822,Consumer 642,Consumer,Organization,,,,Israel,Haifa,Haifa
+823,Consumer 641,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+824,Consumer 640,Consumer,Organization,,,,Israel,Southern,Ashdod
+825,Consumer 644,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+826,Consumer 115,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+827,Consumer 113,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+828,Consumer 112,Consumer,Organization,,,,Israel,Haifa,Haifa
+829,Consumer 111,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+830,Consumer 110,Consumer,Organization,,,,Israel,Southern,Ashdod
+831,Consumer 114,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+832,Consumer 354,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+833,Consumer 352,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+834,Consumer 351,Consumer,Organization,,,,Israel,Haifa,Haifa
+835,Consumer 350,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+836,Consumer 349,Consumer,Organization,,,,Israel,Southern,Ashdod
+837,Consumer 353,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+838,Consumer 237,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+839,Consumer 235,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+840,Consumer 234,Consumer,Organization,,,,Israel,Haifa,Haifa
+841,Consumer 233,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+842,Consumer 232,Consumer,Organization,,,,Israel,Southern,Ashdod
+843,Consumer 236,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+844,Consumer 302,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+845,Consumer 300,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+846,Consumer 299,Consumer,Organization,,,,Israel,Haifa,Haifa
+847,Consumer 298,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+848,Consumer 297,Consumer,Organization,,,,Israel,Southern,Ashdod
+849,Consumer 301,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+850,Consumer 058,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+851,Consumer 055,Consumer,Organization,,,,Israel,Haifa,Haifa
+852,Consumer 054,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+853,Consumer 057,Consumer,Organization,,,,Israel,Central,Netanya
+854,Consumer 104,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+855,Consumer 102,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+856,Consumer 100,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+857,Consumer 103,Consumer,Organization,,,,Israel,Central,Netanya
+858,Consumer 311,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+859,Consumer 309,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+860,Consumer 308,Consumer,Organization,,,,Israel,Haifa,Haifa
+861,Consumer 307,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+862,Consumer 310,Consumer,Organization,,,,Israel,Central,Netanya
+863,Consumer 049,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+864,Consumer 047,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+865,Consumer 046,Consumer,Organization,,,,Israel,Haifa,Haifa
+866,Consumer 045,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+867,Consumer 048,Consumer,Organization,,,,Israel,Central,Netanya
+868,Consumer 533,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+869,Consumer 531,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+870,Consumer 530,Consumer,Organization,,,,Israel,Haifa,Haifa
+871,Consumer 529,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+872,Consumer 532,Consumer,Organization,,,,Israel,Central,Netanya
+873,Consumer 109,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+874,Consumer 107,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+875,Consumer 106,Consumer,Organization,,,,Israel,Haifa,Haifa
+876,Consumer 105,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+877,Consumer 108,Consumer,Organization,,,,Israel,Central,Netanya
+878,Consumer 284,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+879,Consumer 282,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+880,Consumer 281,Consumer,Organization,,,,Israel,Haifa,Haifa
+881,Consumer 280,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+882,Consumer 283,Consumer,Organization,,,,Israel,Central,Netanya
+883,Consumer 084,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+884,Consumer 082,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+885,Consumer 081,Consumer,Organization,,,,Israel,Haifa,Haifa
+886,Consumer 080,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+887,Consumer 083,Consumer,Organization,,,,Israel,Central,Netanya
+888,Consumer 152,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+889,Consumer 150,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+890,Consumer 149,Consumer,Organization,,,,Israel,Haifa,Haifa
+891,Consumer 148,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+892,Consumer 151,Consumer,Organization,,,,Israel,Central,Netanya
+893,Consumer 393,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+894,Consumer 391,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+895,Consumer 390,Consumer,Organization,,,,Israel,Haifa,Haifa
+896,Consumer 389,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+897,Consumer 392,Consumer,Organization,,,,Israel,Central,Netanya
+898,Consumer 122,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+899,Consumer 121,Consumer,Organization,,,,Israel,Haifa,Haifa
+900,Consumer 120,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+901,Consumer 273,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+902,Consumer 272,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+903,Consumer 271,Consumer,Organization,,,,Israel,Haifa,Haifa
+904,Consumer 270,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+905,Consumer 323,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+906,Consumer 322,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+907,Consumer 321,Consumer,Organization,,,,Israel,Haifa,Haifa
+908,Consumer 320,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+909,Consumer 099,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+910,Consumer 098,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+911,Consumer 097,Consumer,Organization,,,,Israel,Haifa,Haifa
+912,Consumer 096,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+913,Consumer 068,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+914,Consumer 067,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+915,Consumer 066,Consumer,Organization,,,,Israel,Haifa,Haifa
+916,Consumer 065,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+917,Consumer 588,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+918,Consumer 504,Consumer,Organization,,,,Israel,Haifa,Haifa
+919,Consumer 609,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+920,Consumer 635,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+921,Consumer 501,Consumer,Organization,,,,Israel,Central,Petah Tikva
+922,Consumer 285,Consumer,Organization,,,,Israel,Central,Rehovot
+923,Consumer 088,Consumer,Organization,,,,Israel,Southern,Ashdod
+924,Consumer 312,Consumer,Organization,,,,Israel,Central,Netanya
+925,Consumer 246,Consumer,Organization,,,,Israel,Haifa,Hadera
+926,Consumer 714,Consumer,Organization,,,,Israel,Northern,Tiberias
+927,Consumer 064,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+928,Consumer 582,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+929,Consumer 636,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+930,Consumer 238,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+931,Consumer 627,Consumer,Organization,,,,Israel,Haifa,Haifa
+932,Consumer 091,Consumer,Organization,,,,Israel,Southern,Be'er Sheva
+933,Consumer 087,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+934,Consumer 656,Consumer,Organization,,,,Israel,Haifa,Haifa
+935,Consumer 637,Consumer,Organization,,,,Israel,Central,Netanya
+936,Consumer 498,Consumer,Organization,,,,Israel,Central,Rishon LeZion
+937,Consumer 674,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+938,Consumer 394,Consumer,Organization,,,,Israel,Jerusalem,Jerusalem
+939,Consumer 116,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
+940,Consumer 355,Consumer,Organization,,,,Israel,Tel Aviv,Tel Aviv
