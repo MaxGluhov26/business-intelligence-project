@@ -1,99 +1,101 @@
 # Food Supply Chain Intelligence
 
-**A business intelligence system that traces food from production to shelf, and turns those records into sourcing, capacity and waste indicators.**
+**Empty shelves don't happen overnight. This project tracks food from farm to fridge so you can see the problem coming.**
 
-*Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026*
+*A Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026*
 
 ![Business process: from wheat in Ukraine to bread in Israel](report/figures/process_flowchart.png)
 
 ---
 
-## At a glance
+## The short version
+
+Israel imports most of its food. That's fine until one supplier or one country has a bad year, and then the bread runs out. I wanted a system that answers two questions before that happens: *where is our food coming from*, and *how much room do local plants have to pick up the slack*.
+
+So I built a full BI pipeline. It has an operational data model, a star-schema warehouse with a Python ETL and data-quality checks, a five-page Power BI report, statistical tests, and an Excel forecasting model for supply stress.
 
 | | |
 |---|---|
-| **Problem** | Israel imports most of its food, so one disruption at a single supplier or country can quickly reach store shelves. |
-| **What I built** | An operational data model, a star-schema warehouse with a reproducible Python ETL, a five-page Power BI report, statistical tests, and a proactive supply-stress early-warning tool. |
-| **Tools** | Python (pandas, statsmodels, SciPy, matplotlib, openpyxl) · Power BI (PBIP, TMDL, DAX) · Excel / Power Pivot · star-schema modelling |
-| **Skills shown** | Data modelling · ETL and data-quality checks · KPI design · dashboard design · OLAP analysis · statistical testing · forecasting and scenario analysis |
+| **Tools** | Python (pandas, statsmodels, SciPy, matplotlib, openpyxl) · Power BI (PBIP, TMDL, DAX) · Excel and Power Pivot · star-schema modelling |
+| **Skills** | Data modelling · ETL and data-quality checks · KPI design · dashboard design · OLAP analysis · statistical testing · forecasting and scenario analysis |
 
-## Key results
+## What the data says
 
-Computed from the warehouse (January 2022 to September 2026).
+All numbers are from the warehouse, January 2022 to September 2026.
 
-| Indicator | Value | What it means |
+| Indicator | Value | My read on it |
 |---|---:|---|
-| Share of delivered food that is imported | **88.4%** | Import dependency is high. |
-| Largest single import source (United States) | **16.3%** of imports | Supply is spread over 15 countries. |
-| Average capacity utilization | **42.7%** | Local plants run well below the 85% planning target. |
-| Category with the most idle capacity | **Prepared food, 15.8%** | The first place to add local volume. |
-| Remaining shelf life when food ships | **73.9%** | Most of the freshness survives transport. |
-| Food sent to waste | **0.5%** of production | Waste is concentrated in meat and dairy. |
-| Landed cost per kg, imported vs. domestic | **ILS 28.9 vs. ILS 23.8** | Imports cost more per kilogram. |
+| Delivered food that is imported | **88.4%** | Very dependent on imports. |
+| Largest import source (United States) | **16.3%** of imports | Spread over 15 countries, which helps. |
+| Average capacity utilization | **42.7%** | Local plants are running at less than half their capacity. |
+| Category with the most idle capacity | **Prepared food, 15.8%** | The obvious place to add local volume. |
+| Remaining shelf life when food ships | **73.9%** | Most freshness survives the trip. |
+| Food sent to waste | **0.5%** of production | Small overall, but concentrated in meat and dairy. |
+| Landed cost per kg, imported vs. domestic | **ILS 28.9 vs. ILS 23.8** | Imports cost more per kilo. |
 
-> **About the data.** The operational records are simulated to follow the data model over at least three years of activity. The numbers illustrate the method. They are not statistics about Israel's food supply. The external forecasting data (population and food availability) is real.
+> **Heads up on the data.** The operational records are simulated to follow the data model over at least three years. The numbers show the method working. They aren't real statistics about Israel's food supply. The forecasting inputs (population and food availability) are real.
 
-## Recommendations from the analysis
+## What I'd recommend
 
 1. **Use local capacity before adding import sources.** Prepared food, fruit and vegetables have the most idle capacity.
-2. **Watch import concentration by category.** Several categories depend on one country. For example, 79% of imported prepared food comes from a single source.
-3. **Choose transport mode per product.** For meat, sea freight and vans cost a smaller share of value than refrigerated trucks and air.
-4. **Target waste where it concentrates.** Meat and dairy account for over half of the food sent to waste.
+2. **Watch concentration by category, not just overall.** Imports come from 15 countries, but 79% of imported prepared food comes from one source. That's the first place to find a second supplier.
+3. **Pick the transport mode per product.** For meat, sea freight and vans cost a much smaller share of value than refrigerated trucks.
+4. **Go after waste where it piles up.** Meat and dairy make up over half of what gets thrown out.
 
-## Architecture
+## How it fits together
 
 ```
 Operational source (TPS)  ──►  ETL (Python)  ──►  Star-schema warehouse  ──►  Power BI report
   production, batches,          data-quality        2 fact tables              5 pages, ~30 DAX
   transfers, waste              checks, cleaning    4 dimensions               measures
                                                           │
-                                                          └──►  Statistical tests  ·  Supply-stress forecast
+                                                          └──►  Statistical tests  ·  Excel supply-stress model
 ```
 
 ![Star schema](report/figures/star_schema.png)
 
-## Power BI report
+## The Power BI report
 
-| Page | Audience | Question it answers |
+| Page | Who it's for | The question it answers |
 |---|---|---|
-| **Executive overview** | Senior management | How dependent is supply on imports, and what do imported and domestic food cost? |
-| **Capacity utilization** | Production planners | Which product categories and producers have idle or overloaded capacity? |
+| **Executive overview** | Senior management | How dependent are we on imports, and what do imported and local food cost? |
+| **Capacity utilization** | Production planners | Which categories and producers have idle or overloaded capacity? |
 | **Supply sources & shelf life** | Strategic planners | Which source countries are concentrated, and how fresh is food on arrival? |
-| **Production explorer (OLAP)** | Analysts | Is production stable, or does it depend on a few producers? |
-| **Waste & logistics** | Analysts | Where does waste concentrate, and how does transport cost change over time? |
+| **Production explorer (OLAP)** | Analysts | Is production stable, or does it hang on a few producers? |
+| **Waste & logistics** | Analysts | Where does waste concentrate, and how does transport cost move over time? |
 
-To open it, install Power BI Desktop, open `powerbi/FoodSupplyChain.pbip`, set the **DataFolder** parameter to the full path of `data/warehouse`, and refresh. The project uses the text-based PBIP format, so measures and visuals can be reviewed in Git.
+To open it, install Power BI Desktop, open `powerbi/FoodSupplyChain.pbip`, point the **DataFolder** parameter at `data/warehouse`, and hit refresh. It's saved as text (PBIP format), so every measure and visual can be reviewed in Git.
 
 ![Transport cost ratio by mode](report/figures/transport_cost_ratio_by_mode.png)
 
-## Statistical analysis
+## The statistics
 
-| Question | Method | Result |
+| Question | Method | What came out |
 |---|---|---|
-| What is production volume associated with? | Multiple regression with robust (HC3) errors | R² = 0.42. Energy use and producer capacity are significant. |
-| Does transport cost ratio differ by mode (meat)? | Welch's ANOVA and Kruskal-Wallis, with pairwise tests | Significant difference (p < 0.001). Refrigerated trucks have the highest median cost share (0.71 vs. 0.21 for sea freight). |
-| Is capacity utilization related to waste (dairy)? | Pearson and Spearman correlation | Weak and not significant (r = -0.12, p = 0.14). |
+| What is production volume associated with? | Multiple regression, robust (HC3) errors | R² = 0.42. Energy use and producer capacity are significant. |
+| Does transport cost ratio differ by mode (meat)? | Welch's ANOVA and Kruskal-Wallis, plus pairwise tests | Yes, p < 0.001. Refrigerated trucks have the highest median cost share (0.71, vs. 0.21 for sea freight). |
+| Is capacity utilization related to waste (dairy)? | Pearson and Spearman correlation | No clear link (r = -0.12, p = 0.14). |
 
-Scripts: [`analysis/statistical_tests.py`](analysis/statistical_tests.py) · Results: [`analysis/results.md`](analysis/results.md)
+Code: [`analysis/statistical_tests.py`](analysis/statistical_tests.py) · Full results: [`analysis/results.md`](analysis/results.md)
 
-## Proactive BI: supply-stress early warning
+## The supply-stress model (Excel)
 
-A forecasting tool that combines population and food-availability forecasts with the warehouse. For each food category and target year (2026–2035), it projects utilization under Low, Baseline and High demand scenarios. It then computes a **Supply Stress Index** (0–100) from capacity pressure, import exposure and source concentration, and recommends an action.
+This one lives in Excel, not Python. It combines population and food-availability forecasts with the warehouse. For each food category and target year (2026–2035), it projects utilization under Low, Baseline and High demand scenarios. Then it scores each category on a 0–100 **Supply Stress Index** from capacity pressure, import exposure and source concentration, and suggests an action when a category is headed for trouble.
 
-![Proactive supply-stress tool](report/figures/proactive_forecast_app.png)
+![Supply-stress model](report/figures/proactive_forecast_app.png)
 
-## Repository map
+## Repo map
 
-| Folder | Contents |
+| Folder | What's inside |
 |---|---|
-| [`report/`](report/) | Full written report (`report.md`) and figures |
-| [`etl/`](etl/) | `build_warehouse.py`: builds the star schema, runs data-quality checks |
+| [`report/`](report/) | The full written report (`report.md`) and figures |
+| [`etl/`](etl/) | `build_warehouse.py`: builds the star schema and runs the data-quality checks |
 | [`analysis/`](analysis/) | Statistical tests and their written results |
-| [`data/warehouse/`](data/warehouse/) | Star-schema tables read by Power BI (CSV and one Excel workbook) |
+| [`data/warehouse/`](data/warehouse/) | Star-schema tables that Power BI reads (CSV, plus one Excel workbook) |
 | [`data/raw/`](data/raw/) | Source workbooks: the operational data and the schema as first built in Excel |
-| [`powerbi/`](powerbi/) | Power BI project (PBIP, TMDL semantic model, PBIR report) |
+| [`powerbi/`](powerbi/) | The Power BI project (PBIP, TMDL semantic model, PBIR report) |
 
-## Run it
+## Run it yourself
 
 ```bash
 pip install -r requirements.txt
@@ -101,6 +103,4 @@ python etl/build_warehouse.py        # rebuild data/warehouse from data/raw
 python analysis/statistical_tests.py # regenerate the statistical results
 ```
 
-## Read more
-
-The full report, [`report/report.md`](report/report.md), covers the business context, decision analysis, data model, KPI definitions and limitations.
+The full story, with business context, decision analysis, the data model, KPI definitions and limitations, is in [`report/report.md`](report/report.md).
