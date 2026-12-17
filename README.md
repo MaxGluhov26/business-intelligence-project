@@ -4,7 +4,10 @@
 
 *A Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026*
 
-![Power BI executive overview: import dependency, capacity utilization and landed cost](report/figures/powerbi_executive_overview.png)
+<p align="center">
+  <img src="report/figures/powerbi_executive_overview.png" width="49%" alt="Power BI executive overview: import dependency, capacity utilization and landed cost">
+  <img src="report/figures/powerbi_capacity.png" width="49%" alt="Power BI capacity utilization page: where capacity is idle and where it is close to the limit">
+</p>
 
 ---
 
