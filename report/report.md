@@ -15,7 +15,7 @@ What was built:
 - **Four KPIs** grounded in the supply-chain performance literature: capacity utilization, production productivity, transport cost ratio and remaining shelf-life ratio, plus import dependency and source concentration for the strategic view.
 - **A five-page Power BI report**: an executive dashboard, a tactical capacity report, a strategic sourcing report, an OLAP-style production explorer and a waste and logistics page.
 - **Confirmatory statistics** (regression, Welch's ANOVA and Kruskal-Wallis, correlation) run in Python.
-- **A proactive forecasting application** that combines Israeli population and food-availability data with the warehouse to flag product categories likely to come under supply stress.
+- **An Excel-based proactive forecasting model** that combines Israeli population and food-availability data with the warehouse to flag product categories likely to come under supply stress.
 
 Main findings on the project data:
 
@@ -257,7 +257,7 @@ H₀ is not rejected. The relationship is weak and not significant: dairy plants
 4. **Supply Stress Index (SSI)**, 0–100 = 0.40 × capacity pressure + 0.30 × import exposure + 0.30 × source concentration. Below 40 is low risk, 40–60 medium, above 60 high.
 5. When projected utilization passes the 85% planning target, the tool computes the capacity increase needed: max(projected utilization ÷ 0.85 − 1, 0). It then names the dominant risk driver and recommends an action, such as adding capacity or pre-contracting alternative import sources.
 
-The user picks a scenario, a target year (2026–2035) and a category. The tool shows the demand-pressure forecast, the SSI for every category, the weighted drivers of each score and a recommended action.
+The user picks a scenario, a target year (2026–2035) and a category. The model shows the demand-pressure forecast, the SSI for every category, the weighted drivers of each score and a recommended action.
 
 ![Proactive supply-stress tool](figures/proactive_forecast_app.png)
 
