@@ -4,7 +4,7 @@
 
 *A Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026*
 
-![Business process: from wheat in Ukraine to bread in Israel](report/figures/process_flowchart.png)
+![Power BI executive overview: import dependency, capacity utilization and landed cost](report/figures/powerbi_executive_overview.png)
 
 ---
 
