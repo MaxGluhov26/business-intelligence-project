@@ -4,7 +4,10 @@
 
 *A Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026*
 
-![Power BI executive overview: import dependency, capacity utilization and landed cost](report/figures/powerbi_executive_overview.png)
+<p align="center">
+  <img src="report/figures/powerbi_executive_overview.png" width="49%" alt="Power BI executive overview: import dependency, capacity utilization and landed cost">
+  <img src="report/figures/powerbi_capacity.png" width="49%" alt="Power BI capacity utilization page: where capacity is idle and where it is close to the limit">
+</p>
 
 ---
 
@@ -56,15 +59,29 @@ Operational source (TPS)  ──►  ETL (Python)  ──►  Star-schema wareho
 
 ## The Power BI report
 
-| Page | Who it's for | The question it answers |
-|---|---|---|
-| **Executive overview** | Senior management | How dependent are we on imports, and what do imported and local food cost? |
-| **Capacity utilization** | Production planners | Which categories and producers have idle or overloaded capacity? |
-| **Supply sources & shelf life** | Strategic planners | Which source countries are concentrated, and how fresh is food on arrival? |
-| **Production explorer (OLAP)** | Analysts | Is production stable, or does it hang on a few producers? |
-| **Waste & logistics** | Analysts | Where does waste concentrate, and how does transport cost move over time? |
+Five pages, each answering one question. Here they are in order.
 
-To open it, install Power BI Desktop, open `powerbi/FoodSupplyChain.pbip`, point the **DataFolder** parameter at `data/warehouse`, and hit refresh. It's saved as text (PBIP format), so every measure and visual can be reviewed in Git.
+**Executive overview.** Management's view: how dependent are we on imports, and what do they cost compared with local food?
+
+![Executive overview](report/figures/powerbi_executive_overview.png)
+
+**Capacity utilization.** The planner's view. Fish and seafood is the most used category, and fruit and vegetables sit well below the 85% target. The table at the bottom right flags idle and nearly full producers.
+
+![Capacity utilization](report/figures/powerbi_capacity.png)
+
+**Supply sources and shelf life.** Which countries supply the most food, and how fresh it arrives. The United States is the largest import source (16.3%), and food arrives with 73.9% of its shelf life left.
+
+![Supply sources and shelf life](report/figures/powerbi_sources.png)
+
+**Production explorer (OLAP).** A pivot you can drill into: category, then country, then producer, and year, then quarter. Red cells are unusually low and green cells unusually high for that row.
+
+![Production explorer](report/figures/powerbi_explorer.png)
+
+**Waste and transport cost.** Where waste comes from, and how transport spend moves over time. The waste breakdown is a decomposition tree, so you can split it by category, district, country or producer.
+
+![Waste and transport cost](report/figures/powerbi_waste.png)
+
+To open the project yourself, install Power BI Desktop, open `powerbi/FoodSupplyChain.pbip`, point the **DataFolder** parameter at `data/warehouse`, and hit refresh. It's saved as text (PBIP format), so every measure and visual can be reviewed in Git.
 
 ![Transport cost ratio by mode](report/figures/transport_cost_ratio_by_mode.png)
 
