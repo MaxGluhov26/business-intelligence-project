@@ -24,7 +24,7 @@ Main findings on the project data:
 | Largest single import source (United States) | 16.3% of imports |
 | Capacity utilization, Jan 2022 – Sep 2026, all producers | 42.7% (85% planning target) |
 | Capacity utilization, Israeli producers only | 39.3% |
-| Least utilized category (all producers) | Prepared Food, 15.8% |
+| Least utilized category (all producers) | Egg, 35.7% |
 | Average shelf life left when food is shipped | 73.9% |
 | Food sent to waste, as a share of production | 0.5% |
 | Landed cost per kg, imported vs. domestic | ILS 28.9 vs. ILS 23.8 |
@@ -136,7 +136,7 @@ The batch quantities and producer capacities in the warehouse differ from the op
 | | Capacity Utilization | Production Productivity | Transport Cost Ratio | Remaining Shelf-Life Ratio |
 |---|---|---|---|---|
 | **Meaning** | Share of available production capacity actually used. Shows spare capacity and overload. | Food produced per machine-hour. Compares the efficiency of producers, products and periods. | Transport cost as a share of the value of the food moved. Compares modes, routes and suppliers whatever the shipment value. | Share of a product's original shelf life still left when it ships. Compares freshness across products with very different shelf lives. |
-| **Formula** | kg produced ÷ (annual capacity × months in period ÷ 12) | Σ QuantityKg ÷ Σ MachineHours | Σ TransportCostILS ÷ Σ TransferredValueILS | average of RemainingShelfLifeDays ÷ ShelfLifeDays |
+| **Formula** | kg produced ÷ (annual capacity × months in period ÷ 12). By category, a producer's capacity is split by output share. | Σ QuantityKg ÷ Σ MachineHours | Σ TransportCostILS ÷ Σ TransferredValueILS | average of RemainingShelfLifeDays ÷ ShelfLifeDays |
 | **Unit** | % | kg per machine-hour | % | % |
 | **Source** | Gunasekaran et al. (2004) list capacity utilization among the key production metrics. | Beamon (1999) and Gunasekaran et al. (2004) include resource-productivity measures. | Aramyan et al. (2006) list distribution cost among efficiency indicators for agri-food chains. | Hertog et al. (2014) model remaining shelf life for first-expired-first-out management. |
 | **Decision** | Tactical: which producers can take on more volume. Strategic: whether local capacity is the constraint. | Tactical supplier choice; strategic choice of where extra local output is cheapest to get. | Operational choice of transport mode; tactical choice of source country. | Operational: whether a cheap, slow mode leaves too little shelf life. Tactical: sources that deliver consistently short-dated food. |
@@ -245,7 +245,7 @@ H₀ is not rejected. The relationship is weak and not significant: dairy plants
 
 # 8. Recommendations
 
-1. **Use local capacity before adding import sources.** Israeli plants run at 39% of capacity, and imports make up 88% of delivered food. Among Israeli producers, prepared food is lowest at 1.2% (a single producer with one 6.7 t run), followed by fruit (22.8%), food ingredient (26.3%) and vegetables (26.6%).
+1. **Use local capacity before adding import sources.** Israeli plants run at 39% of capacity, and imports make up 88% of delivered food. Among Israeli producers, meat (34.5%), fruit (36.0%) and vegetables (37.1%) have the most room among categories with many producers; oil (31.8%) and egg (32.3%) are lower but rest on one or two producers.
 2. **Watch import concentration by category, not only overall.** Imports come from 15 countries and the largest supplies only 16%, but several categories lean on one country: 79% of imported prepared food, 68% of imported fish and seafood and 67% of imported eggs come from a single source. These are the first candidates for a second supplier.
 3. **Test transport mode per product.** For meat, sea freight and vans cost a smaller share of value than refrigerated trucks and air. That rests on only 10 sea and 41 van shipments, and across all imported food the pattern does not hold, so it is a question for a pilot and not a routing rule.
 4. **Target waste where it concentrates.** Meat and dairy account for over half of the food sent to waste. The decomposition tree shows which producers and districts drive it.
@@ -254,7 +254,7 @@ H₀ is not rejected. The relationship is weak and not significant: dairy plants
 
 - The operational data is simulated, so the findings illustrate the approach and are not statements about real suppliers.
 - Simulated transport costs are unrealistically high (87% of food value overall), so the cost findings show the method only.
-- Capacity is recorded once per producer. Utilization by product category divides a producer's whole capacity across everything it makes, so category figures are approximate.
+- Capacity is recorded once per producer. For utilization by product category it is split by each producer's share of output, which is an assumption, so category figures are approximate.
 - The waste rate counts only waste recorded as transfers to waste facilities, not losses that were never shipped.
 - The regression and correlation are observational. They describe associations in this data, not effects of intervening.
 

@@ -48,7 +48,8 @@ table FactProduction
 		displayFolder: Capacity
 		lineageTag: 6a246d57-8698-5ebd-90f3-7df22ae9570b
 
-	/// Annual capacity of the producers in context, pro-rated to the months selected.
+	/// Annual capacity of the producers in context, pro-rated to the months selected. A producer's capacity is split
+	/// across product categories by its share of output, so a multi-category plant is not counted once per category.
 	measure 'Available Capacity (kg)' =
 			VAR Months = [Months in Period]
 			VAR Producers =
@@ -57,7 +58,12 @@ table FactProduction
 			        REMOVEFILTERS ( DimDate )
 			    )
 			RETURN
-			    SUMX ( Producers, DimProducer[CapacityKgPerYear] ) * Months / 12
+			    SUMX (
+			        Producers,
+			        VAR InScope = CALCULATE ( [Produced Qty (kg)], REMOVEFILTERS ( DimDate ) )
+			        VAR AllOutput = CALCULATE ( [Produced Qty (kg)], REMOVEFILTERS ( DimDate ), REMOVEFILTERS ( DimProduct ) )
+			        RETURN DimProducer[CapacityKgPerYear] * DIVIDE ( InScope, AllOutput )
+			    ) * Months / 12
 		formatString: #,0
 		displayFolder: Capacity
 		lineageTag: ae1119a8-40a5-5c11-8172-d4e305abc10d

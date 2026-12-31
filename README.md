@@ -17,7 +17,7 @@
 
 ### 1. A Power BI model you can read in Git
 
-The model is saved as text, so you don't need Power BI to review it. It has two fact tables, four dimensions (the date one plays two roles) and documented DAX measures. Capacity utilization is pro-rated to the selected period, so a quarter is compared with a quarter of a year's capacity:
+The model is saved as text, so you don't need Power BI to review it. It has two fact tables, four dimensions (the date one plays two roles) and documented DAX measures. Capacity utilization is pro-rated to the selected period, and a plant that makes several categories has its capacity split between them by output, so it isn't counted once per category:
 
 ```dax
 measure 'Available Capacity (kg)' =
@@ -28,7 +28,12 @@ measure 'Available Capacity (kg)' =
             REMOVEFILTERS ( DimDate )
         )
     RETURN
-        SUMX ( Producers, DimProducer[CapacityKgPerYear] ) * Months / 12
+        SUMX (
+            Producers,
+            VAR InScope = CALCULATE ( [Produced Qty (kg)], REMOVEFILTERS ( DimDate ) )
+            VAR AllOutput = CALCULATE ( [Produced Qty (kg)], REMOVEFILTERS ( DimDate ), REMOVEFILTERS ( DimProduct ) )
+            RETURN DimProducer[CapacityKgPerYear] * DIVIDE ( InScope, AllOutput )
+        ) * Months / 12
 ```
 
 See the [production measures](powerbi/FoodSupplyChain.SemanticModel/definition/tables/FactProduction.tmdl) and [supply measures](powerbi/FoodSupplyChain.SemanticModel/definition/tables/FactTransfer.tmdl).
@@ -70,7 +75,7 @@ Warehouse data, January 2022 to September 2026.
 
 What I'd do with it:
 
-1. **Use idle local capacity before adding import sources.** Israeli prepared food sits at 1.2% (only one producer, with a single run), then fruit at 22.8%, food ingredient at 26.3% and vegetables at 26.6%.
+1. **Use idle local capacity before adding import sources.** Among Israeli producers, meat (34.5%), fruit (36.0%) and vegetables (37.1%) have plenty of room across 10 to 17 producers each. Oil and eggs are lower still, but rest on one or two producers.
 2. **Check concentration category by category.** Imports come from 15 countries, yet 79% of imported prepared food comes from one country.
 3. **Go after waste where it piles up.** Meat and dairy are more than half of it.
 
