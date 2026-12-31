@@ -78,17 +78,19 @@ table FactProduction
 		lineageTag: efce1d88-cd12-5de1-a285-6b43791c56ab
 
 	/// Planning target for capacity utilization.
-	measure 'Utilization Target' = 0.85
+	measure 'Utilization Target' = IF ( NOT ISBLANK ( [Produced Qty (kg)] ), 0.85 )
 		formatString: 0%
 		displayFolder: KPIs
 		lineageTag: 14807578-5cd8-5810-a7d1-7a5986e3b2b4
 
-	/// Production in the cell relative to the row's average quarter (100% = normal). Drives the OLAP heat map.
+	/// Average quarter in the cell relative to the row's average quarter (100% = normal). Drives the OLAP heat map.
 	measure 'Production Index' =
+			VAR CellAverage =
+			    AVERAGEX ( SUMMARIZE ( DimDate, DimDate[Year], DimDate[Quarter] ), [Produced Qty (kg)] )
 			VAR RowAverage =
 			    AVERAGEX ( ALLSELECTED ( DimDate[Year], DimDate[Quarter] ), [Produced Qty (kg)] )
 			RETURN
-			    DIVIDE ( [Produced Qty (kg)], RowAverage )
+			    DIVIDE ( CellAverage, RowAverage )
 		formatString: 0%
 		displayFolder: Production
 		lineageTag: 77ef3060-da51-56b7-b40a-7583bf9151a6

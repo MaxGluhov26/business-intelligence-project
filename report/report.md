@@ -15,7 +15,7 @@ What was built:
 - **Four KPIs** grounded in the supply-chain performance literature: capacity utilization, production productivity, transport cost ratio and remaining shelf-life ratio, plus import dependency and source concentration for the strategic view.
 - **A five-page Power BI report**: an executive dashboard, a tactical capacity report, a strategic sourcing report, an OLAP-style production explorer and a waste and logistics page.
 - **Confirmatory statistics** (regression, Welch's ANOVA and Kruskal-Wallis, correlation) run in Python.
-- **An Excel-based proactive forecasting model** that combines Israeli population and food-availability data with the warehouse to flag product categories likely to come under supply stress.
+- **A proactive forecasting prototype** that combines Israeli population and food-availability data with the warehouse to flag product categories likely to come under supply stress.
 
 Main findings on the project data:
 
@@ -23,13 +23,14 @@ Main findings on the project data:
 |---|---|
 | Share of delivered food that is imported | 88.4% |
 | Largest single import source (United States) | 16.3% of imports |
-| Average capacity utilization, Jan 2022 – Sep 2026 | 42.7% (85% planning target) |
-| Category with the most idle capacity | Prepared Food, 15.8% |
+| Capacity utilization, Jan 2022 – Sep 2026, all producers | 42.7% (85% planning target) |
+| Capacity utilization, Israeli producers only | 39.3% |
+| Least utilized category (all producers) | Prepared Food, 15.8% |
 | Average shelf life left when food is shipped | 73.9% |
 | Food sent to waste, as a share of production | 0.5% |
 | Landed cost per kg, imported vs. domestic | ILS 28.9 vs. ILS 23.8 |
 
-Taken together, supply is spread over many countries, but import dependency is high and local plants run well below capacity. That points to room for more local production before new import sources are needed.
+Taken together, supply is spread over many countries, but import dependency is high and Israeli plants run well below capacity (39.3%). That points to room for more local production before new import sources are needed.
 
 > **About the data.** The operational records are simulated. They were generated to follow the data model and mimic at least three years of activity, so the numbers illustrate the method and are not real statistics about Israel's food supply. The external data used for forecasting (population and food availability) is real.
 
@@ -249,6 +250,8 @@ H₀ is not rejected. The relationship is weak and not significant: dairy plants
 
 **External data:** Israel's population (World Bank, via FRED) and food availability per capita from the Central Bureau of Statistics food balance sheet, joined to the warehouse.
 
+The course prototype's code is not included in this repository; the method and a screenshot are below.
+
 **Method:**
 
 1. Simple, transparent forecasting models for population and food availability per capita are compared by backtesting on held-out years, using MAPE and MAE. The best model drives three scenarios: Low, Baseline and High.
@@ -263,7 +266,7 @@ The user picks a scenario, a target year (2026–2035) and a category. The model
 
 # 9. Recommendations
 
-1. **Use local capacity before adding import sources.** Plants run at 43% of capacity on average, and imports make up 88% of delivered food. Prepared food, fruit and vegetables have the most idle capacity.
+1. **Use local capacity before adding import sources.** Israeli plants run at 39% of capacity, and imports make up 88% of delivered food. Among Israeli producers, fruit (22.8%), food ingredient (26.3%) and vegetables (26.6%) have the most room.
 2. **Watch import concentration by category, not only overall.** Imports come from 15 countries and the largest supplies only 16%, but several categories lean on one country: 79% of imported prepared food, 68% of imported fish and seafood and 67% of imported eggs come from a single source. These are the first candidates for a second supplier.
 3. **Choose transport mode per product.** For meat, sea freight and vans cost a smaller share of value than refrigerated trucks and air, and air and sea freight deliver the freshest food on arrival. Where the cold chain allows, routing more volume by sea lowers cost without losing shelf life.
 4. **Target waste where it concentrates.** Meat and dairy account for over half of the food sent to waste. The decomposition tree shows which producers and districts drive it.
