@@ -99,6 +99,13 @@
                   "Value": "8D"
                 }
               }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45L"
+                }
+              }
             }
           }
         }

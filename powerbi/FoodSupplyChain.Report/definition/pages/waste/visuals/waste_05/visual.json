@@ -6,7 +6,7 @@
     "y": 84,
     "z": 5000,
     "width": 1028,
-    "height": 300,
+    "height": 314,
     "tabOrder": 5000
   },
   "visual": {
@@ -61,7 +61,7 @@
               },
               "queryRef": "DimReceiver.District",
               "nativeQueryRef": "District",
-              "displayName": "Waste-site district"
+              "displayName": "District"
             },
             {
               "field": {
