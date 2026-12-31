@@ -162,7 +162,7 @@ For senior management: how dependent is supply on imports, how much local capaci
 
 ## 6.2 Capacity Utilization (tactical report)
 
-For production planners who balance load between producers. The page answers four questions with four visuals: how utilization moved quarter by quarter against the 85% target, which product categories have idle capacity, which producer countries do, and which individual producers are idle or near full (a ranked table with red-to-green highlighting). Slicers for year, category and country narrow the view.
+For production planners who balance load between producers. The page answers four questions with four visuals: how utilization moved quarter by quarter against the 85% target, which product categories have idle capacity, which producer countries do, and which individual producers are idle or near full (a ranked table with red-to-green highlighting). Slicers for year, category and country narrow the view. The table leaves out the 18 producers with no reported capacity, so its total output (8,993.6 t) is 6.9 t below the 9,000.5 t on the Production Explorer.
 
 ## 6.3 Supply Sources and Shelf Life (strategic report)
 
