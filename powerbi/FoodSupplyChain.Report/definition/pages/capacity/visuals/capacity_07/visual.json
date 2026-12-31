@@ -121,7 +121,7 @@
                 "Property": "Capacity Utilization"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": false
@@ -226,7 +226,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Producers ranked by utilization'"
+                  "Value": "'Producers ranked by utilization, least used first'"
                 }
               }
             },

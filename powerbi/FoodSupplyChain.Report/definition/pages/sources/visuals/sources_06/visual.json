@@ -145,7 +145,7 @@
             "start": {
               "expr": {
                 "Literal": {
-                  "Value": "0.69D"
+                  "Value": "0.7D"
                 }
               }
             },
@@ -153,6 +153,19 @@
               "expr": {
                 "Literal": {
                   "Value": "0.79D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "properties": {
+            "bubbleSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "-20L"
                 }
               }
             }

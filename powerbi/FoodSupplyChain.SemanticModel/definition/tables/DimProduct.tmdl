@@ -44,6 +44,12 @@ table DimProduct
 
 		annotation SummarizationSetBy = Automatic
 
+	/// The five categories with the highest transport cost, everything else as "Other". Keeps chart legends readable.
+	column CategoryGroup = IF ( DimProduct[ProductCategory] IN { "Dairy", "Meat", "Beverage", "Vegetable", "Fruit" }, DimProduct[ProductCategory], "Other" )
+		dataType: string
+		lineageTag: 2b8e5c1a-4f6d-4a93-9d27-7c0e1b5a8f34
+		summarizeBy: none
+
 	partition DimProduct = m
 		mode: import
 		source =

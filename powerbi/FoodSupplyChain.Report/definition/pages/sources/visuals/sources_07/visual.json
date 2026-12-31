@@ -106,7 +106,7 @@
                     "Entity": "FactTransfer"
                   }
                 },
-                "Property": "Remaining Shelf-Life Ratio"
+                "Property": "Supplied (t)"
               }
             },
             "direction": "Descending"

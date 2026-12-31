@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Strategic view: which countries supply the most food, and how fresh is it on arrival?",
+                    "value": "Strategic view: which countries supply the most food, and how much shelf life is left when it ships?",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#6B7280"

@@ -166,7 +166,7 @@ For production planners who balance load between producers. The page answers fou
 
 ## 6.3 Supply Sources and Shelf Life (strategic report)
 
-For decisions on diversifying imports. A scatter chart places each supplier country by volume supplied (x) and shelf life left on arrival (y), with bubble size for the number of shipments and colour for domestic or imported. Countries in the top right supply a lot and arrive fresh. A matrix ranks source countries within each product category, and a bar chart compares shelf life by transport mode. A card shows how concentrated imports are.
+For decisions on diversifying imports. A scatter chart places each supplier country by volume supplied (x) and shelf life left when shipped (y), with bubble size for the number of shipments and colour for domestic or imported. Countries in the top right supply a lot and ship with more shelf life left. A matrix ranks source countries within each product category, and a bar chart compares shelf life by transport mode. A card shows how concentrated imports are.
 
 ## 6.4 Production Explorer (OLAP)
 
@@ -176,7 +176,7 @@ For analysts checking whether production is stable and whether it depends on a f
 
 - **Decomposition tree** for food waste. The analyst splits total waste by product category, waste-site district, source country or producer, in any order, and Power BI can also pick the split with the highest value. It answers which category in which district, can be drilled further by source country or producer, and stays readable with many categories.
 - **Heat map** of waste tons by waste-site district and product category.
-- **Stacked area chart** of transport cost by product category over time. The axis starts at zero, so each band's height is a real amount and the top edge is total spend.
+- **Stacked column chart** of transport cost by quarter, split into the five costliest categories and the rest. The axis starts at zero, so each segment is a real amount and the column height is total spend.
 
 # 7. Statistical analysis
 
