@@ -61,6 +61,16 @@ table FactTransfer
 		displayFolder: Logistics
 		lineageTag: 2a1495bf-e327-578e-8460-429d541d8bbf
 
+	/// Same as Transport Cost, with zero for empty category-quarters so the stacked bands have no gaps.
+	measure 'Transport Cost (ILS, chart)' =
+			IF (
+			    NOT ISBLANK ( CALCULATE ( [Transport Cost (ILS)], REMOVEFILTERS ( DimProduct ) ) ),
+			    [Transport Cost (ILS)] + 0
+			)
+		formatString: #,0
+		displayFolder: Logistics
+		lineageTag: 6c1f4d0a-9b7e-4d52-a1c8-3e5b2f7a9c10
+
 	/// KPI: transport cost as a share of the value of the food moved.
 	measure 'Transport Cost Ratio' =
 			CALCULATE (

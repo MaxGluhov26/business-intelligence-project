@@ -20,14 +20,15 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimReceiver"
+                      "Entity": "DimProduct"
                     }
                   },
-                  "Property": "District"
+                  "Property": "ProductCategory"
                 }
               },
-              "queryRef": "DimReceiver.District",
-              "nativeQueryRef": "District"
+              "queryRef": "DimProduct.ProductCategory",
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
             }
           ]
         },
@@ -38,14 +39,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimProduct"
+                      "Entity": "DimReceiver"
                     }
                   },
-                  "Property": "ProductCategory"
+                  "Property": "District"
                 }
               },
-              "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
+              "queryRef": "DimReceiver.District",
+              "nativeQueryRef": "District"
             }
           ]
         },
@@ -169,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Waste (t) by waste-site district and category'"
+                  "Value": "'Waste (t) by category and waste-site district'"
                 }
               }
             },

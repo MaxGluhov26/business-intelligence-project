@@ -138,6 +138,26 @@
             }
           }
         }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0.69D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "0.79D"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {

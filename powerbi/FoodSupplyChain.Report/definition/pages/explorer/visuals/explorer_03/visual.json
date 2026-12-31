@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
             },
             {
               "field": {

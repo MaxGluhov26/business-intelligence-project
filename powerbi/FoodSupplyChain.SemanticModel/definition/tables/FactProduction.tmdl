@@ -83,14 +83,15 @@ table FactProduction
 		displayFolder: KPIs
 		lineageTag: 14807578-5cd8-5810-a7d1-7a5986e3b2b4
 
-	/// Average quarter in the cell relative to the row's average quarter (100% = normal). Drives the OLAP heat map.
+	/// Output per month in the cell relative to the row's output per month (100% = normal). Empty months count, so a
+	/// category with one busy quarter in an otherwise quiet year is not shown as above normal. Drives the OLAP heat map.
 	measure 'Production Index' =
-			VAR CellAverage =
-			    AVERAGEX ( SUMMARIZE ( DimDate, DimDate[Year], DimDate[Quarter] ), [Produced Qty (kg)] )
-			VAR RowAverage =
-			    AVERAGEX ( ALLSELECTED ( DimDate[Year], DimDate[Quarter] ), [Produced Qty (kg)] )
+			VAR CellRate =
+			    DIVIDE ( [Produced Qty (kg)], [Months in Period] )
+			VAR RowRate =
+			    CALCULATE ( DIVIDE ( [Produced Qty (kg)], [Months in Period] ), ALLSELECTED ( DimDate ) )
 			RETURN
-			    DIVIDE ( CellAverage, RowAverage )
+			    DIVIDE ( CellRate, RowRate )
 		formatString: 0%
 		displayFolder: Production
 		lineageTag: 77ef3060-da51-56b7-b40a-7583bf9151a6

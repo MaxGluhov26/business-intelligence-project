@@ -59,11 +59,12 @@
                       "Entity": "FactTransfer"
                     }
                   },
-                  "Property": "Transport Cost (ILS)"
+                  "Property": "Transport Cost (ILS, chart)"
                 }
               },
-              "queryRef": "FactTransfer.Transport Cost (ILS)",
-              "nativeQueryRef": "Transport Cost (ILS)"
+              "queryRef": "FactTransfer.Transport Cost (ILS, chart)",
+              "nativeQueryRef": "Transport Cost (ILS, chart)",
+              "displayName": "Transport cost (ILS)"
             }
           ]
         }

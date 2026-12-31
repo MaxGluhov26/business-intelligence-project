@@ -45,7 +45,8 @@
                 }
               },
               "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
             },
             {
               "field": {
@@ -59,7 +60,8 @@
                 }
               },
               "queryRef": "DimReceiver.District",
-              "nativeQueryRef": "District"
+              "nativeQueryRef": "District",
+              "displayName": "Waste-site district"
             },
             {
               "field": {
@@ -73,7 +75,8 @@
                 }
               },
               "queryRef": "DimProducer.Country",
-              "nativeQueryRef": "Country"
+              "nativeQueryRef": "Country",
+              "displayName": "Source country"
             },
             {
               "field": {
@@ -87,7 +90,8 @@
                 }
               },
               "queryRef": "DimProducer.ProducerName",
-              "nativeQueryRef": "ProducerName"
+              "nativeQueryRef": "ProducerName",
+              "displayName": "Producer"
             }
           ]
         }

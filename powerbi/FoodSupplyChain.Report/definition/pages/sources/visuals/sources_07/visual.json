@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
             },
             {
               "field": {
@@ -195,6 +196,26 @@
               }
             ],
             "metadata": "FactTransfer.Remaining Shelf-Life Ratio"
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
           }
         }
       ]
