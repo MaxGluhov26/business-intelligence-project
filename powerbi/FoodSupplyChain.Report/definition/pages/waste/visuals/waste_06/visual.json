@@ -3,10 +3,10 @@
   "name": "waste_06",
   "position": {
     "x": 20,
-    "y": 396,
+    "y": 410,
     "z": 6000,
     "width": 560,
-    "height": 312,
+    "height": 298,
     "tabOrder": 6000
   },
   "visual": {
@@ -14,6 +14,25 @@
     "query": {
       "queryState": {
         "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimProduct"
+                    }
+                  },
+                  "Property": "ProductCategory"
+                }
+              },
+              "queryRef": "DimProduct.ProductCategory",
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
+            }
+          ]
+        },
+        "Columns": {
           "projections": [
             {
               "field": {
@@ -28,24 +47,6 @@
               },
               "queryRef": "DimReceiver.District",
               "nativeQueryRef": "District"
-            }
-          ]
-        },
-        "Columns": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "DimProduct"
-                    }
-                  },
-                  "Property": "ProductCategory"
-                }
-              },
-              "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
             }
           ]
         },
@@ -169,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Waste (t) by waste-site district and category'"
+                  "Value": "'Waste (t) by category and waste-site district'"
                 }
               }
             },

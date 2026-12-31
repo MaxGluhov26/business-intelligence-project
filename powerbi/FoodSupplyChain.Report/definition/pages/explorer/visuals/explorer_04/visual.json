@@ -23,11 +23,11 @@
                       "Entity": "DimDate"
                     }
                   },
-                  "Property": "YearMonth"
+                  "Property": "YearQuarter"
                 }
               },
-              "queryRef": "DimDate.YearMonth",
-              "nativeQueryRef": "YearMonth"
+              "queryRef": "DimDate.YearQuarter",
+              "nativeQueryRef": "YearQuarter"
             }
           ]
         },
@@ -60,7 +60,7 @@
                     "Entity": "DimDate"
                   }
                 },
-                "Property": "YearMonth"
+                "Property": "YearQuarter"
               }
             },
             "direction": "Ascending"
@@ -83,7 +83,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Production trend (t per month)'"
+                  "Value": "'Production trend (t per quarter)'"
                 }
               }
             },

@@ -1,7 +1,6 @@
 """Confirmatory statistical tests behind the BI findings.
 
-Re-implements in Python the three tests that were first run in Excel's Analysis ToolPak,
-with the corrections made after review:
+Three tests on the warehouse tables:
   1. Multiple regression: production volume vs. machine hours, energy and capacity.
      Read as association, not causation; reported with heteroskedasticity-robust (HC3)
      standard errors, standardised coefficients and variance inflation factors.

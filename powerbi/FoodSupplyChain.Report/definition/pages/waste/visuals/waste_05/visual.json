@@ -6,7 +6,7 @@
     "y": 84,
     "z": 5000,
     "width": 1028,
-    "height": 300,
+    "height": 314,
     "tabOrder": 5000
   },
   "visual": {
@@ -45,7 +45,8 @@
                 }
               },
               "queryRef": "DimProduct.ProductCategory",
-              "nativeQueryRef": "ProductCategory"
+              "nativeQueryRef": "ProductCategory",
+              "displayName": "Category"
             },
             {
               "field": {
@@ -59,7 +60,8 @@
                 }
               },
               "queryRef": "DimReceiver.District",
-              "nativeQueryRef": "District"
+              "nativeQueryRef": "District",
+              "displayName": "District"
             },
             {
               "field": {
@@ -73,7 +75,8 @@
                 }
               },
               "queryRef": "DimProducer.Country",
-              "nativeQueryRef": "Country"
+              "nativeQueryRef": "Country",
+              "displayName": "Source country"
             },
             {
               "field": {
@@ -87,10 +90,29 @@
                 }
               },
               "queryRef": "DimProducer.ProducerName",
-              "nativeQueryRef": "ProducerName"
+              "nativeQueryRef": "ProducerName",
+              "displayName": "Producer"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FactTransfer"
+                  }
+                },
+                "Property": "Waste (t)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
       }
     },
     "visualContainerObjects": {
