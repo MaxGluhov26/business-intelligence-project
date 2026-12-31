@@ -1,6 +1,6 @@
 """Build the clean star-schema warehouse used by the Power BI model.
 
-Input : data/raw/star_schema_submitted.xlsx  (the star schema as it was built in Excel / Power Pivot)
+Input : data/raw/excel_star_schema.xlsx  (the first version of the star schema, built in Excel / Power Pivot)
 Output: data/warehouse/*.csv                  (one file per table, read by Power BI)
         data/warehouse/star_schema.xlsx       (same tables in one workbook)
 
@@ -27,7 +27,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data" / "raw" / "star_schema_submitted.xlsx"
+RAW = ROOT / "data" / "raw" / "excel_star_schema.xlsx"
 OUT = ROOT / "data" / "warehouse"
 
 HOME_COUNTRY = "Israel"

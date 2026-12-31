@@ -15,7 +15,6 @@ What was built:
 - **Four KPIs** grounded in the supply-chain performance literature: capacity utilization, production productivity, transport cost ratio and remaining shelf-life ratio, plus import dependency and source concentration for the strategic view.
 - **A five-page Power BI report**: an executive dashboard, a tactical capacity report, a strategic sourcing report, an OLAP-style production explorer and a waste and logistics page.
 - **Confirmatory statistics** (regression, Welch's ANOVA and Kruskal-Wallis, correlation) run in Python.
-- **A proactive forecasting prototype** that combines Israeli population and food-availability data with the warehouse to flag product categories likely to come under supply stress.
 
 Main findings on the project data:
 
@@ -32,7 +31,7 @@ Main findings on the project data:
 
 Taken together, supply is spread over many countries, but import dependency is high and Israeli plants run well below capacity (39.3%). That points to room for more local production before new import sources are needed.
 
-> **About the data.** The operational records are simulated. They were generated to follow the data model and mimic at least three years of activity, so the numbers illustrate the method and are not real statistics about Israel's food supply. The external data used for forecasting (population and food availability) is real.
+> **About the data.** The operational records are simulated. They were generated to follow the data model and mimic at least three years of activity, with batch quantities and producer capacities set so that utilization falls in a plausible range. The numbers illustrate the method and are not real statistics about Israel's food supply. 
 
 # 2. Business context
 
@@ -130,7 +129,7 @@ The first version of the warehouse was built in Excel and Power Pivot. `etl/buil
 
 Checks: unique keys in every table, every foreign key matches a dimension row, positive quantities and shelf lives, discounts between 0 and 1, no transfer dated before its batch was produced, and expired food appears only in waste-disposal transfers. All pass.
 
-Between the operational extract and the warehouse the simulated batch quantities were scaled by two thirds and producer capacities were re-drawn, so utilization falls in a realistic range. The warehouse is therefore the source of truth for every figure in this report.
+The batch quantities and producer capacities in the warehouse differ from the operational extract (quantities are two thirds of it and capacities were re-drawn), so the warehouse is the source of truth for every figure in this report.
 
 # 5. Key performance indicators
 
@@ -149,7 +148,7 @@ Two indicators support the strategic view:
 - **Import Dependency**: imported kg ÷ all delivered kg (waste disposal excluded). The report compares it with a 40% planning limit.
 - **Top Source Country Share**: imports from the largest source country ÷ all imports. It measures concentration risk.
 
-Supply KPIs count delivered shipments only and leave out waste disposal, which has no customer and no saleable value. Capacity utilization is pro-rated to the months selected, so a quarter is compared with a quarter of the annual capacity. An earlier version divided total output by annual capacity regardless of period length, which produced values above 600%.
+Supply KPIs count delivered shipments only and leave out waste disposal, which has no customer and no saleable value. Capacity utilization is pro-rated to the months selected, so a quarter is compared with a quarter of the annual capacity. Dividing output by a full year's capacity regardless of period length would distort the figure badly.
 
 # 6. Power BI report
 
@@ -175,9 +174,9 @@ For analysts checking whether production is stable and whether it depends on a f
 
 ## 6.5 Waste and Logistics (advanced visuals)
 
-- **Decomposition tree** for food waste. The analyst splits total waste by product category, waste-site district, source country or producer, in any order, and Power BI can also pick the split with the highest value. This replaces a chord diagram: it answers the same "which category in which district" question, adds more levels, and stays readable with many categories.
+- **Decomposition tree** for food waste. The analyst splits total waste by product category, waste-site district, source country or producer, in any order, and Power BI can also pick the split with the highest value. It answers which category in which district, adds more levels below that, and stays readable with many categories.
 - **Heat map** of waste tons by waste-site district and product category.
-- **Stacked area chart** of transport cost by product category over time. The axis starts at zero, so each band's height is a real amount and the top edge is total spend. A streamgraph centres the bands around a moving baseline, which hides those values, so the stacked area is the better choice here.
+- **Stacked area chart** of transport cost by product category over time. The axis starts at zero, so each band's height is a real amount and the top edge is total spend.
 
 # 7. Statistical analysis
 
@@ -228,7 +227,7 @@ The groups differ hugely in size (468 refrigerated shipments, 10 by sea) and in 
 
 Holm-adjusted pairwise tests show that sea freight and vans are cheaper relative to value than refrigerated trucks and air freight (all p ≤ 0.021), and that the cheaper pair and the more expensive pair do not differ from each other. For meat, which mostly needs refrigeration, this is a trade-off between cost and cold-chain requirements, not a free saving.
 
-The first version of this analysis used classic ANOVA, included waste-disposal shipments, and concluded that the modes did not differ. Correcting both points reverses that conclusion.
+The choice of test matters here: classic ANOVA on the same shipments would conclude that the modes do not differ.
 
 ## 7.3 Is capacity utilization related to the waste rate? (dairy)
 
@@ -244,41 +243,22 @@ Correlation across 158 dairy producer-years. Utilization is kg produced in the y
 
 H₀ is not rejected. The relationship is weak and not significant: dairy plants that run closer to capacity do not send a noticeably different share of output to waste. Higher utilization of existing dairy capacity is therefore not tied to more food loss in this data.
 
-# 8. Proactive BI: supply-stress early warning
+# 8. Recommendations
 
-**Question:** which food categories are likely to come under supply pressure in a chosen future year, given growth in demand, current capacity, import dependency and concentration of sources? And what can managers do about it in advance?
-
-**External data:** Israel's population (World Bank, via FRED) and food availability per capita from the Central Bureau of Statistics food balance sheet, joined to the warehouse.
-
-The course prototype's code is not included in this repository; the method and a screenshot are below.
-
-**Method:**
-
-1. Simple, transparent forecasting models for population and food availability per capita are compared by backtesting on held-out years, using MAPE and MAE. The best model drives three scenarios: Low, Baseline and High.
-2. Demand pressure for target year *t*: (Population_t × FoodAvailability_t) ÷ (Population_base × FoodAvailability_base).
-3. Projected utilization_t = current utilization × demand pressure_t.
-4. **Supply Stress Index (SSI)**, 0–100 = 0.40 × capacity pressure + 0.30 × import exposure + 0.30 × source concentration. Below 40 is low risk, 40–60 medium, above 60 high.
-5. When projected utilization passes the 85% planning target, the tool computes the capacity increase needed: max(projected utilization ÷ 0.85 − 1, 0). It then names the dominant risk driver and recommends an action, such as adding capacity or pre-contracting alternative import sources.
-
-The user picks a scenario, a target year (2026–2035) and a category. The model shows the demand-pressure forecast, the SSI for every category, the weighted drivers of each score and a recommended action.
-
-![Proactive supply-stress tool](figures/proactive_forecast_app.png)
-
-# 9. Recommendations
-
-1. **Use local capacity before adding import sources.** Israeli plants run at 39% of capacity, and imports make up 88% of delivered food. Among Israeli producers, fruit (22.8%), food ingredient (26.3%) and vegetables (26.6%) have the most room.
+1. **Use local capacity before adding import sources.** Israeli plants run at 39% of capacity, and imports make up 88% of delivered food. Among Israeli producers, prepared food is lowest at 1.2% (a single producer with one 6.7 t run), followed by fruit (22.8%), food ingredient (26.3%) and vegetables (26.6%).
 2. **Watch import concentration by category, not only overall.** Imports come from 15 countries and the largest supplies only 16%, but several categories lean on one country: 79% of imported prepared food, 68% of imported fish and seafood and 67% of imported eggs come from a single source. These are the first candidates for a second supplier.
-3. **Choose transport mode per product.** For meat, sea freight and vans cost a smaller share of value than refrigerated trucks and air, and air and sea freight deliver the freshest food on arrival. Where the cold chain allows, routing more volume by sea lowers cost without losing shelf life.
+3. **Test transport mode per product.** For meat, sea freight and vans cost a smaller share of value than refrigerated trucks and air. That rests on only 10 sea and 41 van shipments, and across all imported food the pattern does not hold, so it is a question for a pilot and not a routing rule.
 4. **Target waste where it concentrates.** Meat and dairy account for over half of the food sent to waste. The decomposition tree shows which producers and districts drive it.
 
-# 10. Limitations
+# 9. Limitations
 
 - The operational data is simulated, so the findings illustrate the approach and are not statements about real suppliers.
+- Simulated transport costs are unrealistically high (87% of food value overall), so the cost findings show the method only.
 - Capacity is recorded once per producer. Utilization by product category divides a producer's whole capacity across everything it makes, so category figures are approximate.
 - The waste rate counts only waste recorded as transfers to waste facilities, not losses that were never shipped.
 - The regression and correlation are observational. They describe associations in this data, not effects of intervening.
 
-# 11. References
+# 10. References
 
 - Aramyan, L. H., Ondersteijn, C. J. M., van Kooten, O., & Oude Lansink, A. G. J. M. (2006). Performance indicators in agri-food production chains. In *Quantifying the Agri-Food Supply Chain* (pp. 47–64). Springer. https://doi.org/10.1007/1-4020-4693-6_5
 - Beamon, B. M. (1999). Measuring supply chain performance. *International Journal of Operations & Production Management, 19*(3), 275–292. https://doi.org/10.1108/01443579910249714
