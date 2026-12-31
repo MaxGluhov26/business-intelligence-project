@@ -17,7 +17,7 @@
 
 ### 1. A Power BI model you can read in Git
 
-The model is saved as text, so you don't need Power BI to review it. It has two fact tables, four dimensions, a date table that plays two roles, and documented DAX measures. Capacity utilization is pro-rated to the selected period, so a quarter is compared with a quarter of a year's capacity:
+The model is saved as text, so you don't need Power BI to review it. It has two fact tables, four dimensions (the date one plays two roles) and documented DAX measures. Capacity utilization is pro-rated to the selected period, so a quarter is compared with a quarter of a year's capacity:
 
 ```dax
 measure 'Available Capacity (kg)' =
@@ -47,7 +47,7 @@ I also ran a regression on production volume (robust HC3 errors, R² = 0.42, rea
 
 [`build_warehouse.py`](etl/build_warehouse.py) turns the first Excel version of the warehouse into clean tables and stops if a check fails. Along the way it fixes:
 
-- all 233 producers classed as "small", because the size thresholds were thousands of times too high
+- all 233 producers classed as "small", because the size thresholds were far above every producer
 - 18 producers with zero capacity, which made their utilization infinite
 - a fact-to-fact join between transfers and production
 
@@ -71,7 +71,7 @@ Warehouse data, January 2022 to September 2026.
 What I'd do with it:
 
 1. **Use idle local capacity before adding import sources.** Israeli prepared food sits at 1.2% (only one producer, with a single run), then fruit at 22.8%, food ingredient at 26.3% and vegetables at 26.6%.
-2. **Check concentration category by category.** Imports come from 15 countries, yet 79% of imported prepared food comes from one.
+2. **Check concentration category by category.** Imports come from 15 countries, yet 79% of imported prepared food comes from one country.
 3. **Go after waste where it piles up.** Meat and dairy are more than half of it.
 
 ## The other report pages

@@ -1,7 +1,7 @@
 ---
 title: "Food Supply Chain Intelligence"
 subtitle: "A business intelligence and analytics system for food-security decisions"
-author: "Business Intelligence Systems course project · Ben-Gurion University of the Negev · 2026"
+author: "Business Intelligence Systems course group project · Ben-Gurion University of the Negev · 2026"
 ---
 
 # 1. Summary
@@ -174,7 +174,7 @@ For analysts checking whether production is stable and whether it depends on a f
 
 ## 6.5 Waste and Logistics (advanced visuals)
 
-- **Decomposition tree** for food waste. The analyst splits total waste by product category, waste-site district, source country or producer, in any order, and Power BI can also pick the split with the highest value. It answers which category in which district, adds more levels below that, and stays readable with many categories.
+- **Decomposition tree** for food waste. The analyst splits total waste by product category, waste-site district, source country or producer, in any order, and Power BI can also pick the split with the highest value. It answers which category in which district, can be drilled further by source country or producer, and stays readable with many categories.
 - **Heat map** of waste tons by waste-site district and product category.
 - **Stacked area chart** of transport cost by product category over time. The axis starts at zero, so each band's height is a real amount and the top edge is total spend.
 
